@@ -316,7 +316,7 @@ function oldList(a,base,t){
        else cursor.set(clamp(a.pointer.x,-.338,.338),.015,clamp(a.pointer.z,-.208,.208))
     }
     finger.indicate(active?cursor:null)
-    if((voiceId==='apInk2'||voiceId==='apWall2'||voiceId==='apTrees'||voiceId==='apSmall'||voiceId==='apSwarm2')&&time<until&&a===activity&&age>1.218){
+    if((voiceId==='apInk2'||voiceId==='apWall2'||voiceId==='apTrees'||voiceId==='apSmall'||voiceId==='apSwarm2')&&time<until&&a===activity&&age>1.218&&(!a.endAt||time<a.endAt-.373)){
        const n=voiceId==='apTrees'||voiceId==='apSmall'?2:voiceId==='apSwarm2'?0:1
        other.indicate(tip.set((n-1)*.241+.046*sin(time*3),.021,n===1?.047:-.071+.018*sin(time*3)),.147)
     }else other.indicate(null,.147)

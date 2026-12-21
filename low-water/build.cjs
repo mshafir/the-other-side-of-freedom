@@ -2,9 +2,13 @@ const fs = require('node:fs')
 const {createHash} = require('node:crypto')
 const es = require('esbuild')
 const test = process.argv.includes('--simulation')
-const hosted = process.argv.includes('--web')
-if(hosted&&(test||process.argv.includes('--voyage-test')))throw Error('Use the offline build for simulation.')
-const web=hosted?require('./web-output.cjs')():null
+const paced=process.argv.includes('--voyage-test')
+const rehearsal=process.argv.includes('--local-stream')
+const publish=process.argv.includes('--web')
+if(publish&&(test||paced||rehearsal))throw Error('Test drivers cannot be bundled into the public site.')
+if(rehearsal&&(!paced||test))throw Error('Rehearse streaming at normal speed with --voyage-test.')
+const hosted=publish||rehearsal
+const web=hosted?require('./web-output.cjs')(rehearsal):null
 const read = file => fs.readFileSync(file,'utf8')
 const src = files => files.split(' ').map(f=>read(f+'.js')).join('\n')
 const b64 = file => fs.readFileSync(file).toString('base64')
@@ -105,11 +109,10 @@ if(test){
  for(const [name,[,ranges]] of Object.entries(edits)){
     for(const [start,end]of ranges)times[name]-=(end-start)/24000
  }
- game+='\nconst takeSeconds='+JSON.stringify(times)+'\n'+src('sim audit test/sound-room test/shops test/image-static test/pose-study test/skin-study test/cloth-fit test/dance-shoes test/road-steps test/rig-stations test/trial-hands test/locker-hands test/pail-hands test/boat-hands test/landing-hands test/pilot-line test/wharf-hands test/cot-hands test/barn-hands test/bench-contact test/work-moves test/water-hands test/bank-hands radiance/emit')
+ game+='\nconst takeSeconds='+JSON.stringify(times)+'\n'+src('sim audit test/sound-room test/shops test/image-static test/pose-study test/skin-study test/cloth-fit test/dance-shoes test/road-steps test/rig-stations test/trial-hands test/locker-hands test/pail-hands test/boat-hands test/landing-hands test/pilot-line test/wharf-hands test/cot-hands test/barn-hands test/bench-contact test/work-moves test/water-hands test/bank-hands test/stone-hands test/linen-hands test/orchard-hands test/counter-hands test/tapping-hands test/pry-travel test/throwing-counters test/die-hands radiance/emit')
 }
 // The optional voyage test steers the game with keyboard and pointer events.
 // Neither its driver nor the simulation API goes into the player's file.
-const paced=process.argv.includes('--voyage-test')
 if(paced)game+='\n'+src('test/voyage test/circuit test/falloff')
 // Validate the original bytes before substituting content-addressed URLs.
 web?.split(plates,field,audio,takes)

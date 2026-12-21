@@ -71,7 +71,7 @@ function cheeseCloth(where,parts){
     bit(bar,coinShape,iron,x,0,0,.0215,.033,.0215).rotation.z=HALF
  }
  cyl(bar,walnut,0,0,0,.018,.441).rotation.z=HALF
- const assist={bar,progress:0,weight:0}
+ const assist={bar,progress:0,weight:0,ready:false}
  const hand=tableArm(where,'unclasp',true)
  const left=new V(),elbow=new V()
  function update(fill,carried,press,tear){
@@ -93,7 +93,7 @@ function cheeseCloth(where,parts){
     crushed.position.y=-.085+.087*fill
     const active=carried>.0001&&carried<.999
     assist.progress=move
-    assist.weight=smooth((carried-.199)/.22)*(1-smooth((carried-.584)/.207))
+    assist.weight=smooth((carried-.021)/.237)*(1-smooth((carried-.698)/.248))
     if(!active){hand.off();return}
     grip.getWorldPosition(left);where.worldToLocal(left)
     const amount=smooth((carried-.018)/.201)*smooth((1-carried)/.179)
@@ -264,7 +264,7 @@ function screwPressStand(a,base,t){
  const empty=2.493
  let start=-6,carried=-6,pressure=0,sound=0,switchAt=-6
  let tool='',blocked=false,pushing=0,spilled=0,leak=0,warned=0,flow=0
- let folded=false,some=false,lastCatch=0
+ let folded=false,some=false,lastCatch=0,waitingForElias=false
  let angle=0,changed=-20,handing=-8
  function begin(which){
     if(tool||blocked)return
@@ -340,6 +340,10 @@ function screwPressStand(a,base,t){
  a.part('slide',tray.grip,.138,slide,ready(3))
  a.area('rack',-.58,.127,-.013,.251,.224,slide,ready(3))
  function slide(){
+   // Returning to a loaded mill can put Elias at the far end of
+   // the aisle. Keep the pull and let him step up to the handle.
+   if(!tray.assist.ready){waitingForElias=true;return}
+   waitingForElias=false
    t.load=2;carried=time;switchAt=time;a.until=time+3.088
    impact(142);rustle(317,.81,.21)
    rustle(492,.813,.277,.792)
@@ -386,7 +390,7 @@ function screwPressStand(a,base,t){
     tool='';blocked=false
  }
  a.onEnd=()=>{
-    tool='';start=carried=switchAt=-8
+    tool='';waitingForElias=tray.assist.ready=false;start=carried=switchAt=-8
     a.walkToDoor=false
     angle=flow=pressure=pushing=spilled=leak=0
     a.grip=false
@@ -414,6 +418,7 @@ function screwPressStand(a,base,t){
     if(active()&&t.load===1&&t.revolutions>.37&&t.revolutions<.97&&time-lastCatch>2.47&&!turning&&!listening()&&!some){
        some=true;once('apRollTurn')
     }
+    if(waitingForElias&&active()&&t.load===3&&tray.assist.ready)slide()
     const moved=t.load===2?clamp((time-carried)/1.671):0
     const placed=t.load===2?smooth((time-carried-1.721)/.746):0
     if(active()&&t.load===2&&!a.endAt&&time>=a.until){

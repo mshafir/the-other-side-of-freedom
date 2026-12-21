@@ -110,6 +110,35 @@ window.tryBucket=({hz=60,drop=false,reach=0,knee=false,lean=0,pull=.927,breakOff
        pic++
     }
  }
+ // Follow the pail after it has left Boston's hands. Hannah steps
+ // backwards while turning towards Beth, who takes it next.
+ if(b.emptying===pc){
+    const person=h.g
+    h.wait=0;person.yaw=h.turned
+    b.stopping=b.ready=true;b.chain=b.rally=0
+    const prior=[new V(),new V()]
+    let up=[false,false]
+    while(pc.progress<1.067){
+       const dt=1/hz
+       time+=dt
+       carryPail(pc,b,false,dt)
+       reaching(h,b,dt)
+       for(const [k,arm] of person.gear.hands.entries()){
+          const w=person.gear.power.value.getComponent(k)
+          const t=pc.progress
+          if(w>.75){
+             point.subVectors(arm.elbow,arm.shoulder)
+             view.subVectors(arm.toHand,arm.elbow)
+             peak('relayFlex',point.angleTo(view)*180/PI,t)
+             peak('relayGap',arm.dest.distanceTo(arm.contact)*person.h*1000,t)
+             peak('relayClose',-arm.contact.x*person.h,t)
+             if(up[k])peak('relayElbow',arm.elbow.distanceTo(prior[k])*person.h/dt,t)
+          }
+          up[k]=w>.75
+          prior[k].copy(arm.elbow)
+       }
+    }
+ }
  pc.visible=false;crouch=false
  for(let a of alarmHands)a.hand.visible=false
  relayPoint(false,0,bucketPost)

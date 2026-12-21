@@ -18,6 +18,9 @@ ferryScow.position.set(-22.59,.102,-5.36)
 // single moving surface through a change of work on the Brunswick bank.
 // A cut to another day or the night escape sets its own tide directly.
 let lastBankLevel=-10,bankDay=-1
+function streetTide(dt){
+ return bankLevel([.306,.223,-.038][journey.day]+.071*cos(time*.062),dt)
+}
 function bankLevel(target,dt){
  const continuous=bankDay===journey.day&&time>lastBankLevel&&time-lastBankLevel<.159&&dt>0
  lastBankLevel=time;bankDay=journey.day
@@ -38,8 +41,13 @@ function ferryWork(dt){
 function beginRowTask(kind,u,v,angle,extra={}){
  chart=false;showChart();keys={};action=null;crouch=false
  rowTask={kind,angle,got:0,begin:time,v:0,rudder:0,stroke:0,lift:0,last:-2,from:[x,z,yaw],...extra}
- x=u;z=v;yaw=angle;pitch=-.328;bow.visible=true
- setSkiffReady(true);rowingBody.rotation.y=0
+ x=u;z=v;yaw=angle;pitch=kind==='channel'?(extra.resume?-.191:-.213):-.328
+ // A render can land between cutting free and the first oar update.
+ // Solve the resting grip here, before the old freight pose can show.
+ rowingBody.rotation.y=0
+ if(kind==='cargo')trimFreight(rowTask,0,false)
+ placeRower(rowTask,0,false,false,0)
+ bow.visible=true;setSkiffReady(true)
  seating.visible=frontRope.visible=kind!=='cargo'
  staff.visible=false
  if(kind==='rescue'){
@@ -96,6 +104,9 @@ function stepOars(dt){
  }
  x=a;z=b
  if(r.kind!=='channel')ferryHasWay(r)
+ placeRower(r,dt,thrust,brake,side)
+}
+function placeRower(r,dt,thrust,brake,side){
  bow.position.set(x,sea+.039*sin(time*2.14),z)
  bow.rotation.set(.016*sin(time*1.69),r.angle,.015*cos(time*1.741)+.025*r.rudder+side*.083,'YXZ')
  pullTogether(r,dt,thrust,brake)

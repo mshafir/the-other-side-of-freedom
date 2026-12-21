@@ -52,7 +52,7 @@ function rigAtSea(){
  meal.visible=false
  bit(meal,cube,oak,0,0,0,1.223,.068,.477)
  const service=whalerMeal(meal)
- const distant=cast(root,'sloop',-109,-201,.66,12.93)
+ const distant=cast(root,'sloop',-22,-168,.66,12.93)
  distant.position.y=-1.35
  const debris=groupAt(root,1.2,0,-96)
  threadLine(debris,-2.442,.093,0,2.5,.873,1.128,.188,0x5a3722)
@@ -76,7 +76,7 @@ function beginPilot(checkpoint=null){
  const art=earlyBoats??=rigAtSea()
  const {locker,service,boarders,mates,root,sail,pilot,man,hamper,cover,sack,belay,spy,line,stitches,low,patch,ship,cox,watchmen,meal,distant,debris,helmsman,aboard}=art
  let a={kind:"pilot",u:.281,v:4.558,step:0,interact:true,hand:0,zoom:false,view:true,along:0,seen:0,
-    steady:0,hold:0,pulling:0,stitch:0,stay:0,eye:1.571,haul:1,wet:0,art,bite:0,taste:0,glassAt:0,throwAt:-10,lastStep:0,lastBump:0,pressure:0,slack:false}
+    steady:0,hold:0,pulling:0,stitch:0,stay:0,eye:1.571,haul:1,wet:0,art,bite:0,taste:0,throwAt:-10,lastStep:0,lastBump:0,pressure:0,slack:false}
  a.speaker=role=>role==='mate'?man:role==='cox'?cox:null
  const hints=[
   'On your right, beside the sailor. Walk closer and open the wooden bread box with E.',
@@ -95,7 +95,7 @@ function beginPilot(checkpoint=null){
  ]
  a.hint=()=>a.step===4&&a.watchReady?'You have the watch. C to raise the glass. Find two lights and keep them in view, or lower it to wait for morning.':hints[a.step]
  function step(n,...texts){
-   a.step=n;a.stay=0;a.guideAt=0;a.hold=0;a.glassAt=time
+   a.step=n;a.stay=0;a.guideAt=0;a.hold=0
    // The crew can see what is in Boston's hands. Never let a backlog
    // of instructions describe something he finished several steps ago.
    if(n<=9){
@@ -128,13 +128,13 @@ function beginPilot(checkpoint=null){
  }
  a.undo=()=>{
    if(a.hinge||a.step===2&&a.bundle&&!a.bundle.clear)return
-   if(a.step===5||a.step===4&&a.watchReady){a.zoom=!a.zoom;a.steady=0}
+   if(a.step===5||a.step===4&&a.watchReady){a.zoom=!a.zoom;a.steady=0;a.bearing=null}
    else if(a.step<10)crouch=!crouch
  }
  a.onEnd=()=>{
    art.actions.set.visible=false
    root.visible=false;water.material.uniforms.ocean.value=0
-   $('glass').hidden=true
+   $('glass').hidden=true;$('glass').style.opacity=''
    document.body.classList.remove('crossing')
    night=0;sea=.306;light()
    inPrologue=false;hush();resetStreet()
@@ -162,10 +162,13 @@ function beginPilot(checkpoint=null){
    a.pulling=1
    if(!a.slack&&a.pressure>.64&&a.stay>3.3)say('pMiss')
  }
+ function morningView(){
+    pitch=-.031;yaw=-.127
+ }
  function grasp(){
     a.haul=1
     speech("pRelief");step(6,'pHail','pEasy')
-    a.zoom=false;$('glass').hidden=true
+    a.zoom=false
  }
  function standBy(p,offset,reachDist,r,fn){
    const q=p.localToWorld(new V(...offset))
@@ -177,24 +180,25 @@ function beginPilot(checkpoint=null){
    let g=C.getWorldDirection(new V())
    const dot=p=>g.dot(p.sub(C.position).normalize())
    const front=dot(picked)
-   if(a.zoom){
-     if(dot(distant.localToWorld(new V(0,.42,0)))>.9982)say("pWrong")
-     if(dot(debris.localToWorld(new V(0,.46,0)))>.9984)say("pDrift")
+   if(a.zoom&&!a.seen&&(a.scope??0)>.715){
+     // Let the glass pass over other objects without calling them out.
+     const bearing=dot(distant.getWorldPosition(new V()).add(new V(0,6.25,0)))>.9982?'pWrong':
+        dot(debris.localToWorld(new V(0,.46,0)))>.9984?'pDrift':null
+     if(a.bearing!==bearing){a.bearing=bearing;a.acquired=time}
+     if(bearing&&time-a.acquired>.33)say(bearing)
      if(front>.99834)a.steady+=dt
      else a.steady=Math.max(0,a.steady-2*dt)
      if(a.steady>1.35&&!a.seen){a.seen=1;converse('pMen','pStop','pFlag','pTaken')}
-     if(a.seen&&!listening()&&a.step===5)grasp()
    }
    if(!a.zoom)action=()=>a.zoom=true
-   if(a.zoom&&a.seen&&!listening()&&a.step===5)grasp()
-   if(a.seen&&time-a.glassAt>4&&!listening()&&a.step===5)grasp()
+   if(a.seen&&!listening())grasp()
    const p=ship.getWorldPosition(new V())
    if(!a.seen&&time>a.lastBump){
      a.lastBump=time+2.1
      let r=Math.atan2(C.position.x-p.x,C.position.z-p.z)
      for(let w of [0,.31])rustle(735,.49,.264,w,clamp(-sin(r-yaw)))
    }
-   if(!a.seen&&a.stay>16&&!listening())say('pEye')
+   if(!a.seen&&!a.steady&&a.stay>16&&!listening())say('pEye')
    let dir=normTurn(Math.atan2(C.position.x-p.x,C.position.z-p.z)-yaw)
    let hint=abs(dir)<.087?'Straight ahead':dir<0?'Oars to the right':'Oars to the left'
    $("stance").textContent=a.seen?'':(a.zoom?(a.steady>0?'Hold steady':a.stay>17?hint:'C   Lower glass'):'C   Raise glass')
@@ -272,9 +276,12 @@ function beginPilot(checkpoint=null){
    art.heaving.lean(a,target)
    C.position.copy(target)
    C.rotation.set(pitch+.0031*sin(time*1.85),yaw,(a.zoom?.003:(prefs.still?0:.29*pilot.rotation.z)))
-   const focused=a.zoom&&(a.scope??0)>.615
-   C.fov+=((focused?12.4:68)-C.fov)*clamp(dt*12)
-   $('glass').hidden=!focused
+   // The rim leaves the eye with the tube. Reversing a partial lift
+   // should also reverse the same change of focus.
+   const near=n>=4&&n<=6?a.scope??0:0,mask=$('glass')
+   C.fov=68-55.6*smooth((near-.427)/.573)
+   mask.hidden=near<=.566
+   if(!mask.hidden)mask.style.opacity=String(smooth((near-.566)/.273))
    C.updateProjectionMatrix();C.updateMatrixWorld(true)
    x=C.position.x;z=C.position.z
    art.pair.atEnd(a,dt)
@@ -314,7 +321,12 @@ function beginPilot(checkpoint=null){
    locker.tick(a)
    art.offing.set(a)
    distant.visible=debris.visible=n===5
-   distant.rotation.z=.023*sin(time)
+   if(n===5){
+      // Keep the retreating sail clear of the near edge of our own canvas.
+      const away=82*(1-Math.exp(-a.stay/116))
+      distant.position.set(-22-.08*away,-1.35+.038*sin(time*1.43),-168-away)
+      distant.rotation.z=.023*sin(time)
+   }
    if(art.heaving.go(a,dt))step(9,'pTrust','pWait','pFoot')
    meal.visible=n>=10
    service.tick(a,dt,()=>step(11,'pShare','pName'))
@@ -372,7 +384,7 @@ function beginPilot(checkpoint=null){
      })
      if(a.watchReady&&!a.zoom&&!action)action=()=>a.undo()
      if(nightWatchReady(a,dt))fade('The ninth morning',()=>{
-       pitch=-.042;yaw=.369;a.u=.388;a.v=-3.395;keys={};a.zoom=false;crouch=false;a.scope=0
+       morningView();a.u=.388;a.v=-3.395;keys={};a.zoom=false;crouch=false;a.scope=0
        step(5,'pWake','pFine')
      })
      if(!a.watchReady&&!listening())$('stance').textContent='Take the glass at the bow'
@@ -418,8 +430,10 @@ function beginPilot(checkpoint=null){
     const p=checkpoint
     if(p.step>0){
       hush();Object.assign(a,{step:p.step,u:p.u,v:p.v,hand:p.hand,along:p.along,bite:p.bite,
-        glassAt:time,gust:time,throwAt:time-2.56,watchReady:p.step>=5,haul:p.step>6?.015:p.step===3?.084:1})
+        gust:time,throwAt:time-2.56,watchReady:p.step>=5,haul:p.step>6?.015:p.step===3?.084:1})
       pitch=p.pitch;yaw=p.yaw
+      // The original ninth-morning checkpoint looked straight into the jib.
+      if(p.step===5&&yaw===.369&&pitch===-.042)morningView()
       if(p.step===8)art.heaving.take(a,true)
       a.enteredLate=p.step>=10
       a.presenting=p.step===10&&!a.bite

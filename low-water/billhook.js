@@ -27,15 +27,18 @@ function derrickMovement(o,dt){
     dir=above+(1.837+n*.275-above)*smooth(t/5.856)
     y=flourHigh+(flourRest-flourHigh)*smooth((t-5.807)/2.503)
  }else if(anim==='done'){
-    dir=.762
-    y=1.297
+    // The third load used to teleport the empty hook across the
+    // wharf, turning the handle almost a revolution in a frame.
+    // A return visit finds it already stowed.
+    dir=above+(.762-above)*(o.stow?smooth(t/3.4):1)
+    y=flourHigh+(1.297-flourHigh)*(o.stow?smooth((t-1.692)/2.014):1)
  }
  const s=sin(dir),c=cos(dir)
  o.jib.rotation.y=-dir
  const h=y+hookGap+hang
  const back=o.boltHeight??h
  const hoisting=clamp(abs(h-back)/Math.max(.001,dt)*2.261)
- o.drum.rotation.x+=(h-back)*2/.182
+ o.drum.rotation.x+=(h-back)*2/wharfCrank.wound
  if(abs(o.drum.rotation.x-(o.sounded??0))>1.046){
     o.sounded=o.drum.rotation.x
     const d=dist(o.u,o.v),pan=soundPlace(o.u,o.v)
@@ -49,7 +52,7 @@ function derrickMovement(o,dt){
     }
  }
  o.boltHeight=h
- const snap=anim==='done'||anim==='ready'||anim==='land'&&t<1.211
+ const snap=anim==='done'&&!o.stow||anim==='ready'||anim==='land'&&t<1.211
  const apex=quayCross.set(o.reach*s,4.34,-o.reach*c)
  // A suspended mass catches up with the moving jib. Damping from the
  // line in the boatman's hand increases as the barrel nears the gunwale.
@@ -150,17 +153,20 @@ function wharfHands(o,dt,power){
  const t=o.elapsed,anim=o.mode
  const turn=o.drum.rotation.x
  const u=o.u+1.179
- const v=o.v+1.158+.047*sin(turn)
+ const {throw:reach,depth,height}=wharfCrank
+ const v=o.v+depth+.444
  const toward=normTurn(Math.atan2(x-u,z-v)-PI)
  const watch=calm&&g===activeFace
- const atWork=anim!=='done'
+ const easing=anim==='done'?Math.max(0,t-(o.stow||-1.33)):0
+ const atWork=anim!=='done'||easing<.568
+ const heldFast=1-smooth(easing/.568)
  const lean=.178+power*(.227+.146*cos(turn))
- g.gear.fold.value=(.154+.043*(1-cos(turn)))*(atWork?1:1-smooth(t/.563))
- moveOnDeck(g,u,.78,v,PI+(atWork?0:clamp(toward,-1.786,1.786)),watch?toward:.27,0,turn,dt,lean)
+ g.gear.fold.value=(.19-.048*sin(turn)-.034*cos(turn))*heldFast
+ moveOnDeck(g,u,.78,v,PI+smooth((easing-.486)/.84)*clamp(toward,-1.786,1.786),watch?toward:.27,0,turn,dt,lean)
  if(g.group.visible){
     for(let k=0;k<2;k++){
-       const p=quayPoint.set(k?-.134:.132,1.067+.262*cos(turn),v-o.v-(.748+.262*sin(turn)))
-       g.gear.grip(k,p,atWork?1:clamp(1-t),.372,-.644,-.222)
+       const p=quayPoint.set(k?-.134:.132,height+reach*cos(turn),v-o.v-(depth+reach*sin(turn)))
+       g.gear.grip(k,p,heldFast,.774,-.313+.26*cos(turn),-.057,.536)
     }
  }
  const n=Math.min(o.count,2)
@@ -238,6 +244,9 @@ function takeBrake(o){
      C.rotation.set(pitch,yaw,0)
      o.grasp=smooth((a.t-.111)/.838)
      if(a.laid)o.grasp*=1-smooth((time-a.laid-.811)/.914)
+     // Keep the tide running under the scow. Otherwise it catches up
+     // in one frame as the camera hands back control, jerking the crank.
+     sea=streetTide(dt)
      water.material.uniforms.t.value=time;water.position.y=sea
      turnBrake(o,dt)
    },
@@ -285,6 +294,7 @@ function getReady(o){
  o.log=(journey.crane??={})[o.day]??={done:0}
  o.count=Math.min(3,o.log.done)
  o.mode=o.count>=3?'done':'ready'
+ o.stow=0
  o.elapsed=o.press=o.speed=o.grasp=0
  o.swing=new V();o.boltHeight=null;o.sounded=null
  o.feet=.123;o.begun=false;o.shock=false;o.dust=0;o.suggest=o.askSoon=o.waiting=false
@@ -371,7 +381,7 @@ function advanceWindlass(o,dt,d,manual){
        }
     }
  }else if(mode==='land'&&t>4.034){
-    if(o.count===2){o.count=3;go('done')}
+    if(o.count===2){o.count=3;o.stow=3.728;go('done')}
     else go('home')
  }else if(mode==='home'&&t>8.336){
     o.count++;go('ready')

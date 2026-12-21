@@ -34,7 +34,7 @@ function resumeChannel(){
  putPainterAway()
  beginRowTask('channel',u,v,a,{resume:true})
  if(!k&&!journey.onStage)speech('away')
- pitch=-.191;exposure=0
+ exposure=0
  if(journey.onStage){
     Object.assign(onPier,{x:islandX-4.519,z:134.23,angle:2.14})
     bringAlongside(rowTask,true)

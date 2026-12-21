@@ -53,14 +53,20 @@ function gatheringCloth(parent){
    p.needsUpdate=true
    piece.computeVertexNormals()
  }
- const hands=[tableArm(parent,'grip',true),tableArm(parent)]
- const end=new V(),socket=new V()
+ const hands=[tableArm(parent,'unclasp',true),tableArm(parent,'unclasp')]
+ const end=new V(),socket=new V(),rest=new V()
  function hold(index,ease,high){
     const hand=hands[index],s=index?1:-1
     if(ease<=.015)return hand.off()
     layout(index,.995,pt)
-    pt.y+=.006+.112*(1-ease)
-    pt.z+=.463*(1-ease)
+    pt.y+=.006
+    // A fixed distance back could still leave a fist in the middle of
+    // the picture when the camera was following the raised cloth.
+    if(ease<1){
+       pt.lerp(belowFrame(parent,rest,s,.264),1-ease)
+       pt.y+=.061*sin(PI*ease)
+    }
+    hand.hand.userData.release(.812*(1-smooth((ease-.762)/.237)))
     const angle=s*(.201-.245*high)+.23*s*(1-ease)
     const narrow=clamp(1.321/C.aspect-1.121)
     end.set(s*(.415+narrow*.342),.308+high*.224+narrow*.258,1.075+narrow*.338)

@@ -21,6 +21,8 @@ The web version streams dialogue as you play. For the offline version, unzip the
 - [Controls, saves, notes and accessibility](low-water/README.md) · [Player’s guide](review/Low-Water-guide.md) · [A two-hour route](review/Low-Water-guide.md#an-afternoon-in-brunswick)
 - [King’s account and contemporary evidence](review/Brunswick-evidence.md) · [The original documents](low-water/archive/README.md)
 - [How we reconstructed the town](review/Brunswick-making.md) · [Inside the houses and workshops](review/Behind-the-counters.md)
+- [At work in Brunswick, two minutes of play with sound](https://github.com/mshafir/the-other-side-of-freedom/releases/download/v1.0.1/At-work.mp4) · [English captions](review/Movement-views/At-work.srt)
+- [Taking turns at Martin’s board and Cilla’s table](https://github.com/mshafir/the-other-side-of-freedom/releases/download/v1.0.1/Taking-turns.mp4) · [English captions](review/Movement-views/Taking-turns.srt)
 - [Movement and image comparisons](review/Movement-audit.md) · [Before and after](https://github.com/mshafir/the-other-side-of-freedom/releases/download/v1.0.0/Movement.mp4)
 
 The story includes captivity, enslavement and the threat of forced separation. Supporting characters, conversations and much of the work in town are dramatized. King describes two crossings. We do not know his exact route. **History** in the game opens the original printed pages, maps and newspapers.

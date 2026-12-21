@@ -40,10 +40,17 @@ function visitingCustomers(){
  function sceneWord(id){
     return typeof id==='string'&&(/^(tray|root[A-Z])/.test(id))
  }
- function stop(delay=9){
+ function stop(delay=9,leaving=false){
     if(!current)return
     const {visitor:g,host:h,word,participants,active,step}=current
-    if(active&&(!current.ended||step+1<moments[word])&&(sceneWord(voiceId)||sceneWord(queue[0])))hush()
+    if(active&&(!current.ended||step+1<moments[word])){
+       // Leaving the stall ends the exchange. Let the current speaker
+       // finish at street volume while the player is still within earshot.
+       if(sceneWord(voiceId)){
+          if(leaving)leaveCaller(roleOf(voiceId),Math.min(dist(g.x,g.z),dist(h.x,h.z)))
+          else hush()
+       }else if(sceneWord(queue[0]))queue=queue.filter(id=>!sceneWord(id))
+    }
     for(let person of participants){
        if(!person)continue
        person.bargain=null
@@ -306,7 +313,8 @@ function visitingCustomers(){
     }
     const t=current,g=t.visitor,h=t.host,near=Math.min(dist(g.x,g.z),dist(h.x,h.z))
     const targetRange=dist(...t.goal)
-    if(g.reclaim||g.led||targetRange>18||g.hidden||h.hidden)return stop(3.54)
+    if(g.reclaim||g.led||g.hidden||h.hidden)return stop(3.54)
+    if(targetRange>18)return stop(3.54,true)
     if(!t.arrival){
        if(time-t.start>39.851)return stop(5.15)
        return
@@ -321,7 +329,7 @@ function visitingCustomers(){
        return
     }
     if(listening()&&!sceneWord(voiceId)&&voiceId!=null&&!t.lines.includes(queue[0]))return stop(5.32)
-    if(near>11.326)return stop(7.68)
+    if(near>11.326)return stop(7.68,true)
     ambientDue=Math.max(ambientDue,time+1.774)
     const part=t.lines.indexOf(voiceId)
     if(part>t.step){

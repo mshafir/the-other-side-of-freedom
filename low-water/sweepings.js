@@ -121,7 +121,7 @@ const sweepings=(()=>{
     }
  }
  function moveRound(dt){
-    const other=pending()&&!shade?1:0
+    const other=(pending()||a?.kind==='corners')&&!shade?1:0
     entering=clamp(entering+Math.sign(other-entering)*dt*.578)
     // She steps round the end of the table, rotating the bag with
     // her shoulders. Both hands stay on their own side of the rim.
@@ -206,8 +206,27 @@ const sweepings=(()=>{
        rustle(533,.236,.09)
        edges[piece]=1
     }
+    function layFlat(){
+       a.ending=true
+       a.lower={at:time,left,right,tip}
+       a.endAt=time+1.107
+    }
+    function putBack(){
+       // After the seed starts falling it runs down the fold on its own.
+       if(a.ending||step===2)return
+       if(!grasp[0]&&!grasp[1])return endActivity()
+       layFlat()
+    }
     function frame(dt){
        work(dt,1)
+       const lower=a.lower
+       if(lower){
+          const age=time-lower.at
+          const slope=1-smooth((age-.075)/.562)
+          const loose=1-smooth((age-.16)/.584)
+          left=lower.left*loose;right=lower.right*loose
+          tip=lower.tip*slope
+       }
        const entry=smooth(a.t/.613)
        const rise=prefs.still?.477:smooth((tip+.791*Math.min(left,right))*.558)
        const extra=tableScale(a,1.59,68+12*entry,1.095)-1
@@ -216,11 +235,11 @@ const sweepings=(()=>{
        C.rotation.set(-.543-.043*extra-.256*rise,-.093*rise/(1+extra*.714),0,'YXZ');C.quaternion.slerp(angle,1-entry)
        C.updateMatrixWorld(true)
        if(a.t>.611&&first){take(first);if(edges[0]||edges[1])first=0}
-       if(a.ending){
-          if(time>a.endAt-.526){
-             fold.hold(0,clamp((a.endAt-time)*1.946),1)
-             fold.hold(1,clamp((a.endAt-time)*1.946),1)
-          }
+       if(lower){
+          fold.move(left,right,tip)
+          if(pending())grain.pourSheet(fold,0,bag)
+          const reach=1-smooth((time-lower.at-.667)/.398)
+          for(let i=0;i<2;i++)fold.hold(i,smooth(grasp[i]*1.971)*reach,tip)
           return
        }
        for(let i=0;i<2;i++){
@@ -256,14 +275,14 @@ const sweepings=(()=>{
        grain.pourSheet(fold,slide,bag)
        bench.purse.fill.position.y=.145+slide*clamp(amount/360,.1)*.091
        if(slide===1){
-          a.ending=true;a.endAt=time+.716
+          layFlat()
           c.seedCollected=(c.seedCollected||0)+amount
           c.seedPending=0
           conversation('sweepSet','sweepLittle',amount>290?'sweepMuch':amount<65?'sweepFew':'sweepMore')
           saveWalk(true)
        }else action=()=>take()
     }
-    a={kind:'corners',low:crouch,table:true,hand:new T.Vector2(),streetAt:g,
+    a={kind:'corners',putBack,low:crouch,table:true,hand:new T.Vector2(),streetAt:g,
        from:[x,z,yaw,pitch],tick:frame,onStart(){conversation('sweepTwo')},
        onAim(){a.mouse=true},useKey:()=>take(),
        hint:()=>step<0?'Click the two corners nearest you or use A and D to take one in each hand.':

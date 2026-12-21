@@ -302,7 +302,7 @@ function fitStep(name,h,apron,rate){
 // aprons hang considerably farther back than the centre of the shoe.
 const skirtCuts={market:[.054,.125],baker:[.073,.17],kitty:[.083,.092],
  shepherd:[.096,.097],chandler:[.087,.1],maggie:[.102,.105],inn:[.117,.116],
- seam:[.115,.116],laundry:[.103,.112],mercy:[.12,.106],dyer:[.1,.102]}
+ seam:[.115,.116],laundry:[.103,.112],mercy:[.109,.106],dyer:[.1,.102]}
 function stepMovement(name,apron,braced){
  const coat=longCoats.has(name)
  return `

@@ -1435,6 +1435,65 @@ tests.noCatch=()=>tryFan(999,false,'none')
 tests.strawAgain=()=>tryFan(999,false,'return')
 tests.seedPointer=()=>tryFan(999,false,'mouse')
 
+function layDownTest(){
+ const f=sweepings
+ const {w}=tryFan(13,false,'none')
+ const arms=testHands.filter(p=>p.hand.parent===f.root)
+ check(arms.length===2,'Missing hands '+arms.length)
+ let seen=0,entries=0,speed=0,edge=10,lowest=100
+ const last=[null,null],pt=new V()
+ function watch(dt){
+    update(dt)
+    C.updateMatrixWorld(true)
+    arms.forEach(({hand},i)=>{
+       const was=last[i],now=hand.visible?hand.getWorldPosition(new V()):null
+       if(was&&now)speed=Math.max(speed,was.distanceTo(now)/dt)
+       if(!!was!==!!now){
+          const ndc=pt.copy(now||was).project(C)
+          edge=Math.min(edge,Math.max(abs(ndc.x),abs(ndc.y)))
+          if(now)entries++
+       }
+       if(now){
+          seen++
+          lowest=Math.min(lowest,now.y-f.y)
+       }
+       last[i]=now
+    })
+ }
+ function wait(span,hz){
+    for(let i=0;i<Math.ceil(hz*span);i++)watch(1/hz)
+ }
+ const still=prefs.still
+ for(let n=0;n<7;n++){
+    const hz=[24,60,120][n%3]
+    prefs.still=n%2===1
+    if(n){
+       attn(f.u,f.v+.123,.198,f.y+.059)
+       check(activity?.kind==='corners','Missing cloth '+n)
+       wait(.922,hz)
+    }
+    keys.KeyA=true;wait(n===0?.16:.738,hz);keys={}
+    if(n>1){
+       keys.KeyD=true;wait(.714,hz);keys={}
+       if(n>2){
+          activityKey('KeyE');keys.KeyE=true
+          wait([.127,.334,.541,.87][n-3],hz);keys={}
+       }
+    }
+    activityKey('Space')
+    wait(2.423,hz)
+    check(!activity&&!last[0]&&!last[1],'Still holding '+n)
+    const c=journey.comments
+    if(n<6)check(c.seedPending===w&&!c.seedCollected,'Lost or duplicated seed '+[n,w,c.seedPending])
+    else check(!c.seedPending&&c.seedCollected===w,'Lost the pour '+c.seedCollected)
+ }
+ prefs.still=still
+ check(entries===12&&edge>1.01&&speed<5.5&&lowest>-.019,'Cloth release '+[entries,edge,speed,lowest])
+ return {entries,edge,speed,lowest,seen}
+}
+tests.layDown=layDownTest
+
+
 
 // Ralph's chest. Stage numbers correspond to the saved state. Views above
 // twelve keep playing the activity to inspect the same objects in motion.
@@ -1782,3 +1841,63 @@ tests.hogsheadTap=()=>kegTest(true)
 tests.hogsheadBack=()=>kegTest(true,false,false)
 tests.hogsheadOffer=()=>kegTest(false,false,true)
 tests.hogsheadRush=()=>kegTest(false,true)
+
+// Check the wide view that immediately follows a close view. A sleeve can
+// be out of frame at the table and reach the ceiling a frame later.
+tests.clearBenches=()=>{
+ if(activity)endActivity()
+ if(room)leave()
+ let benches=0,exits=0,hands=0,interiors=0
+ const isHand=o=>testHands.some(f=>f.hand===o)
+ function clear(b,when){
+    const seen=[]
+    b.work.traverseVisible(o=>{if(isHand(o))seen.push(o)})
+    check(!seen.length,'Hand left behind at '+room+' '+when)
+    exits++
+ }
+ for(const kind of Object.keys(trades)){
+    enter(kind);hush()
+    interiors++
+    const b=indoor.counter
+    if(kind==='wash'){
+       check(!b?.task,'Unexpected indoor laundry task')
+       leave();hush()
+       continue
+    }
+    check(b?.work&&b.task,'Missing bench '+kind)
+    beginBench(b);advance(.354);hush()
+    stand()
+    clear(b,'on standing')
+    b.work.traverse(o=>{if(workHands.has(o))hands++})
+    benches++
+    leave();hush()
+ }
+ check(interiors===19&&benches===18&&hands>=45,'Incomplete counter inspection '+[benches,hands])
+ const t=tale('apple')
+ t.stage=4;t.uncovered=2
+ enter('homeFarm');hush()
+ const b=indoor.counter
+ let interruptions=0
+ for(const mode of ['ours','theirs','finish']){
+    t.complete=false;t.bees=true
+    beginBench(b);hush();advance(.24)
+    touchItem('claim2',mode==='ours'?.406:1.473)
+    const isOurs=mode==='ours'
+    if(!isOurs){hush();speech('apTrees');advance(.38,.02)}
+    let raised=false
+    b.work.traverseVisible(o=>{
+       if(isHand(o)&&!!o.userData.skinTone!==isOurs)raised=true
+    })
+    check(raised,'Expected pointing hand '+mode)
+    if(mode==='finish'){
+       advance(3.54,.02)
+       check(!activity,'Farm table did not release')
+    }else{stand();interruptions++}
+    clear(b,mode)
+    hush()
+    beginBench(b);advance(.11);clear(b,'on return')
+    stand();hush()
+ }
+ leave()
+ return {interiors,benches,exits,hands,interruptions}
+}

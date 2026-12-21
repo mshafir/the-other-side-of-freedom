@@ -44,9 +44,11 @@ function porchFace(g,dt,watch=false){
  g.group.position.set(g.x,g.sitFloor,g.z)
  g.pace(0,0,g.look-body,g===activeFace,g===activeFace?.219:0)
  if(g.gear){
+   g.greeting=clamp((g.greeting||0)+(g===activeFace?1:-1)*dt*3.913)
    for(let i of [0,1]){
      const sign=i?-1:1
-     let rise=(g===activeFace&&i===0?.047+.031*sin(time*6.33):.008*cos(time*2.19))
+     const lead=i?0:smooth(g.greeting)
+     const rise=lead*(.047+.031*sin(time*6.33))+(1-lead)*.008*cos(time*2.19)
      if(g===winnie||g===mrsScudder||g===jemima){
        const high=g===jemima?.611:g===winnie?.613:.592
        const palm=g===winnie?.148:g===jemima?.117:.105
@@ -55,7 +57,7 @@ function porchFace(g,dt,watch=false){
        // His casting hand has a single owner while sitting at the board.
        // A second target from the idle pose would restart its return.
        if(i&&activity?.kind==='pitch'&&!activity.counterOnly)continue
-       const h=g.h*.199+g.pod.level-g.sitFloor+.708
+       const h=g.h*.199+g.pod.level-g.sitFloor+.756
        g.gear.grip(i,new V(.205*sign,h+.019+rise,.469+rise*.221),1,.883,-.221,.186)
      }else{
        g.gear.grip(i,new V(.144*sign,.621+g.h*.199+rise,.316),1,.883,-.315,.162)

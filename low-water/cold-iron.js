@@ -31,7 +31,8 @@ function oldPincers(root,materials){
  other.scale.x=-1
  const inv=new T.Quaternion()
  const sideAxis=new V(),ringAxis=new V(),backAxis=new V(),frame=new T.Matrix4()
- const tail=new V(),out=new V(),temp=new V()
+ const tail=new V(),out=new V(),temp=new V(),low=new V()
+ const ropeTurn=new T.Quaternion().setFromEuler(new T.Euler(.177,-HALF+.163+.11*.039,-.274,'YXZ'))
  const from=new V(2.226,3.541,3.754)
  const f=new T.Euler(0,PI+.521,.019,'YXZ')
  const down=new T.Quaternion().setFromEuler(f)
@@ -75,7 +76,9 @@ function oldPincers(root,materials){
        hand.quaternion.copy(kit.quaternion).multiply(across)
        if(grasp<1){
           const open=1-grasp
-          hand.position.x-=.309*open;hand.position.z+=.237*open*handed
+          // A player can take the nearest nail while looking straight
+          // down. Enter through the lower edge even at that angle.
+          hand.position.lerp(belowFrame(root,low,handed,.277),open)
           hand.position.y+=.047*sin(open*PI)
        }
        prop(hand,cuff,handed)
@@ -87,15 +90,21 @@ function oldPincers(root,materials){
     if(!other.visible)return
     other.position.copy(at)
     other.position.y+=.031*rise
-    if(t<1){other.position.x-=.497*(1-t);other.position.y+=.065*sin(PI*t);other.position.z+=s*.166*(1-t)}
+    if(t<1){
+       other.position.lerp(belowFrame(root,low,s),1-t)
+       other.position.y+=.086*sin(PI*t)
+    }
     other.rotation.set(.134+rise*.091,-1.41,1.472*s,'YXZ')
     prop(other,upCuff,s)
  }
- function take(t,at,vertical=false,tilt=0,axis=null,out=null){
+ function take(t,at,vertical=false,tilt=0,axis=null,out=null,transfer=0){
     fist.visible=t>.026
     if(!fist.visible)return
     fist.position.copy(at)
-    if(t<1)fist.position.lerp(elbow(1),.713*(1-t))
+    if(t<1){
+       fist.position.lerp(belowFrame(root,low),1-t)
+       fist.position.y+=.051*sin(PI*t)
+    }
     if(axis){
        ringAxis.copy(axis).normalize()
        backAxis.set(-1,-.139,.236)
@@ -103,6 +112,7 @@ function oldPincers(root,materials){
        sideAxis.crossVectors(ringAxis,backAxis).normalize()
        backAxis.crossVectors(sideAxis,ringAxis)
        fist.quaternion.setFromRotationMatrix(frame.makeBasis(sideAxis,ringAxis,backAxis))
+       if(transfer)fist.quaternion.slerp(ropeTurn,transfer)
     }else fist.rotation.set(.177,-HALF+.163+.11*tilt,vertical?-.274:-1.456+tilt,'YXZ')
     prop(fist,downCuff,1)
  }

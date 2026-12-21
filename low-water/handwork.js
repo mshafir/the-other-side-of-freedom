@@ -87,6 +87,9 @@ function handOnTable(where,{far=false,pale=false,coat=null,point=false,reach=.31
    }else level=Math.max(0,level-step/.319)
    show(destination,smooth(level),0,roll,floor,turn,tilt)
  }
+ workHands.set(hand,()=>{
+   off();level=0;last=previous=-1
+ })
  return {hand,show,off,indicate}
 }
 
@@ -139,6 +142,7 @@ function tableArm(parent,model='grip',left=false,{pale=false,coat=null}={}){
     sleeve.quaternion.setFromUnitVectors(up,back.normalize())
  }
  const jointQ=new T.Quaternion()
+ workHands.set(hand,off)
  return {hand,sleeve,show,off}
 }
 

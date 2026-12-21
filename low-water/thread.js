@@ -62,8 +62,7 @@ function mending(a,table,t){
    if(cells)cells.visible=false
    level=t.seam
    if(level>=3){
-     needle.off()
-     hem=openTheHem(table)
+     hem=openTheHem(table,needle.finish())
      turning=activity===a?time:-4
      return
      return
@@ -184,7 +183,11 @@ function mending(a,table,t){
  a.status=()=>level>2?'Martha Hyde':(level+1)+' / 3   ·   '+(active<0?'Pick up a thread by the knot':'Stitch to the matching knot')+'   ·   '+(n*m-t.paths.flat().length)+' open'
  a.update=dt=>{
    refresh()
-   if(level>2){hem.show(clamp((time-turning)/.886));return}
+   if(level>2){
+      const elapsed=time-turning
+      hem.show(clamp((elapsed-.429)/.956),smooth(elapsed/.429))
+      return
+   }
    needle.through(active,pegs,t,dt)
    let l=0
    for(let k=0;k<t.paths.length;k++)for(let j=1;j<t.paths[k].length;j++){

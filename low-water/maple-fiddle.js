@@ -178,7 +178,9 @@ function mapleFiddle(room){
  string(cup,[-.011,.005,.039,-.012,.088,.043],.0016,glaze)
  joinByMaterial(cup,tin);joinByMaterial(cup,glaze)
  const under=softSpot(room,1.556,-1.924,.733,.33,.815,.741)
- const contact=softSpot(room,1.084,-1.809,.209,.207,.815,.765)
+ // Both beats sit within a forearm's reach of the near edge.
+ const tinAt=new V(1.043,.8116,-1.943)
+ const contact=softSpot(room,tinAt.x,tinAt.z,.209,.207,.811,.765)
  const pin=new V(.163,.093,0),hold=new V(.428,.047,0)
  const base=new V(),q=new T.Quaternion(),restQ=new T.Quaternion()
  const tilt=new T.Euler(0,0,0,'YXZ')
@@ -195,9 +197,13 @@ function mapleFiddle(room){
     bow.quaternion.copy(q).multiply(restQ.setFromEuler(tilt.set(.001,HALF-.042,HALF,'YXZ')))
  }
  function turnCup(f=0,hit=0){
-    cup.rotation.set(.036*hit,-.821,-PI*f+hit*.053,'YXZ')
-    cup.position.set(1.084,.815+.094*f+.077*sin(PI*f)+.0062*hit,-1.809-.006*hit)
+    // Turn around the centre of the tin. The handle stays on the
+    // far side so it clears the thumb and the table on the way over.
+    const angle=-PI*f+.033*hit,lift=sin(PI*f)
+    cup.rotation.set(.021*hit,-.821,angle,'ZXY')
+    cup.position.set(tinAt.x+.047*sin(angle),tinAt.y+.047*(1-cos(angle))+.108*lift+.0024*abs(hit),tinAt.z-.033*lift)
+    contact.material.opacity=.765-.639*lift
  }
  putDown();turnCup()
- return {body,bow,cup,hold,pin,under,putDown,turnCup}
+ return {body,bow,cup,tinAt,hold,pin,under,putDown,turnCup}
 }

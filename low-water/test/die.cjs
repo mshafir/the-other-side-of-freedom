@@ -31,6 +31,12 @@ for(let side of [false,true]){
  const freq=Array(7).fill(0)
  for(let i=0;i<N;i++){
     let t=0,step=bones(side,roll),face=0
+    restDie(obj,1+i%6)
+    obj.position.copy(step.origin)
+    const held=obj.quaternion.clone()
+    step.release(obj)
+    assert.equal(step(obj,0),0)
+    assert(obj.position.distanceTo(step.origin)<1e-8&&held.angleTo(obj.quaternion)<1e-6,'Die moved at release')
     for(let k=0;k<180&&!face;k++){
       let dt=[1/24,1/60,.056,.09][(k+i)%4]
       face=step(obj,dt);t+=dt

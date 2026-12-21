@@ -61,6 +61,7 @@ function enterLease(h){
  indoor.phoebe.reset(q)
  indoor.hostess.reset(q)
  indoor.chest.reset(q)
+ indoor.glass.exchange=null
  indoor.recess.bind()
  place.eye=stairHeight(place)
  C.position.set(x,place.eye+1.56,z);C.rotation.set(pitch,yaw,0)
@@ -114,7 +115,10 @@ function walkCase(dt){
  let b=Number(!!keys.KeyD)-Number(!!keys.KeyA)
  ;[a,b]=handsOnPad.movement(a,b)
  yaw+=1.62*dt*(Number(!!keys.ArrowLeft)-Number(!!keys.ArrowRight))
- const speed=(crouch?.846:h.flight!=null?1.312:keys.ShiftLeft?2.556:1.951)*dt/Math.max(1,hypot(a,b))
+ // Short steps while the weight is in both hands. Keep free look.
+ const passing=indoor.glass.exchange
+ const pace=passing?.128+.872*smooth((time-passing.at-.91)/.562):1
+ const speed=pace*(crouch?.846:h.flight!=null?1.312:keys.ShiftLeft?2.556:1.951)*dt/Math.max(1,hypot(a,b))
  const beforeX=x,beforeZ=z
  const steps=Math.max(1,Math.ceil(speed/.046))
  const dx=speed*(b*cos(yaw)-a*sin(yaw))/steps,dz=-speed*(a*cos(yaw)+b*sin(yaw))/steps
@@ -142,6 +146,6 @@ function walkCase(dt){
  caseLife(dt)
  placeDressingGlass()
  caseOffers(h)
- if(h.flight==null&&h.level===1&&z>1.49&&abs(x)<1.08)reach(.171,1.136,3.184,.734,leave)
+ if(!passing&&h.flight==null&&h.level===1&&z>1.49&&abs(x)<1.08)reach(.171,1.136,3.184,.734,leave)
 }
 

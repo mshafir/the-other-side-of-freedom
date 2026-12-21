@@ -248,7 +248,13 @@ function rightTheStep(t,o){
  const under=new V(.077,.026,.084)
  let turn=t.caught?1:0,pressure=0,readyAt=0,weight=0,mark=0,heft=0
  let bench=t.removed?1:0,eyeLow=t.fit?1:0,tool=0,retrieved=0,motion=0,accelerate=0
- let start=0,delay=0,checked=0,chose=0,recoil=0
+ // The hammer, the bent nail and the oak have weight even on a fast
+ // mouse sweep. Keep their motion separate from the saved puzzle state.
+ const guidedHead=new V(),stepDelta=new V(),liftOff=new V()
+ const liftedTurn=new T.Quaternion(),fallenTurn=new T.Quaternion()
+ let guided=false,clearance=t.raised&&!t.braced?1:0,driven=t.drive||0
+ const flight=.318,reachOak=.344
+ let start=0,delay=0,checked=0,chose=0,recoil=0,returning=null
  let move=new V(),selected=null,aim=new V(),moveQ=new T.Quaternion()
  let pullFrom=0,gripping=false,dwell=0,testing=false
  const handBefore=new T.Vector2()
@@ -328,8 +334,9 @@ function rightTheStep(t,o){
     }else if(t.braced){
        delay=1.024;pressure=0;t.removed=true
        retrieved=time;clearCues()
+       liftOff.copy(nail.position);liftedTurn.copy(nail.quaternion)
        cue('creak',.139,.162,1.246)
-       cue('latch',.139,-.253,1.18,.318)
+       cue('latch',.139,-.253,1.18,flight)
        say('garretNice','leafFix','garretOak')
     }
  }
@@ -358,17 +365,18 @@ function rightTheStep(t,o){
     cue('rattle1',.06,-.321,1.04)
  }
  function away(a){
-    if(!selected)return
-    selected.shade.visible=true
-    selected.item.position.copy(selected.rest)
-    selected.item.quaternion.copy(selected.pose)
-    selected=null;chose=0;a.grasp=false
-    palm.off();left.off()
+    if(!selected||returning)return
+    // Back out of the crack and put the same piece down by the knee.
+    // A second tap during the reach should just retract the fingers.
+    const {position,quaternion}=selected.item
+    returning={at:time,from:position.clone(),turn:quaternion.clone(),
+       hold:smooth((time-start)/reachOak),span:.431*smooth(position.distanceTo(selected.rest)/.219)}
+    chose=0;a.grasp=false
  }
  function wedgeHere(a){
     const rect=new V().copy(target);rect.z+=.029
-    if(!selected||chose)return
-    if(time-start>.217&&within(a,rect,.315)){
+    if(!selected||chose||returning)return
+    if(time-start>reachOak&&within(a,rect,.315)){
        chose=time;delay=.739
        move.copy(selected.item.position)
        moveQ.copy(selected.item.quaternion)
@@ -417,8 +425,9 @@ function rightTheStep(t,o){
     if(!pulling&&!t.fit&&!weight){
        hammerDown();return
     }
-    weight=clamp(weight+dt*(working?1.819:-1.752))
-    const h=smooth((weight-.319)/.681)
+    const reach=.493
+    weight=clamp(weight+dt*(working?1.647:-1.752))
+    const h=smooth((weight-reach)/(1-reach))
     if(weight<.002){hammerDown();return}
     toolShadow.visible=h<.043
     // First bring the claw around the heel of the nail. Rotation around
@@ -432,7 +441,8 @@ function rightTheStep(t,o){
     if(second&&!t.removed)lean=d*.651
     const slip=!t.raised&&!t.caught?.015:0
     const lifting=t.raised&&!t.braced&&!t.removed
-    const wait=lifting?.069:0
+    clearance=clamp(clearance+(lifting?1:-1)*dt/.199)
+    const wait=.069*smooth(clearance)
     const rho=.084+slip+.012*clamp(d)-.033*sin(lean)+wait*.837
     const lift=(t.raised?.045:0)+jump+wait
     let y=.052+lift
@@ -440,13 +450,25 @@ function rightTheStep(t,o){
     if(pulling){
        if(retrieved){
           y+=.176*sin(apart*PI)
+          // Pull free of the hole before the iron rolls onto its
+          // side. Its first landing coincides with the click on wood.
+          const age=time-retrieved,p=clamp(age/flight)
           nailHome()
+          fallenTurn.copy(nail.quaternion)
+          nail.quaternion.slerpQuaternions(liftedTurn,fallenTurn,smooth(p))
+          nail.position.lerpVectors(liftOff,nail.position,p*p*(2-p))
+          nail.position.y=liftOff.y*(1-p)+.005*p+4.905*flight*flight*p*(1-p)+.008*sin(PI*clamp((age-flight)/.082))
        }else{
-          nail.position.set(-.013*d,.039+lift-wait+.041*d,.091)
-          nail.rotation.z=.031+.177*d
+          const pull=t.raised&&!t.braced?0:d
+          stepDelta.set(-.013*pull,.039+lift-wait+.041*pull,.091)
+          nail.position.add(stepDelta.sub(nail.position).clampLength(0,dt*.811))
+          nail.rotation.z+=clamp(.031+.177*pull-nail.rotation.z,-dt*3.413,dt*3.413)
           nailShadow.visible=true
        }
        tip.set(.01+sin(arm)*rho,y,.091+cos(arm)*rho)
+       if(!guided){guided=true;guidedHead.copy(tip)}
+       guidedHead.add(stepDelta.subVectors(tip,guidedHead).clampLength(0,dt*1.47))
+       tip.copy(guidedHead)
        rotate.setFromEuler(axis.set(.061+lean,arm,PI,'YXZ'))
     }else{
        // Poll points into the end grain. Pull the handle back on press
@@ -456,7 +478,7 @@ function rightTheStep(t,o){
        const draw=testing?.067+.098*lift:
           accelerate&&p<.124?.067*(1-smooth(p/.116))+.098*lift:
           accelerate&&p<.389?.067*smooth((p-.148)/.241):.067
-       const toe=.185+.029+.107-.099*(t.drive||0)
+       const toe=.185+.029+.107-.099*driven
        tip.set(.027+.155*draw,-.084+.197*draw,toe+.086+draw)
        rotate.setFromEuler(axis.set(.001-.48*draw,PI+.239*draw,-1.563+.591*draw,'YXZ'))
     }
@@ -479,19 +501,32 @@ function rightTheStep(t,o){
        settle.setFromUnitVectors(restingAxis,lever).multiply(gripAtRest)
        grasp.rotateTowards(settle,dt*3.69*smooth((.916-weight)/.277))
     }
-    const moving=1-smooth(weight/.319)
+    const moving=1-smooth(weight/reach)
     hand.copy(hammer.position).addScaledVector(lever,.027)
-    hand.x+=moving*.267;hand.z+=moving*.357
-    hand.y+=.118*sin(moving*PI)
+    // This view changes sides as the oak goes in. Retreat to the
+    // bottom of the current view on both passes, clear of the tread.
+    if(moving)hand.lerp(base.worldToLocal(C.localToWorld(cursor.set(.146,-.332,-.241))),moving)
+    hand.y+=.087*sin(moving*PI)
     elbow.set(.527,.138,.682)
     grip.show(hand,grasp,0,0,elbow)
  }
  function scrapsAt(a,dt){
     const q=selected
     // The scraps are beside the left knee. Reach first, then lift.
-    const grasp=smooth((time-start)/.245)
-    const f=clamp((time-start-.231)*4.093),arrive=smooth(f)
-    if(chose){
+    const grasp=returning?returning.hold:smooth((time-start)/reachOak)
+    const f=clamp((time-start-reachOak)*4.093),arrive=smooth(f)
+    if(returning){
+       const {at,from,turn,span}=returning
+       const age=time-at,k=span?smooth(age/span):1
+       q.item.position.lerpVectors(from,q.rest,k)
+       q.item.position.y+=.189*span*sin(k*PI)
+       q.item.quaternion.copy(turn).slerp(q.pose,k)
+       if(k===1)q.shade.visible=true
+       if(age>=span+.345){
+          returning=null;selected=null;left.off()
+          return
+       }
+    }else if(chose){
        const k=clamp((time-chose)*3.326)
        tip.copy(target);tip.z+=.029
        q.item.position.lerpVectors(move,tip,smooth(k))
@@ -535,8 +570,9 @@ function rightTheStep(t,o){
        }
     }
     hand.set(.021,.011,.074).applyQuaternion(q.item.quaternion).add(q.item.position)
-    const withdraw=chose?smooth((time-chose-.452)/.236):0
-    hand.lerp(elbow.set(-.318,.086,.343),1-grasp*(1-withdraw))
+    const withdraw=returning?smooth((time-returning.at-returning.span)/reachOak):
+       chose&&q.index===1?smooth((time-chose-.347)/reachOak):0
+    hand.lerp(belowFrame(base,elbow,-1,.235),1-grasp*(1-withdraw))
     left.show(hand,-.213,-.612,-.726,elbow.set(-.435,.099,.532),new V(.001,.034,-.056))
  }
  function brickAt(){
@@ -567,7 +603,7 @@ function rightTheStep(t,o){
     if(!t.tested){t.tested=true;say('garretEnd','garretTap')}
  }
  function chooseHit(){
-    if(this.t<.295||motion||delay>0||t.fixed||chose)return
+    if(this.t<.295||motion||delay>0||t.fixed||chose||returning)return
     if(testing||gripping)return
     if(t.fit){
        if(within(this,target,.51)||within(this,hammer.position,.39)||within(this,tip.copy(head.position).applyQuaternion(hammer.quaternion).add(hammer.position),.398))
@@ -629,27 +665,31 @@ function rightTheStep(t,o){
        if(!stoneUse())strike(a)
     }
     if(a.blow&&time>=a.hitAt){a.blow();a.blow=null}
-    if(selected&&!chose){
+    if(selected&&!chose&&!returning){
        if(a.grasp&&!stoneUse())a.grasp=false
-       if(time-dwell>.191&&a.hand.distanceTo(handBefore)>.085)wedgeHere(a)
+       if(time-dwell>reachOak&&a.hand.distanceTo(handBefore)>.085)wedgeHere(a)
     }
     if(retrieved&&time-retrieved>1.009){
        retrieved=0;tool=0;weight=0;atRest(t)
     }
     if(t.fit){
-       const blend=accelerate?sin(PI*clamp((time-accelerate-.111)*3.223)):0
+       const elapsed=accelerate?time-accelerate-.124:0
+       const blend=sin(PI*clamp(elapsed*3.223))**2
        const level=t.fixed?1:t.drive||0
-       const v=level+(recoil-level)*blend
+       // Only the fraction of this draw after contact advances the
+       // oak. Even an overdrive starts with the poll on the end grain.
+       const shift=clamp(elapsed,0,dt)*6.7
+       driven+=clamp(level-driven,-shift,shift)
+       const v=driven+(recoil-driven)*blend
        scraps[1].item.position.z=target.z+.029-.099*v
        board((blend>.0001?-.008:0)*blend)
     }
     if(t.fixed&&delay<=.002){a.later(.039)}
     if(motion)brickAt()
     if(selected)scrapsAt(a,dt)
-    toolPose(a,dt)
     const k=smooth(a.t/.312)
     bench+=(Number(!!t.removed&&!t.fit)-bench)*clamp(dt*5.072)
-    const lowering=selected?chose?1:smooth((.347-a.hand.y)*1.146):0
+    const lowering=returning?0:selected?chose?1:smooth((.347-a.hand.y)*1.146):0
     eyeLow+=((t.fit?1:lowering)-eyeLow)*clamp(dt*5.099)
     frame.lerpVectors(right,ready,bench)
     frame.lerp(low,eyeLow)
@@ -663,6 +703,7 @@ function rightTheStep(t,o){
     }
     a.look(frame.lerp(standing,1-k),center,69+6*bench-12*eyeLow,1.587)
     if(k<1){C.quaternion.slerp(looking,1-k);C.updateMatrixWorld(true)}
+    toolPose(a,dt)
  }
  beneath()
  const a=caseAction('tread',{

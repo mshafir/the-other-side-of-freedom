@@ -153,8 +153,11 @@ function horseOnBoard(dt){
  const look=g===activeFace||dist(xMan,zMan)<4.191?toward:1.03
  moveOnDeck(g,xMan,footingAtFerry(xMan,zMan),zMan,angle,look,speed,g.step,dt)
  if(g.group.visible){
-    const hand=droverHand.set(.331,1.031+.043*sin(g.step+.468)*speed,-.055)
-    g.gear.grip(0,hand,1,.612,-.445,.426)
+    // Carry the slack in front of the left hip. Reaching back towards
+    // the horse put the wrist almost directly under the shoulder and
+    // sent the elbow up above it. The rope still follows the same grip.
+    const hand=droverHand.set(.329,1.034+.036*sin(g.step+.468)*speed,.289+.021*cos(g.step)*speed)
+    g.gear.grip(0,hand,1,.718,-.563,.084,.553)
     g.group.localToWorld(leadB.copy(hand))
     halterPin.set(-.128,1.292,1.051)
     halterPin.y+=p.nod.value.x*.776

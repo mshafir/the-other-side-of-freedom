@@ -35,13 +35,13 @@ const runs={
   filings:'pilot jail chips hoop',
   groom:'pilot jail dandy',
   dogs:'hounds chipLoop',
-  squall:'rainWalk',stoneYard:'wheelMarks',stone:'stoneWalk',chest:'stoneChest',glass:'mirrorAtDoor',case:'openCase',losses:'lossList',silver:'foundFirst',sill:'stool',teatime:'teaGuest',
-  peek:'plantFeet',rollCall:'passList',through:'quickPass',relief:'youngerGuard',changeOfPlan:'droppedPaper',tread:'stepRecord',clock:'watchMarks',
+  squall:'rainWalk',stoneYard:'wheelMarks',stone:'stoneWalk',chest:'stoneChest',glassHands:'glassHands',glass:'mirrorAtDoor',case:'openCase',losses:'lossList',silver:'foundFirst',sill:'stool',teatime:'teaGuest',
+  peek:'plantFeet',rollCall:'passList',through:'quickPass',relief:'youngerGuard',changeOfPlan:'droppedPaper',tread:'stepRecord',claw:'pryTravel',clock:'watchMarks',
   pan:'catchRain',
   garden:'stalks',
   overJoists:'overJoists',plankSaving:'plankSaving',openLadder:'openLadder',drawPlank:'drawPlank',
   ironboth:'ironboth',ironone:'ironone',ironwhole:'ironwhole',ironedge:'ironedge',ironbreak:'ironbreak',
-  cedarTick:'cedarTick',ironTick:'ironTick',atSupper:'atSupper',twoTunes:'twoTunes',rant:'rant',hearAgain:'hearAgain',
+  cedarTick:'cedarTick',ironTick:'ironTick',atSupper:'atSupper',beatHands:'beatHands',twoTunes:'twoTunes',rant:'rant',hearAgain:'hearAgain',
   washing:'greenSky',
   raining:'downpour',
   folding:'underCover',
@@ -51,7 +51,7 @@ const runs={
   flowers:'blooms',
   snip:'thimble',
   palm:'tryPalm',
-  laundry:'pilot jail wash',
+  laundry:'pilot jail wash',wicker:'lidHands',
   factor:'pilot jail buyer',
   fieldHands:'pilot jail tryLoop threeDoors',
   cord:'frontKnot',
@@ -65,6 +65,9 @@ const runs={
   passBy:'pilot seeColumn letPass afterMarch',
   sailcloth:'ripped',
   oysters:'coldBay shells cork',
+  throws:'stones handful',
+  scowAgain:'atShoalEarly',
+  needle:'pilot jail thread',
   yards:'courts',
   pen:'netMeal',
   penOnFoot:'fromRoad',
@@ -99,6 +102,7 @@ const runs={
   passWatch:'lowerGlass',
   otherBearing:'missLights',
   dusk:'earlyLight',
+  morning:'morningSight',
   binder:'withLoupe',
   memories:'bothMeals',
   justOne:'oneMemory',
@@ -126,6 +130,8 @@ const runs={
   thirdLeaf:'eightPad',
   firstGust:'caughtByHand',
   theMarket:'wordAtMarket',
+  awayFromStall:'passFenn',alongMarket:'justAway',
+  bargains:'fromStreet',sendItBack:'tossToFenn',catchFenn:'intercept',
   plant:'dipSet dipHeld dipEnd',
   breath:'tidePeg breathless refind',
   ford:'holdAll handsOnly',
@@ -135,11 +141,13 @@ const runs={
   hogshead:'hogshead hogsheadOffer',hogsheadTap:'hogsheadTap hogsheadBack',oakRush:'hogsheadRush',thinOak:'hogsheadTap hogsheadBack',
   boxRule:'boxRule',impression:'impression',pinRush:'pinRush',tallRule:'impression',
   cleanSeed:'cleanSeed',noCatch:'noCatch',strawAgain:'strawAgain',seedPointer:'seedPointer',
+  corners:'layDown',thinLinen:'layDown',
+  casting:'counterHands',coins:'throwingCounters',thinCasting:'counterHands',pitch:'pitch',piece:'piece',
   dry:'dryCounter dryReturn',
   parish:'sexton',
   ceramics:'pilot jail clay',
   mesh:'wetHemp floatOver',
-  grinding:'pilot jail grain',orchard:'pilot jail apple',markBee:'lineMark',keepBee:'lineStay',narrowHive:'lineMark',firstPress:'firstPress',narrowPress:'firstPress',takeHook:'takeHook',keepHook:'keepHook',stoneFloor:'stoneFloor',tallHopper:'stoneFloor',lostFeed:'lostFeed',packing:'brothers',loadDrag:'loadDrag',boatClear:'oarClear toggle',stowed:'pilot jail cargo',
+  grinding:'pilot jail grain',orchard:'pilot jail apple',basket:'sortApples',benchExit:'clearBenches',markBee:'lineMark',keepBee:'lineStay',narrowHive:'lineMark',firstPress:'firstPress',narrowPress:'firstPress',takeHook:'takeHook',keepHook:'keepHook',stoneFloor:'stoneFloor',tallHopper:'stoneFloor',lostFeed:'lostFeed',packing:'brothers',loadDrag:'loadDrag',boatClear:'oarClear toggle',stowed:'pilot jail cargo',
   lineTest:'laying', stitchTest:'pilot jail sail',
   pickled:'pickled',corked:'corked',
   felloes:'pilot jail rim',
@@ -149,7 +157,7 @@ const runs={
 }
 const options=process.argv.slice(2)
 async function test(browser,name){
- const p=await browser.newPage({viewport:(name==='narrow'||name==='tallRule'||name==='thinOak'||name==='tallHopper'||name==='strawAgain'||name==='narrowPress'||name==='narrowHive'||name==='keepHook'||name==='shortCord'||name==='folded')?{width:431,height:788}:{width:910,height:530}}),errors=[]
+ const p=await browser.newPage({viewport:(name==='narrow'||name==='tallRule'||name==='thinOak'||name==='tallHopper'||name==='strawAgain'||name==='thinLinen'||name==='thinCasting'||name==='narrowPress'||name==='narrowHive'||name==='keepHook'||name==='shortCord'||name==='folded')?{width:431,height:788}:{width:910,height:530}}),errors=[]
  p.on('pageerror',e=>errors.push(e.message.slice(0,490)))
  p.on('console',m=>{if(m.type()==='error')errors.push(m.text().slice(0,530))})
  let mapped=0,reply='',tape

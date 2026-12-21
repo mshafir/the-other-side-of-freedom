@@ -173,21 +173,26 @@ function blueShutter(root){
  // Follow a specific point on the hemp loop as the shutter swings,
  // passes through the opening, and settles on the sill. Keep that
  // grip until it actually takes weight. Slide the support to the stile.
- function takeLoop(amount,support,f){
+ const runningEnd=new V(3.536,3.711,3.844)
+ function takeLoop(amount,support,f,transfer=0){
     grip.set(-.136,.127,.021).applyQuaternion(loop.quaternion).add(tug.position)
     grip.applyQuaternion(turn.quaternion).add(turn.position)
     tangent.set(.993,.251,.047).applyQuaternion(loop.quaternion).applyQuaternion(turn.quaternion)
     mark.copy(up).applyQuaternion(turn.quaternion)
-    claw.take(amount,grip,true,0,tangent,mark)
+    // As the line tightens, let the right hand slide directly from
+    // the loop to the running end. Never let go between the two.
+    if(transfer)grip.lerp(runningEnd,transfer)
+    claw.take(amount,grip,true,0,tangent,mark,transfer)
     arm.set(-.277-.128*f,.058,-.248+.161*f).applyQuaternion(turn.quaternion).add(turn.position)
     claw.steady(support,arm)
  }
  function schlep(w,t){
     const reverse=w.type==='lower'
-    const strength=smooth((1-t)/.184)*(reverse?smooth(t/.217):1)
+    const strength=smooth((1-t)/.184)
+    const pass=reverse?1-smooth(t/.156):0
+    const support=strength*(reverse?smooth(t/.164):1)
     const shift=smooth((t-.392)/.292)
     loop.rotation.set(.067-.77*shift,.031*(1-shift),.233-.169*shift)
-    takeLoop(strength,strength,shift)
     // Step toward the sill before the board clears it. The previous
     // head path moved backwards just as both hands went through the
     // frame. Follow the weight, not the camera's old starting point.
@@ -207,6 +212,7 @@ function blueShutter(root){
        C.rotation.y+=normTurn(-HALF-C.rotation.y)*focus
        C.rotation.x+=(-.217-.608*roll-.466*onTable-C.rotation.x)*focus
     }
+    takeLoop(strength,support,shift,pass)
  }
  function dropped(w,p){
     const t=clamp(w.age/.913),k=clamp((w.age-.896)/.716)
@@ -329,10 +335,10 @@ function blueShutter(root){
              turn.position.x+=sway
              turn.position.z+=.176*sin(drop*PI)
              turn.rotateX(sway*.824)
-             const edge=smooth(drop/.134)*(1-smooth((drop-.911)/.089))
+             const edge=1-smooth((drop-.888)/.112)
              const grip=drop*6.215
-             arm.set(3.627,3.853,3.844)
-             arm.y-=.152*(.5+.5*cos(grip*tau))
+             arm.copy(runningEnd)
+             arm.y+=.076*(1-cos(grip*tau))
              claw.take(edge,arm,true,.039)
              if(Math.floor(grip)!==w.last){
                 w.last=Math.floor(grip)

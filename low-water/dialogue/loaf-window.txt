@@ -6,7 +6,7 @@ slitWhole|below|It won't go through like that. Break it.
 slitKeep|below|Easy. Keep hold till I get it.
 slitPlate|below|On his plate. There you go.
 slitHand|below|You couldn't spare me the heel, could you?
-slitOne|king|All right. Hold your hand out.
+slitOne|king|All right.
 slitWarm|below|It's still warm.
 slitOther|king|Sorry. He might need it tomorrow.
 slitSlow|below|Then he'd better eat it slow.

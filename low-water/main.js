@@ -525,6 +525,7 @@ function tick(dt) {
     if(stoneThrown())restPebble()
     if(bankPickup.busy)bankPickup.clear()
   }
+  if(wickerLift.active&&(phase||activity||room||rowTask||transition||tailWatch))wickerLift.clear()
   if(riving.wave.visible&&(activity||room||rowTask))riving.wave.visible=false
   wayfarer.tick()
   marketCustomers.tick(dt)
@@ -544,7 +545,7 @@ function tick(dt) {
       seen=true;say('shoes','fordHands','fordJoke')
     }
     if(!watching&&!studied)walker=0
-    sea=bankLevel([.306,.223,-.038][journey.day]+.071*cos(time*.062),dt)
+    sea=streetTide(dt)
     night=journey.day===2?.16+clamp((walker-6)/36)*.218:journey.day===1?.076:0
   } else sea=.12+.18*sin(time*.075)
   if (Math.abs(night - sky.material.uniforms.n.value) > 0.006) light();
@@ -677,6 +678,7 @@ function tick(dt) {
   if (phase) river(dt);
   farWatch.tick(dt,moving)
   if (phase === 1 && z < -110.2) {
+    bankPickup.lower()
     phase = 2;
     $("tools").classList.add("finale");
     landed = time;

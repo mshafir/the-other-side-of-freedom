@@ -114,8 +114,12 @@ function netTable(a,table,t){
     const coil=groupAt(base),bob=[],spots=[]
     for(let k=0;k<n;k++){
        const b=cutAFloat(coil,k,raw),u=k%3-1,v=Math.floor(k/3)
-       const x=(j?1:-1)*(1.898-.293*v)+u*.054
-       const z=-.692+u*.286+.063*sin(k*8.93)
+       // Judith sets the row she holds closest to her own shoulder.
+       // The trailing corks can reach the end of the table. Keep the
+       // two she picks up and the two she sets down within arm's reach.
+       const row=j?[2,0,1][v]:v
+       const x=(j?1:-1)*(1.348+.273*row)+u*.036
+       const z=-.704+u*.284+.041*sin(k*8.93)
        b.position.set(x,.0113,z)
        b.rotation.y=sin(k*175)*.311
        bob.push(b);spots.push(b.position)
@@ -364,7 +368,9 @@ function netTable(a,table,t){
     }
     if(active){
        const approach=Math.max(otherSide[0].hold,otherSide[1].hold)
-       lean+=clamp(approach-lean,-2.71*dt,2.862*dt)
+       // Let her lean over the table before the weight leaves the pegs.
+       const bend=approach+.187*sin(PI*approach)
+       lean+=clamp(bend-lean,-3.02*dt,3.651*dt)
        helperHands.pose?.(lean,otherSide)
     }
     for(let [i,[m,n]]of (preceding?.pairs||ties).entries()){

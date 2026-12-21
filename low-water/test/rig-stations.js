@@ -785,6 +785,14 @@ window.testFerryPassengers=({hz=60,day=0,level=.306,drop=0}={})=>{
             check('y',Math.abs(pos.y-pt.y)/dt)
             check('turn',Math.abs(normTurn(a-rot))/dt)
             check('stride',Math.abs((g.step||0)-last.step)/dt)
+            if(g===p.man){
+               const arm=g.gear.hands[0]
+               const end=arm.original[3].clone().applyMatrix4(arm.matrices.value[2])
+               const tip=m.localToWorld(end.set(-end.z,end.y,end.x).multiplyScalar(g.h))
+               check('lead',tip.distanceTo(leadB)*1000)
+               check('raise',arm.elbow.y-arm.shoulder.y)
+               check('back',arm.shoulder.x-arm.toHand.x)
+            }
          }
          old.set(name,{pt:pos.clone(),prev:rel,rot:a,step:g.step||0})
          data.frames++
@@ -793,3 +801,128 @@ window.testFerryPassengers=({hz=60,day=0,level=.306,drop=0}={})=>{
    return store
 }
 
+
+// A player may start the slide on returning to a loaded mill. Recreate the
+// grip from the posed palm matrix, including the lean, then compare to the
+// bar in its own coordinate frame while it is moving between the machines.
+window.testTrayLift=({hz=60,early=false}={})=>{
+ startSim()
+ keys={};holding=false
+ if(activity)endActivity()
+ if(room)leave()
+ resetStreet();phase=0;hush()
+ const t=Object.assign(tale('apple'),{stage:2,load:3,revolutions:1,pressed:0})
+ enter('orchard');advance(.42);hush();lean();hush()
+ const a=activity,b=indoor.counter,f=testFigures.find(g=>g.group===b.figure)
+ if(!early)advance(3.98,1/hz)
+ const {gear,h}=f.opts
+ const {bar}=a.assist
+ const hand=new V()
+ const result={delay:0,contact:0,back:-1,elbow:-1,together:0,carried:0,left:0,right:0,miss:0}
+ const begin=time
+ touchItem('slide',.003)
+ let last=0
+ for(let k=0;time-begin<6.73;k++){
+    const dt=(k%23===7?1.84:1+.27*cos(k*.561))/hz
+    update(dt)
+    if(t.load===3){result.delay=time-begin;continue}
+    const {weight,progress}=a.assist
+    if(weight>.98&&progress>=.045&&progress<.946){
+       result.carried++
+       result.miss=Math.max(result.miss,weight-Math.max(gear.power.value.x,gear.power.value.y))
+       if(Math.min(gear.power.value.x,gear.power.value.y)>.99)result.together++
+    }
+    for(let i=0;i<2;i++){
+       const amt=gear.power.value.getComponent(i)
+       if(amt<.752||weight<.001)continue
+       const arm=gear.hands[i]
+       result.elbow=Math.max(result.elbow,arm.elbow.y-arm.shoulder.y)
+       result.back=Math.max(result.back,arm.shoulder.x-arm.toHand.x)
+       if(amt<.995)continue
+       result[i?'right':'left']++
+       hand.copy(arm.original[3]).applyMatrix4(arm.matrices.value[2])
+       const w=gear.fold.value
+       hand.y-=.465
+       hand.applyAxisAngle(frontG,-1.255*w)
+       hand.x+=.202*sin(.696*w)-.224*sin(1.247*w)
+       hand.y+=.039+.202*cos(.696*w)+.224*cos(1.247*w)
+       b.figure.localToWorld(hand.set(-hand.z,hand.y,hand.x).multiplyScalar(h))
+       bar.worldToLocal(hand)
+       const gap=hypot(hand.x-(i?-.076:.076),hand.y-.004,hand.z+.007)
+       result.contact=Math.max(result.contact,gap*1000)
+    }
+    if(weight===0&&last>0)break
+    last=weight
+ }
+ result.done=t.load===2&&a.assist.progress===1
+ endActivity();leave();hush()
+ return result
+}
+
+// Drop the last barrel. A skipped return used to show up on the frame
+// after the regular play check ended, when the hook was already empty.
+window.testCrank=({hz=60,brake=false}={})=>{
+ startSim()
+ keys={};holding=false
+ if(activity)endActivity()
+ if(room)leave()
+ resetStreet();hush();phase=journey.day=0
+ journey.crane={0:{done:2}}
+ travelTo(215.64,.816,-.742,-.499)
+ const o=handWharf,g=o.gear
+ getReady(o);advance(.357);hush()
+ attn(216.023,.153)
+ check(currentCrane(o),'Take the brake')
+ const result={frames:0,gripping:0,elbow:0,wrist:0,gap:0,shaft:0,hand:0,jib:0,step:0,crank:0,stowing:0}
+ const v=new V(),p=new V(),q=new V(),r=new V(),bar=new V()
+ let last=null
+ while(result.frames<40*hz){
+    const dt=(result.frames%53===8?1.777:1+.18*sin(result.frames*.681))/hz
+    if(brake&&o.mode==='down'){
+       if(o.speed>.511||o.clearance<=.168&&o.speed>.204)holding=true
+       else if(o.speed<.11)holding=false
+    }else holding=false
+    update(dt)
+    const turn=o.drum.rotation.x,angle=o.jib.rotation.y
+    if(last){
+       if(Math.abs(turn-last.turn)/dt>result.crank){
+          result.crank=Math.abs(turn-last.turn)/dt
+          result.when=[o.mode,o.elapsed,turn-last.turn,o.speed,o.boltHeight,dt]
+       }
+       result.step=Math.max(result.step,last.foot.distanceTo(g.group.position))
+       result.jib=Math.max(result.jib,Math.abs(angle-last.angle)/dt)
+       result.shaft=Math.max(result.shaft,o.hook.position.distanceTo(last.hook)/dt)
+    }
+    const points=[]
+    for(let i=0;i<2;i++){
+       const arm=g.gear.hands[i],w=g.gear.power.value.getComponent(i)
+       if(w<.996)continue
+       p.subVectors(arm.elbow,arm.shoulder)
+       q.subVectors(arm.toHand,arm.elbow)
+       r.subVectors(arm.dest,arm.toHand)
+       result.elbow=Math.max(result.elbow,p.angleTo(q)*180/PI)
+       result.wrist=Math.max(result.wrist,q.angleTo(r)*180/PI)
+       v.copy(arm.original[3]).applyMatrix4(arm.matrices.value[2])
+       const tilt=g.gear.fold.value
+       v.y-=.465
+       v.applyAxisAngle(frontG,-1.255*tilt)
+       v.x+=.202*sin(.696*tilt)-.224*sin(1.247*tilt)
+       v.y+=.039+.202*cos(.696*tilt)+.224*cos(1.247*tilt)
+       g.group.localToWorld(v.set(-v.z,v.y,v.x).multiplyScalar(g.h))
+       bar.set(i?1.313:1.047,wharfCrank.throw,0)
+       o.drum.localToWorld(bar)
+       result.gap=Math.max(result.gap,v.distanceTo(bar)*1000)
+       if(last?.points[i])result.hand=Math.max(result.hand,last.points[i].distanceTo(v)/dt)
+       points.push(v.clone())
+       result.gripping++
+    }
+    if(o.mode==='done'&&o.elapsed<o.stow)result.stowing++
+    last={points,turn,angle,hook:o.hook.position.clone(),foot:g.group.position.clone()}
+    result.frames++
+    if(o.mode==='done'&&o.elapsed>o.stow+2.142)break
+ }
+ holding=false;hush()
+ result.ok=o.log.done===3&&o.mode==='done'&&!activity&&!g.gear.power.value.lengthSq()
+ result.falls=o.log.falls||0
+ return result
+}

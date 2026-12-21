@@ -2,17 +2,17 @@
 // strings, its stick and frog following the same stroke as the samples.
 function redHouseDance(room,kit,J,P,heels,walk,face){
  const {a,b,y}=twoFeet
- const {body,bow,hold,pin}=kit
+ const {body,bow,hold,pin,tinAt}=kit
  const fist=tableArm(room,'grip',true),palm=tableArm(room,'palm')
  const tapMark=softSpot(room,1.575,-2.094,.346,.429,.813,.612)
- const cupMark=softSpot(room,1.052,-2.13,.299,.449,.813,.511)
+ const cupMark=softSpot(room,tinAt.x-.032,tinAt.z-.206,.272,.415,.813,.511)
  const from=body.position.clone(),fromQ=body.quaternion.clone()
  const frog=bow.position.clone(),frogQ=bow.quaternion.clone()
  const delivery=new V(),place=new V(),local=new V(),app=new V(),point=new V(),goal=new V(),elbow=new V()
  const turn=new T.Euler(0,0,0,'YXZ'),q=new T.Quaternion(),inv=new T.Quaternion(),rest=new T.Quaternion()
  const between=new V()
  tapMark.visible=cupMark.visible=false
- let tilt=0,stopped=0,rosin=.57,fill=0
+ let tilt=0,stopped=0,rosin=.57,fill=0,tuningReach=0
  const dance=parlourSteps(P,J,heels)
  // Keep a crisp, separate dark patch under the planted shoe by
  // the fire. Move the shadow with the shoe and soften it on lift.
@@ -36,11 +36,12 @@ function redHouseDance(room,kit,J,P,heels,walk,face){
        mark.scale.set(.317+.11*high,.493+.113*high,1)
     }
  }
- function home(){
+ function home(turned=false){
     kit.putDown()
     for(let m of marks)m.visible=false
     tapMark.visible=cupMark.visible=false
-    kit.turnCup()
+    kit.turnCup(turned?1:0)
+    woodBeat.reset();tinBeat.reset()
     fist.off();palm.off()
     for(let k of heels)k.value.set(0,0,0,0)
     for(let g of [J,P]){
@@ -49,7 +50,7 @@ function redHouseDance(room,kit,J,P,heels,walk,face){
        g.group.rotation.z=0
     }
     tilt=0;dance.reset();stopped=0
-    rosin=.57;fill=0
+    rosin=.57;fill=0;tuningReach=0
  }
  function play(dt,t,amount,depart,tuning,music,spin){
     const beat=music?.beat||0
@@ -111,11 +112,17 @@ function redHouseDance(room,kit,J,P,heels,walk,face){
     kit.under.material.opacity=clamp(1-lift*4.392)*.717
     // Express the bow in the local frame of the moving fiddle. Rotate
     // around the contact before sliding along it.
-    rest.setFromEuler(turn.set(tilt,.011+.023*bowing,-.006,'YXZ'))
-    const distance=.106+.337*rosin
-    local.set(0,.006+.077*(1-readiness),distance).applyQuaternion(rest).add(pin)
+    // Jasper keeps the frog between his fingers to try the three open
+    // strings. Tilt the hair clear and bring it along with the wrist.
+    tuningReach=clamp(tuningReach+(tuning!=null?1:-1)*dt*2.851)
+    const test=smooth(tuningReach)
+    const since=tuning==null||tuning<0?-1:tuning-.352*Math.min(2,Math.floor(tuning/.352))
+    const pluck=smooth(since/.041)*(1-smooth((since-.041)/.138))
+    rest.setFromEuler(turn.set(tilt+.289*test,.011+.023*bowing-.224*test,-.006,'YXZ'))
+    const distance=(.106+.337*rosin)*(1-test)+(.066-.021*pluck)*test
+    local.set(0,.006+.077*(1-readiness)+.054*test,distance).applyQuaternion(rest).add(pin)
     local.x+=.033+.018*bowing
-    const clasp=smooth((t-2.284)/1.166)*(1-depart)
+    const clasp=smooth((t-2.284)/1.166)*(1-smooth(depart))
     // Get the original world position of the frog, then invert the
     // current fiddle pose so it doesn't drift off the table at pickup.
     q.copy(body.quaternion).invert()
@@ -133,11 +140,7 @@ function redHouseDance(room,kit,J,P,heels,walk,face){
     point.y-=.013
     point.x-=.013*stopped*fill
     inHand(0,point,.239,.794,-.413)
-    point.copy(bow.position);point.y+=.013
-    if(tuning){
-       const tint=clamp(.21+.103*sin(t*19))
-       point.lerp(app.set(.19,.11,.029),tint)
-    }
+    point.set(0,.013,0).applyQuaternion(bow.quaternion).add(bow.position)
     inHand(1,point,.623,.239,.528)
     // Cilla steps out so the musician can take the spot beside the
     // table. Turn on the planted foot. A pair of cup taps asks for a
@@ -161,25 +164,68 @@ function redHouseDance(room,kit,J,P,heels,walk,face){
        P.gear.grip(j,app,moving*.947,.212,-.356,.678)
     }
  }
- function table(t,turn,wood,cup,visible){
-    const lift=sin(PI*turn)
-    const right=clamp((time-cup)/.397),left=clamp((time-wood)/.358)
-    const rc=1-smooth(right),lc=1-smooth(left)
-    const rr=sin(PI*right)*Math.exp(-right*1.551)
-    const lr=sin(PI*left)*Math.exp(-left*1.364)
-    kit.turnCup(turn,rc*sin(23*right)*.68)
-    tapMark.visible=cupMark.visible=visible
-    if(!visible){palm.off();fist.off();return}
+ const lap=new V()
+ // Keep the beat on the press. The hand travels the last inch or so
+ // during the attack. Fast double taps start from the current rebound.
+ function stroke(span){
+    let at=-48,start=1
+    function height(age){
+       if(age<.043)return start*(1-smooth(age/.043))
+       const u=clamp((age-.058)/span)
+       if(u<.49)return 1.528*smooth(u/.49)
+       return 1.528-.528*smooth((u-.49)/.51)
+    }
+    return {
+       reset(){at=-48;start=1},
+       sample(stamp){
+          if(stamp!==at){start=height(stamp-at);at=stamp}
+          return height(time-at)
+       }
+    }
+ }
+ const woodBeat=stroke(.263),tinBeat=stroke(.292)
+ const takeTin=new T.Quaternion().setFromEuler(new T.Euler(.048,PI+.118,.267,'YXZ'))
+ const forward=new V(0,0,1),wristAngle=new T.Euler()
+ function table(t,turn,wood,cup,leaving,grip=0){
+    const rr=tinBeat.sample(cup),lr=woodBeat.sample(wood)
+    const ring=clamp((time-cup-.066)/.271)
+    kit.turnCup(turn,(1-grip)*(1-smooth(ring))*sin(23*ring)*.66)
+    const rightOn=smooth((t-.922)/.531)*(1-smooth(leaving/.362))
+    const leftOn=smooth((t-1.094)/.54)*(1-smooth((leaving-.066)/.379))
+    cupMark.visible=rightOn>.622
+    tapMark.visible=leftOn>.622
+    if(!rightOn&&!leftOn){palm.off();fist.off();return}
     // The shoulders are behind the rim. Anchor the cuffs to elbows even
     // when the player looks down. Both hands reach real things on the
     // table, so the impacts continue to work with a free cursor.
-    const y=.884+.008*cos(t*2.14)
-    point.set(1.504+.01*lr,y+.021+lr*.103-.045*lc,-2.015+.075*lc)
-    tapMark.material.opacity=.458+.223*lc-.216*lr
-    cupMark.material.opacity=.363+.161*rc-.176*rr
-    fist.show(point,.112-.261*lc,PI-.228,-1.404+.155*lc,elbow.set(1.57,.871,-2.394))
-    point.set(1.035-.002*rc,.947+.109*rr+.014*turn+.035*lift-.018*rc,-2.081+.107*rc+.093*lift)
-    palm.show(point,.05-rc*.201,PI+.216,1.533-lift*.995,elbow.set(.858,.912,-2.347))
+    point.set(1.504+.004*lr,.8573+(.039+.003*cos(t*2.14))*lr,-1.94-.017*lr)
+    tapMark.material.opacity=(.654-.179*lr)*smooth((leftOn-.622)/.378)
+    cupMark.material.opacity=(.524-.138*rr)*smooth((rightOn-.622)/.378)
+    if(leftOn){
+       point.lerp(belowFrame(room,lap,-1),1-leftOn)
+       point.y+=.091*sin(PI*leftOn)
+       fist.show(point,-.149+.113*lr,PI-.228,-1.249-.081*lr,elbow.set(1.57,.871,-2.394))
+    }else fist.off()
+    if(rightOn){
+       point.set(tinAt.x-.051+.003*rr,tinAt.y+.1096+.032*rr,tinAt.z-.108-.014*rr)
+       q.setFromEuler(wristAngle.set(-.151+.094*rr,PI+.216,1.533,'YXZ'))
+       if(grip){
+          // The thumb and index finger meet the near side of the
+          // tin. Keep those two contacts fixed all the way through
+          // the half-turn, then withdraw clear of the overturned rim.
+          inv.setFromAxisAngle(forward,-PI*turn)
+          goal.set(-.0625,.0384,-.05526).applyQuaternion(inv).add(kit.cup.position)
+          point.lerp(goal,grip)
+          const arc=sin(PI*grip)
+          point.x+=.044*arc*(2*turn-1)
+          point.y+=.046*arc
+          point.z-=.047*arc
+          q.slerp(inv.multiply(takeTin),grip)
+       }
+       point.lerp(belowFrame(room,lap,1),1-rightOn)
+       point.y+=.091*sin(PI*rightOn)
+       palm.show(point,q,0,0,elbow.set(.806+.141*turn*grip,.898+.08*grip,-2.431))
+    }else palm.off()
  }
  return {home,play,table}
 }

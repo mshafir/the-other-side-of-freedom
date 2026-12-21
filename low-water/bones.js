@@ -95,7 +95,18 @@ function bones(cupSide,random=Math.random){
     impact(1174+531*sin(age*39),0,volume*.59,.041)
     rustle(2643,.019,volume,.001,body.position.x*.089)
  })
- return function step(mesh,dt){
+ // The throw is sampled before either player lifts the die. The wrist
+ // ends at the start of this exact trajectory. Unwind the difference
+ // between the grip and the sampled tumble during the first free spin,
+ // before it hits the tray. The rigid body and the score are unchanged.
+ const offset=new T.Quaternion(),turn=new T.Quaternion(),free=new T.Quaternion()
+ step.origin=new V(body.position.x*.1,boardHigh+body.position.y*.1,body.position.z*.1)
+ step.release=mesh=>{
+    const q=body.quaternion
+    offset.set(q.x,q.y,q.z,q.w).invert().multiply(mesh.quaternion)
+ }
+ return step
+ function step(mesh,dt){
     const pos=body.position,q=body.quaternion
     acc+=Math.min(dt,.114)
     while(acc>=1/180){
@@ -103,6 +114,10 @@ function bones(cupSide,random=Math.random){
     }
     mesh.position.set(pos.x*.1,boardHigh+pos.y*.1,pos.z*.1)
     mesh.quaternion.copy(q)
+    if(age<.093){
+       const u=age/.093
+       mesh.quaternion.multiply(turn.copy(offset).slerp(free,u*u*(3-2*u)))
+    }
     if(pos.y<-.6||abs(pos.z)>throwZ*10||abs(pos.x)>throwX*10)return -1
     if(body.sleepState===Bowl.Body.SLEEPING||age>1.626){
        let [n,high]=upperDie(mesh.quaternion)

@@ -29,9 +29,24 @@ async function run(){
          const row=crossing[name]
          assert(row&&row.frames>opt.hz*60&&row.step.v<3&&row.y.v<.89&&row.turn.v<5.56,
           'Jump over the ramp '+name+' '+JSON.stringify(row))
+         if(name==='drover')assert(row.lead.v<5&&row.raise.v<-.065&&row.back.v<-.027,'Hand lost the lead '+JSON.stringify(row))
          if(name==='alice'||name==='drover')assert(row.stride.v<12.36,'Stride discontinuity on scow '+name)
       }
       console.log('Boarding',opt,crossing.alice.frames,'frames, max rise per second',Math.max(...Object.values(crossing).map(r=>r.y.v)))
+   }
+   for(const hz of [24,60,120])for(const early of [false,true]){
+      const tray=await page.evaluate(opts=>window.testTrayLift(opts),{hz,early})
+      console.log('At the mill',hz,early,tray)
+      assert(tray.done&&tray.carried>.35*hz&&tray.together>0&&Math.min(tray.left,tray.right)>.22*hz)
+      assert(tray.back<-.047&&tray.elbow<.027&&tray.miss<.0001&&tray.contact<5,'Press grip '+JSON.stringify(tray))
+      assert(early?tray.delay>.1&&tray.delay<3.9:tray.delay===0)
+   }
+   for(const hz of [24,60,120])for(const brake of [true,false]){
+      const crank=await page.evaluate(opts=>window.testCrank(opts),{hz,brake})
+      console.log('Final barrel',hz,brake,crank)
+      assert(crank.ok&&crank.falls===Number(!brake)&&crank.gripping>hz*28&&crank.stowing>3*hz)
+      assert(crank.elbow<140&&crank.wrist<34&&crank.step<.005&&crank.gap<4)
+      assert(crank.jib<1&&crank.crank<14&&crank.hand<3.2&&crank.shaft<6)
    }
    for(const rate of [24,60]){
       const {measures}=await page.evaluate(dt=>window.rehearseWheel({dt,cycles:2}),1/rate)
@@ -202,6 +217,9 @@ async function run(){
       const msg=()=>JSON.stringify({o,r})
       const {declined,returned,kept,frames,n,data:d}=r
       assert(o.breakOff==='take'?declined:['lift','give'].includes(o.breakOff)?kept:returned,'Wrong owner of the pail '+msg())
+      if(returned){
+         assert(d.relayGap<3&&d.relayClose<-.26&&d.relayFlex<139&&d.relayElbow<3.45,'Hannah at the end of the line '+msg())
+      }
       if(!o.breakOff){
          assert(d.lip<.0002&&d.miss<.0002&&d.base<-.288,'Contact at the lip or bail '+msg())
          assert(d.castSpeed0>1.05&&d.takeSpeed1>1.8&&n>frames,'Missed a movement '+msg())
@@ -401,6 +419,14 @@ async function run(){
       bankPoses+=r.hands
    }
    console.log(pickups.length,'visits to the split tree,',handles.length,'pulls at shed,',bankPoses,'hand poses')
+   for(const hz of [24,60,120]){
+      const r=await page.evaluate(n=>window.diceGrips(n),hz)
+      console.log(hz,'Hz at the Crown',r)
+      const describe=()=>JSON.stringify({hz,r})
+      assert(r.casts===10&&r.barlow>35&&r.king>35,'Did not sample both hands '+describe())
+      assert(r.peak<2.3&&r.launch<1.34&&r.spin<81,'Jump at release '+describe())
+      assert(r.reach<2&&r.gap<5&&r.overlap<5&&r.board<1&&r.frame<2,'Lost contact at the tray '+describe())
+   }
    assert.deepEqual(errors,[])
  }finally{await browser.close()}
 }

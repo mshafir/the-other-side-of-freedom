@@ -353,12 +353,10 @@ function takePainter(){
 function launchSecond(){
  const u=bow.position.x,v=bow.position.z
  trackClear()
- setSkiffReady(true)
  boatLine.show(false)
  journey.loose=true
  journey.way=0
  bigHull.visible=skiffGuard.group.visible=true
  beginRowTask('channel',u,v,finalBerth.yaw)
- pitch=-.213
  saveWalk(true)
 }

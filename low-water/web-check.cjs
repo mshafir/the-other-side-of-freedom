@@ -2,16 +2,15 @@
 // Local mode fulfils requests from the deploy directory. No server needed.
 // In local mode, three failed requests exercise the ordinary retry path.
 const {chromium}=require('playwright')
-const {resolve,relative,sep}=require('node:path')
+const {resolve}=require('node:path')
+const local=require('./test/stream.cjs')
 const {readdirSync,readFileSync,statSync}=require('node:fs')
 const {strict:assert}=require('node:assert')
 const {createHash}=require('node:crypto')
 const out=resolve(__dirname,'dist')
 const assetsOnly=process.argv.includes('--assets')
 const live=!!process.argv[2]&&!assetsOnly
-const site=new URL(live?process.argv[2]:'https://pages.test/the-other-side-of-freedom/')
-const media=path=>resolve(out,decodeURIComponent(path.slice(site.pathname.length))||'index.html')
-const staticTypes={glb:'model/gltf-binary',jpg:'image/jpeg',webp:'image/webp',js:'text/javascript',mp3:'audio/mpeg',html:'text/html'}
+const site=new URL(live?process.argv[2]:local.site)
 const base=new URL('.',site).href
 const auditLocal=()=>{
   const paths=readdirSync(out,{recursive:true}).filter(p=>statSync(resolve(out,p)).isFile())
@@ -19,6 +18,7 @@ const auditLocal=()=>{
   const files=new Set(paths)
   assert(code&&files.has('index.html'))
   const js=readFileSync(resolve(out,code),'utf8')
+  assert(!/walkVoyage|keepVoyagePoint|window\.simulate\b|closePoseStudy/.test(js),'Local test hooks in web release')
   assert(readFileSync(resolve(out,'index.html'),'utf8').includes(code))
   for(const file of paths){
      if(file==='index.html'||file==='.nojekyll')continue
@@ -35,7 +35,7 @@ async function check(){
   if(!live)auditLocal()
   if(assetsOnly)return
   const browser=await chromium.launch({channel:'chromium',args:['--enable-gpu']})
-  const errors=[],bad=new Set(),read=new Map(),retry=new Map()
+  const errors=[],bad=new Set(),read=new Map()
   const began=Date.now()
   try{
     const page=await browser.newPage({viewport:{width:1280,height:800},deviceScaleFactor:1})
@@ -62,22 +62,7 @@ async function check(){
           return native.apply(this,args)
        }
     })
-    if(!live){
-      await page.route('**/*',async r=>{
-         const url=new URL(r.request().url())
-         if(!url.href.startsWith(base))return r.abort()
-         const file=media(url.pathname)
-         const where=relative(out,file)
-         assert(!where.startsWith('..'+sep))
-         if(where==='index.html')return r.fulfill({path:file,contentType:staticTypes.html})
-         const dir=where.split(sep)[0]
-         if(['cast','maps','speech'].includes(dir)&&!retry.has(dir)){
-            retry.set(dir,where)
-            return r.fulfill({status:503,body:'Temporary failure'})
-         }
-         return r.fulfill({path:file,contentType:staticTypes[where.split('.').pop()]})
-      })
-    }
+    const reviewStream=live?null:await local.stream(page,out,errors)
     const step=n=>page.waitForFunction(k=>JSON.parse(localStorage.getItem('low-water.brun.2'))?.deck?.step===k,n)
     const ready=async()=>{
        await page.waitForFunction(()=>!!document.getElementById('go')||
@@ -109,11 +94,11 @@ async function check(){
     await page.mouse.click(cue.x+cue.width/2,cue.y+cue.height/2)
     await step(2)
     console.log('Deck',count('speech'),'voice downloads,',await page.evaluate(()=>window.heard.length),'audible sources started')
-    assert(count('speech')>2&&count('speech')<200)
+    assert(count('speech')>2&&count('speech')<16,'Opening fetched dialogue from later chapters')
+    assert(count('effects')<10,'Opening fetched inland soundscapes')
     if(!live){
-      assert.equal(retry.size,3)
       await page.waitForTimeout(380)
-      for (const name of retry.values())assert(read.has(name),'Failed to retry '+name)
+      reviewStream()
     }
     await page.keyboard.press('p')
     await page.reload({waitUntil:'domcontentloaded',timeout:180000})

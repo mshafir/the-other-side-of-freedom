@@ -49,8 +49,13 @@ function loadTake(id){
    if(typeof id==='string'){
     clipUse.set(id,time)
     if(clipUse.size>45){
-      let k=clipUse.keys().next().value
-      if(!queue.includes(k)&&k!==voiceId){delete clips[k];clipUse.delete(k)}
+      // A narrator can remain at the front for a whole conversation.
+      // Skip queued lines instead of letting that one pin every take.
+      for(const k of clipUse.keys()){
+         if(queue.includes(k)||k===voiceId)continue
+         delete clips[k];clipUse.delete(k)
+         if(clipUse.size<=45)break
+      }
     }
    }
  }).catch(()=>{
@@ -61,6 +66,9 @@ function loadTake(id){
  })
 }
 function warmVoices(){
+ // The hosted build already queues the first spoken lines of the
+ // selected scene. Save bandwidth for those before warming the patrol.
+ if(WEB_RELEASE)return
  for(let i of [6,7,8,9,19,20,21,22,23,24,28,34,35,36,37,40,"capture","bread","bound","lead","street","out","yardHey","yardThere","yardWait"]) loadTake(i)
 }
 function stopSpeech(passing=false){
@@ -99,9 +107,10 @@ function finishBefore(id,next){
  if(lastWords&&!phase&&!room&&!transition&&until-time<1.82&&
     !['watch','officer','sentinel'].includes(roleOf(next))&&
     !['emberMind','coalCall','coalSee','netWhoGoes'].includes(next))return true
- // Mrs Hyde can catch you standing on her sheets just as you
- // ask about her visitor. Give her time to finish the rebuke.
- if(/^lawn/.test(id)&&next==='waAsk')return true
+ // Let the encounter on the bleaching ground finish even when
+ // Boston is already through the door at the Cross Keys.
+ if(/^lawn/.test(id)&&(next==='waAsk'||next==='millPlay'))return true
+ if(id==='liveCoach'&&next==='waAsk')return true
  if(/^livePins/.test(id)&&next==='fishLand')return true
  if(String(id).startsWith('ap')&&['apReady','apCrush','apOut','apAsk','apLetter','apPoint','apHouse','apTrees'].includes(next))return true
  if(id==='sBack'&&next==='sSplash'||id==='potTop'&&next==='potBlue2')return true

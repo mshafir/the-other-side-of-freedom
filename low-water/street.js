@@ -572,7 +572,7 @@ function street(dt, moving) {
     crouch = false;
     changingWatch.cutShort()
     say(journey.watch===3?'gateWater':changingWatch.stage==='gone'?'listMove':27);
-    staff.visible = stickOwned;
+    if(stickOwned)bankPickup.unsling();
   }
   if (phase === 1 && !routeName && z < 55)
     routeName =

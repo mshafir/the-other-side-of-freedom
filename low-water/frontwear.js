@@ -4,7 +4,7 @@ const porchSeed=seed
 function passingGoods(id,pose){
  const g=locals[id],f=g.daily
  const bundle=f.goods=groupAt(g.group),tmp=new V()
- let high=0,walk=0
+ let high=0,walk=0,gestureTime=0,last
  function hold(i,o,a,h,b,tip=.806,drop=-.281,side=.274){
     tmp.set(a,h,b).applyQuaternion(o.quaternion).add(o.position)
     g.gear.grip(i,tmp,1,tip,drop,side)
@@ -21,7 +21,11 @@ function passingGoods(id,pose){
     high+=((active?1:0)-high)*clamp(dt*4.6)
     if(d>=47){bundle.visible=false;return}
     bundle.visible=!f.borrow
-    task(high,walk*(.5-.5*cos(g.step*2)),walk*sin(g.step),sin(time*2.18+g.z),d,walk)
+    // Time can pass inside a shop while the outdoor pose is frozen.
+    // Continue the gesture from the last displayed frame on the way out.
+    gestureTime+=last==null?time:clamp(time-last,0,.074)
+    last=time
+    task(high,walk*(.5-.5*cos(g.step*2)),walk*sin(g.step),sin(gestureTime*2.18+g.z),d,gestureTime)
  }
 }
 function laidCord(parent,m,pts,t=.011,steps=36,closed=false){
@@ -68,9 +72,9 @@ passingGoods('maggie',(p,hold,one,g,f)=>{
  const jar=f.jar=stoneJar(p,0,-.211,0,firedClayMap,.67)
  jar.children[0].material.color.setHex(0xffebd4)
  jar.children.at(-1).visible=false
- return (q,b,s,w)=>{
+ return (q,b,s,w,d,now)=>{
     p.position.set(.006+.012*s,.953+.151*q+.023*b+.006*w,.284+.135*q)
-    p.rotation.set(.021+.065*q+.038*s,(f.turn||0)+.043*sin(time*1.031),.024*w+.021*s)
+    p.rotation.set(.021+.065*q+.038*s,(f.turn||0)+.043*sin(now*1.031),.024*w+.021*s)
     for(let i=0;i<2;i++)hold(i,p,(i?-1:1)*.167,.024,.01,.87,-.232,.497)
  }
 })
@@ -82,10 +86,10 @@ passingGoods('elias',(p,hold,one,g,f)=>{
    return o
  })
  f.samples=set
- return (q,b,s,w,d)=>{
+ return (q,b,s,w,d,now)=>{
    if(d>18&&f.given)f.given=0
    for(let i=0;i<2;i++){
-      const side=i?-1:1,r=sin(time*2.03+2*i),up=q*(.835+.161*r)
+      const side=i?-1:1,r=sin(now*2.03+2*i),up=q*(.835+.161*r)
       const o=set[i]
       o.position.set(side*(.318-.127*up),.959+.209*up+.026*b+.009*r,.295+.14*up+.107*s*side)
       o.rotation.set(.198*r,.133*w,.188*r)
@@ -131,9 +135,9 @@ passingGoods('hugh',(p,hold,one,g,f)=>{
     grain.bud(r*sin(a),h,.172+r*cos(a),.0131,.006,.011,[0xddae59,0xe8be75,0xa47a38,0xbb9147][i%4])
  }
  grain.end()
- return (q,b,s,w)=>{
+ return (q,b,s,w,d,now)=>{
     p.position.set(-.337+.19*q,.917+.22*q+.02*b+.013*w,.209+.158*q-.054*s)
-    p.rotation.set(.072*w-.116-.089*q,.073+.132*sin(time*1.4),-.061+.034*w)
+    p.rotation.set(.072*w-.116-.089*q,.073+.132*sin(now*1.4),-.061+.034*w)
     hold(1,p,0,.033,.001,.891,-.425,.452)
  }
 })

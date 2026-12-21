@@ -184,7 +184,7 @@ const breadWindow=(()=>{
       saveWalk(true)
    }else{
       t.loaf=3;t.shared=hand;last=time
-      const words=hand?['slitOne','slitWarm']:['slitOther','slitSlow']
+      const words=hand?['slitWarm']:['slitOther','slitSlow']
       nextBeat('bread',3,[],null)
       converse(...words)
       saveWalk(true)
@@ -200,6 +200,12 @@ const breadWindow=(()=>{
       push.miss=true
    }
    push.amount+=dt*(push.miss?-2.418:1.193)
+   // Answer as the hand starts moving. The prisoner already has his
+   // palm out, but cannot feel the warm bread until the pass succeeds.
+   if(push.id===2&&push.hand&&!push.miss&&!push.answered&&push.amount>.218){
+      push.answered=true
+      if(!recentlySaid('slitOne',9))converse('slitOne')
+   }
    if(push.amount<=0)push=null
    else if(push.amount>=1)pass(t)
  }
@@ -226,7 +232,10 @@ const breadWindow=(()=>{
     rightLight.visible=t.loaf>=3&&!t.shared
     shadow.position.z=plate.position.z+.007
     const dip=sin(time*2.33)
-    open.position.set(-.218+sin(time*2.611)*.009,-.041+.038*offered+dip*.004,.223-.469*offered)
+    // Stay entirely behind the dark inner wall at either end. A rough
+    // frame should not expose fingertips as soon as the offer begins.
+    const through=smooth((offered-.053)/.911)
+    open.position.set(-.218+sin(time*2.611)*.009,-.041+.038*through+dip*.004,.282-.528*through)
     open.rotation.set(.065+.113*sin(time*2.345)+.19*smooth((time-last-.5)/.64)*stay,.076+.043*dip,-1.532-.116*sin(time*1.97),'YXZ')
     open.visible=shade.visible=offered>.029
     shade.position.z=open.position.z+.061
@@ -253,17 +262,19 @@ const breadWindow=(()=>{
     pocketBread.visible=false
     if(after){
        for(let i of [0,1])bread[i].visible=hands[i].o.visible=false
-       if(!t.gave&&!tell)return
+       if(!t.gave&&!tell&&raised<.019)return
        const {o,palm,cuff}=hands[1]
        const k=t.gave?1:push?smooth(push.amount):0
-       const release=smooth((time-donated)/.528)
+       // The return visit can begin long after the previous exchange.
+       // A release clock starts only once this roll has changed hands.
+       const release=t.gave?smooth((time-donated)/.528):0
        const small=pocketBread
-       small.visible=t.gave?open.visible:raised>.04
+       small.visible=t.gave?open.visible:raised>.019
        const palmAt=open.position.clone().add(new V(.008,.063,.003))
        small.position.lerpVectors(at(.151,-.181-.42*(1-raised),-.444),palmAt,k)
        small.position.y+=.148*sin(k*PI)
        small.quaternion.copy(C.quaternion).multiply(euler(.129,.212,-.138)).slerp(euler(.132,PI,-.084),k)
-       o.visible=raised>.042&&release<.976
+       o.visible=t.gave?release<.998:small.visible
        if(o.visible){
           const shift=new V(.073,-.021,.061+.023*k).applyQuaternion(C.quaternion)
           o.position.lerpVectors(small.position.clone().add(shift),at(.298,-.449,-.117),release)
@@ -282,7 +293,9 @@ const breadWindow=(()=>{
        const release=arrived?reset:0
        const obj=bread[i]
        obj.visible=arrived?onHand?open.visible:plate.visible:raised>.041
-       o.visible=raised>.046&&release<.982
+       // Keep the wrist on its way back after the bread is no longer
+       // an active target, even if Boston stands up at the same time.
+       o.visible=arrived?release<.998:raised>.026
        if(!o.visible&&!obj.visible)continue
        const load=.021+sign*(.079+part*.111-.019*sin(PI*part))
        const resting=center.clone().add(new V(load,part*(i?.012:-.016)+.026*sin(PI*part),.011*part).applyQuaternion(C.quaternion))
@@ -371,5 +384,5 @@ const breadWindow=(()=>{
     reach(u+.213,h-.083,v-.206,.283,()=>start(t,false))
     if(t.loaf===2&&offered>.442)reach(u-.214,h-.064,v-.26,.208,()=>start(t,true))
  }
- return {tick,clear}
+ return {tick,clear,...(SIMULATION?{small:pocketBread,right:hands[1].o}:{})}
 })()

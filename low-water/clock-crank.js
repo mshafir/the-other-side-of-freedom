@@ -179,7 +179,7 @@ function emptyTable(focus=false){
        const interest=touching||this.t<(this.feel||-4)+.296
        if(cover===0)fingertip.copy(where)
        else fingertip.lerp(where,1-Math.exp(-dt*19.78))
-       cover=clamp(cover+dt*(interest&&!drawn?3.23:-3.142))
+       cover=clamp(cover+dt*(interest&&!drawn?2.986:-2.884))
        if(!interest)mark=-1
        if(interest){
           const next=marks.findIndex(q=>q.distanceToSquared(where)<.054**2)
@@ -187,7 +187,8 @@ function emptyTable(focus=false){
           else mark=next
        }
        palm.set(clamp(fingertip.x,-.45,.45),.007,clamp(fingertip.z,-.246,.246))
-       palm.x+=(1-smooth(cover))*.239;palm.z+=(1-smooth(cover))*.373
+       const withdrawal=1-smooth(cover)
+       if(withdrawal)palm.lerp(base.worldToLocal(C.localToWorld(origin.set(.16,-.293,-.294))),withdrawal)
        palm.y+=.081*sin(cover*PI)
        if(cover)trace.show(palm,-.239,1.043-.376*palm.x,.786,
           elbow.set(.479,-.017,.658),offset.set(.012,.031,-.086))

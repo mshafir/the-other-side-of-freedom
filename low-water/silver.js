@@ -130,12 +130,66 @@ function caseLife(dt,a){
 }
 
 
+// The story records which room owns the glass immediately. The hands
+// finish the lift or set it down over the next second. Nothing midway
+// between the hall and Boston's arms needs to go into the save file.
+function moveGlass(to){
+ const s=silverStory(),g=indoor.glass
+ if(g.exchange)return
+ s.glass=to
+ g.exchange={up:to===1,at:time,contact:false,rest:new V(),turn:new T.Quaternion(),eye:new V(),
+    start:g.base.position.clone(),face:g.base.quaternion.clone(),tilt:g.pivot.rotation.x}
+}
+function glassInTransit(g){
+ const q=g.exchange,base=g.base,pivot=g.pivot
+ const elapsed=time-q.at
+ const lift=smooth((elapsed-(q.up?.467:.087))/.786)
+ const weight=q.up?lift:1-lift
+ const pressure=q.up?smooth((elapsed-.055)/.412):1-smooth((elapsed-.873)/.408)
+ const bend=smooth(elapsed/(q.up?.462:.773))*(1-smooth((elapsed-(q.up?.562:1.016))/(q.up?.754:.448)))
+ // Both hands follow the same uprights. Bend over the four marks
+ // before the weight transfers. Looking away never rotates the table.
+ q.rest.copy(base.position);q.turn.copy(base.quaternion)
+ const tilt=pivot.rotation.x
+ q.eye.copy(C.position).sub(q.rest)
+ q.eye.y=0
+ q.eye.clampLength(.493,.562).add(q.rest)
+ q.eye.y+=.648
+ C.position.lerp(q.eye,bend)
+ C.updateMatrixWorld(true)
+ if(q.up)holdGlass(base,pivot)
+ else{
+    // Take it from the last carried pose. A quick look to the side must
+    // not sweep both arms through the windows while putting it down.
+    base.position.copy(q.start);base.quaternion.copy(q.face)
+    pivot.rotation.x=q.tilt
+ }
+ base.position.lerp(q.rest,1-weight)
+ const liftOver=q.up?.135:.177+Math.max(0,q.rest.y-q.start.y)*.452
+ base.position.y+=liftOver*sin(weight*PI)
+ base.quaternion.slerp(q.turn,1-weight)
+ pivot.rotation.x+=(tilt-pivot.rotation.x)*(1-weight)
+ if(!q.contact&&elapsed>=(q.up?.467:.873)){
+    cue(q.up?'creak':'mallet',.118,0,q.up?1.202:.923)
+    q.contact=true
+ }
+ if(elapsed>=1.472)g.exchange=null
+ return pressure
+}
+function holdGlass(base,pivot){
+ const sway=prefs.still?0:.009*sin(time*2.4)+.014*cos(moveTime)
+ base.position.set(.183,-.55+sway,-.586).applyQuaternion(C.quaternion).add(C.position)
+ base.quaternion.copy(C.quaternion)
+ base.rotateY(-.357);base.rotateX(-.253+.617*sway)
+ pivot.rotation.x=.319
+}
 function placeDressingGlass(){
  const s=silverStory()
  const {glass:{base,pivot,byWindow}}=indoor
  base.visible=true
- indoor.glass.grasp(s.glass===1)
- if(s.glass===-1){
+ const passing=indoor.glass.exchange
+ let held=+(s.glass===1)
+ if(s.glass===-1||passing?.up){
     base.position.set(-.927,.003,1.361)
     base.rotation.set(0,1.295,0);pivot.rotation.x=-.08
  }else if(s.glass===2){
@@ -143,17 +197,13 @@ function placeDressingGlass(){
  }else if(!s.glass){
     base.position.copy(chestAt);base.position.y-=.212;base.position.z+=.365
     base.rotation.set(-HALF,0,0);pivot.rotation.x=0
- }else{
-    const sway=prefs.still?0:.009*sin(time*2.4)+.014*cos(moveTime)
-    base.position.set(.183,-.55+sway,-.586).applyQuaternion(C.quaternion).add(C.position)
-    base.quaternion.copy(C.quaternion)
-    base.rotateY(-.357);base.rotateX(-.253+.617*sway)
-    pivot.rotation.x=.319
- }
+ }else holdGlass(base,pivot)
+ if(passing)held=glassInTransit(indoor.glass)
  base.updateMatrixWorld(true)
+ indoor.glass.grasp(held)
 }
 function caseOffers(h){
- if(h.flight!=null)return
+ if(h.flight!=null||indoor.glass.exchange)return
  const s=silverStory()
  if(h.level===0&&!s.glass&&dist(chestAt.x,chestAt.z)<2.379){
     const {x:X,y:Y,z:Z}=chestAt
@@ -161,8 +211,7 @@ function caseOffers(h){
  }
  if(h.level===1&&s.glass===-1&&dist(-.927,1.361)<1.989){
     reach(-.927,.438,1.361,.361,()=>{
-       cue('creak',.096,-.17,1.202)
-       s.glass=1;placeDressingGlass()
+       moveGlass(1)
     })
  }
  if(h.level===2){
@@ -179,8 +228,7 @@ function caseOffers(h){
     }
     if(s.glass===1&&dist(t.x,t.z)<1.985){
        reach(t.x,t.y,t.z,.533,()=>{
-          s.glass=2;placeDressingGlass()
-          cue('mallet',.127,0,.923)
+          moveGlass(2)
           caseSpeech('silSit','silBend')
        })
     }
@@ -417,12 +465,17 @@ function candleInHand(scene){
 }
 function carryFrame(base){
  const hands=[tableArm(base,'grip',true),tableArm(base,'grip')]
- const at=new V(),joint=new V(),off=new V(.011,.027,-.041)
- return visible=>{
+ const at=new V(),joint=new V(),low=new V(),off=new V(.011,.027,-.041)
+ return held=>{
     for(let i=0;i<2;i++){
-       if(!visible){hands[i].off();continue}
        const d=i?1:-1
+       const grasp=smooth((held-(i?0:.087))/.913)
+       if(!grasp){hands[i].off();continue}
        at.set(.239*d,i?.227:.211,.051)
+       if(grasp<1){
+          at.lerp(belowFrame(base,low,d,.227),1-grasp)
+          at.x+=d*.073*sin(PI*grasp)
+       }
        joint.set(i?.242:-.619,-.038,.631)
        hands[i].show(at,.558,d*.761,1.337,joint,off)
     }

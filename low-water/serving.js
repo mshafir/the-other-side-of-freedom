@@ -22,7 +22,10 @@ function innGuest(t){
 }
 function greetCrown(){
  const t=tale('barlow')
- const ahead=voiceId==='fordNo'||queue.includes('fordNo')
+ // On a fast horse Boston can still be speaking when the door opens.
+ // Keep his current sentence intact. Once inside he no longer needs
+ // the reminder to look for the keeper.
+ const ahead=voiceId==='nightListen'||voiceId==='crown'||voiceId==='fordNo'||queue.includes('fordNo')
  const invite=ahead?converse:speech
  if(ahead)queue=queue.filter(i=>i!=='nightListen'&&i!=='crown')
  if(journey.kits.post&&!journey.vouched){
@@ -62,7 +65,12 @@ function inCompany(o,dt,guest=null){
  const turn=speaking==='crane'?.913:bar?.103:.197
  const ease=1-Math.exp(-3.4*dt)
  const follow=(body&&guest.visit>2.49&&guest.visit<7.85)&&(bar||crane||guest.anim!=='speak')
- o.guest.rotation.y+=((follow?.732:clamp(Math.atan2(face.x+1.63,face.z+.93)*.636,-.564,.715))-o.guest.rotation.y)*ease
+ // Turn towards the far corner before reaching across the tray.
+ const taking=guest?.anim==='other'||guest?.anim==='toss'&&guest.other
+ const reach=taking?(guest.anim==='other'?o.die.position:guest.last):null
+ const turnIn=reach ? .357*smooth(reach.x/.216) : 0
+ const aim=follow?.732:clamp(Math.atan2(face.x+1.63,face.z+.93)*.636,-.564,.715)+turnIn
+ o.guest.rotation.y+=(aim-o.guest.rotation.y)*ease
  barlowHand(guest,o,dt)
  const cant=Math.atan2(follow?their.x+1.63:face.x+1.63,follow?their.z+.93:face.z+.93)
  pace(0,0,cant-o.guest.rotation.y,bar,body&&guest.covered?.54:turn*.22)

@@ -62,7 +62,7 @@ The rest of this guide gives away solutions. Open just the part you need.
 
 1. Open the bread box on the right. Take out the empty sack. Go to the foot of the mast and take the rope.
 2. Work from the mast back along the sail. Grab a stitched ring when the cloth falls slack. Hold it while the sail flaps, release when the wind catches it. Work the other two the same way.
-3. Take the telescope from the bow. Raise it with C. Search the horizon for lights and hold your gaze. You can put it down and wait. In daylight, look along the water off your right side for the approaching boat.
+3. Take the telescope from the bow. Raise it with C. Search the horizon for lights and hold your gaze. You can put it down and wait. In daylight, hold on the sail to your left and the floating spar near the middle if you want to hear what Boston sees. Listen for the oars on your right. Keep the approaching boat in the glass.
 4. Return to the mast to lower the sail. Pick up the coil on the left rail as you face forward. Track the bow of the other boat and throw when it comes close. Step over at the rail. Eat, drink and speak to the man in blue.
 
 </details>
@@ -208,7 +208,7 @@ On the cooper’s bench there's a third piece of news. Hold the curl or drag it 
 
 **A spare blanket.** Find Grace's frame. Pick a knot, then drag the needle along the row or click the holes one by one. Join knots with the same color and number. Each hole takes just one thread. Work inward from the corners. H shows a possible seam. Look at the spot beside the name. Watch where Martha puts her hand when you show her the blanket at the wash house. Go back to Grace. Try the dark wrap when you crouch beyond the ford.
 
-**Six short.** At the east end of the upper road, ask Martha about her baskets. Pull the loops on the posts to drop a sheet between you and the buyer. Watch which way he’s walking. A stone can draw him away, or bring him right back if it falls short. Try a different side of the yard for each basket. Get low, hold the lid up and count. Ask Martha about the shortage. At the boatyard look *inside* the cuffs for stitched anchors. You can face the buyer yourself before you go back to her.
+**Six short.** At the east end of the upper road, ask Martha about her baskets. Pull the loops on the posts to drop a sheet between you and the buyer. Watch which way he’s walking. A stone can draw him away, or bring him right back if it falls short. Try a different side of the yard for each basket. Crouch beside the handle. Hold E or the mouse button while Boston pulls up the lid and counts. If the buyer turns, let go and duck behind the sheets. A basket you’ve already counted will still be open to a second look. Ask Martha about the shortage. At the boatyard look *inside* the cuffs for stitched anchors. You can face the buyer yourself before you go back to her.
 
 </details>
 
@@ -234,7 +234,7 @@ The cooper gives you a second load. Weight at the ends counts triple this time. 
 
 ![A basket in the orchard](Brunswick-views/orchard.webp)
 
-**Seventy trees.** Find Elias in the western orchard. Work beneath the three branches marked with straw. Move the basket toward the shaking stem with A and D or point at it with the free cursor. Leave the dark apples. At the [press house](Behind-the-counters.md#seventy-trees), tip the basket and hold the crank. Pull the tray by its wooden grip. Press until the cloth creaks, let go for a moment, then press again. You can leave halfway through. Look for the straw hives west of the old farmhouse. Inside, lift the stone and the board. Ask about individual parts of the drawing. Some have a second answer.
+**Seventy trees.** Find Elias in the western orchard. Work beneath the three branches marked with straw. Move the basket toward the shaking stem with A and D or point at it with the free cursor. Leave the dark apples. If you catch one by accident, **click or press E** while it rolls about in the basket. Boston can toss it clear. Wait too long and a good apple goes with it. At the [press house](Behind-the-counters.md#seventy-trees), tip the basket and hold the crank. Pull the tray by its wooden grip. Press until the cloth creaks, let go for a moment, then press again. You can leave halfway through. Look for the straw hives west of the old farmhouse. Inside, lift the stone and the board. Ask about individual parts of the drawing. Some have a second answer.
 
 **Try another sight.** Stop at the front of a hive. Start with the compass on the cut stump to the left of the hives. Wait for the bee with the red back to go round once. Turn with A and D or the mouse until the bee is over the sight. Hold E or click and hold to take a bearing while the bee is flying straight. If you miss, wait for it to come back. Try again at the white rag beside the orchard fence. Press M or hold G to see where the lines cross. There’s a stile nearby. Climb over and listen. At the hollow, E leaves a sign and Space leaves quietly. Either way, visit the beekeeper again. You can come back and take the sign down.
 
@@ -257,7 +257,7 @@ The cooper gives you a second load. Weight at the ends counts triple this time. 
 
 **Out of sight of the upper road.** Ask Will and head around to the alley behind the turner's house. Pick up the dark ball. A and D shift your footing. Aim with your view. Hold and release to roll. W and S give the ball spin. Two rolls per end. If Ward asks you to take just the red pin, try the boards.
 
-**The woman in the chalk.** Find Martin's table up on the road. Three throws apiece. Aim between the chalk lines. Half a pull will put you around the middle. Watch the pieces that are already in play. Stay after the scoring and turn one over.
+**The woman in the chalk.** Find Martin's table up on the road. Three throws apiece. Aim between the chalk lines. Half a pull will put you around the middle. Watch the pieces that are already in play. Stay after the scoring. Click to slide a bright piece off the board, then click again when it’s in your hand. There’s a story on the other side.
 
 **The sticking door.** At the Crooked Crown sit at Barlow’s table on the left. The die risks the pot. The cup banks it. A one loses what you haven't banked. First to fifteen. If you hear the stick, cover the die. Listen afterward. The patched coat hangs left of the hearth.
 
@@ -358,7 +358,7 @@ These two meetings have no page on the drawing. Start on the town side of the fe
 
 ![Peggy watching Boston throw flaxseed into the breeze](Brunswick-views/winnow.webp)
 
-**What stays on the sheet.** Ask Peggy how to tell if there’s enough wind. At her basket, hold E or the mouse until it dips low. Release at the start of a gust. Follow the brown seed with the mouse or A and D. Let the pale straw fly away. Once you can hear clean seed land, tip it into the big sack. Ask who gets the rest. If you spilled any, take the two front corners of the cloth, then hold E or the mouse to lift them together. On a later walk, see what Peggy makes of a more careful hand.
+**What stays on the sheet.** Ask Peggy how to tell if there’s enough wind. At her basket, hold E or the mouse until it dips low. Release at the start of a gust. Follow the brown seed with the mouse or A and D. Let the pale straw fly away. Once you can hear clean seed land, tip it into the big sack. Ask who gets the rest. If you spilled any, take the two front corners of the cloth, then hold E or the mouse to lift them together. You can put it down again with **Space** until the seed starts to run into the bag. On a later walk, see what Peggy makes of a more careful hand.
 
 Go back downriver. Pass the ferry and watch for a white board to the left of an open chest, before the next stretch of net.
 

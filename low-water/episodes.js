@@ -203,6 +203,7 @@ function endActivity(done=false){
  $("stance").textContent=$("cue").textContent=""
  $("shade").style.boxShadow=""
  act.onEnd?.(done)
+ if(act.table)act.clearHands?.()
  if(act.view){C.fov=68;C.updateProjectionMatrix()}
  if(act.from){
    travelTo(...act.from)
@@ -234,12 +235,17 @@ function activityTick(dt){
     scratchAbout(dt)
     contacts.length=0;action=null
  }
- if(room&&indoor?.counter){
+ const keeper=room&&indoor?.counter
+ // Solve a shared load after both grips have moved. Reading the bar
+ // one frame early let Elias trail it by a handspan on slower displays.
+ const together=keeper&&a===keeper.task&&a.assist
+ if(keeper){
     roomLight()
-    indoor.counter.perform?.()
+    if(!together)keeper.perform?.()
  }
  a.t+=dt;action=null
  a.tick(dt)
+ if(together&&activity===a)keeper.perform?.()
  if(activity&&a===activity&&a.endAt&&a.endAt<=time){
     if(a.stepAshore)fade('',()=>endActivity(true),true)
     else endActivity(true)

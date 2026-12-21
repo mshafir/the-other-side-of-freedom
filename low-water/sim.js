@@ -359,8 +359,8 @@ window.look = (k) => {
        if(shot===5||shot===6||shot===7){keys.KeyE=true;use();advance(shot===6?1.13:.476,.016)}
        if(shot===7){keys.KeyE=false;advance(.131,.019)}
        if(shot>=8){
-          activity.anim='end';activity.until=0;inspectCounter();advance(.775)
-          if(shot>8){use();advance(shot===9?.274:.867)}
+          activity.anim='end';activity.until=0;inspectCounter();advance(1.756)
+          if(shot>8){use();advance(shot===9?.416:.994)}
        }
     }
     $('tools').style.display='none';hush();light();render()
@@ -1444,6 +1444,12 @@ function drawKnife(){
  keys={}
  check(time-then>6&&time-then<41,'Cut the painter')
  check(!activity&&journey.loose&&rowTask?.kind==='channel'&&catches===caught,'Clear the bank')
+ // The final frame of the knife task must already have the new
+ // grip. The previous boat may have stopped in the middle of a pull.
+ for(const arm of scullArms){
+   check(arm.session===rowTask.begin&&arm.lastPose===time,'Stale hands on launch')
+   check(Math.abs(arm.boom.rotation.y-.284)<.001,'Oar already pulling at launch')
+ }
  return {sawLight:looked*.062,elapsed:time-then}
 }
 tests.painter=()=>{phase=3;resumeTrail();reachWhaler();return drawKnife()}
@@ -1859,32 +1865,52 @@ function doLaundry(cash=false){
  talk('hyde')
  check(t.stage===1,'Washhouse')
  approach(332,97);if(!crouch)toggleDive()
+ let distracted=0
  for(let b of linenBins){
-   let u=b.u+.67,v=b.v+1.52
-   for(let m=0;m<5&&!(t.counted&1<<b.i);m++){
-     if(m===0&&b.i===0){approach(336.5,96,.86);attn(337.7,96);advance(.25)}
-     let wait=0
-     while(dist(factor.x,factor.z)<8.7&&wait++<60)advance(.21)
-     let before=t.attempts
+   const i=b.i,[u,v]=[[340.08,93.8],[348.77,85.35],[357.54,96.21]][i]
+   for(let m=0;m<5&&!(t.counted&1<<i);m++){
+     const before=t.attempts
      try{
        if(!crouch)toggleDive()
-       if(b.i===2){
-         approach(364,101,1)
-         let w=0
-         while(hypot(factor.x-u,factor.z-v)<11&&w++<150)advance(.19)
-         approach(357.54,100.55,.53)
-         yaw=Math.atan2(x-344,z-100);pitch=.21;toss();advance(.81)
+       // From the middle basket go round the end of the sheets.
+       // Repeating the same diagonal across the open yard after
+       // an expulsion gets spotted before he can take a stone.
+       if(i===0)approach(332,97,.9)
+       else if(i===1){
+         if(x>333&&z>87)approach(332,97,1)
+         approach(331,79,.86);approach(349,79,.66)
+       }else{
+         if(z<86){approach(349,79,.85);approach(366,79,.89)}
+         else approach(332,102,.79)
+         approach(366,102,.711);approach(358,102,.742)
        }
-       approach(u,v,.93)
+       const clear=()=>i===0?factor.x>352&&factor.z<88:
+         i===1?factor.x>359&&factor.z>90:factor.x<344&&factor.z<94
+       for(let n=0;n<1470&&!clear();n++)update(.052)
+       if(!i&&!racks[0].down){
+          approach(336.5,96,.86);attn(337.7,96);advance(.25)
+       }
+       if(i===1)approach(349,81,.594)
+       if(i===2){
+         approach(357.54,100.43,.389)
+         yaw=Math.atan2(x-342,z-100.2);pitch=.433;update(.01)
+         const old=factor.retire
+         keys={KeyQ:true};liftPebble();advance(.64,.03)
+         keys={};letFly()
+         for(let j=0;j<44&&pebble&&!pebble.hit;j++)update(.033)
+         check(pebble?.hit&&factor.retire>old,'Buyer missed the stone '+[x,z,factor.x,factor.z,pebble?.contact])
+         distracted++
+       }
+       approach(u,v,.721)
        if(dist(b.u,b.v)>2.36)go(u,v)
-       yaw=Math.atan2(x-349,z-80)
-       toss()
        attn(b.u,b.v);keys={KeyE:true};advance(1.79);keys={}
-       console.log('lid',b.i,t.counted,t.attempts)
-     }catch(e){console.log('yard',t.attempts,String(e).slice(0,120));if(before===t.attempts)throw e}
+       console.log('lid',i,t.counted,t.attempts)
+     }catch(e){keys={};if(before===t.attempts)throw e;hearAll()}
      if(t.stage===2)break
    }
+   check(t.counted&1<<i,'Could not count basket '+i)
  }
+ check(distracted,'Did not hear any of the throws')
  check(t.stage===2,'Covers')
  if(crouch)toggleDive()
  hearAll()
@@ -2669,7 +2695,7 @@ function playPitch(inspect=true){
  const scores=result.scores
  check(scores[0]>0,'Always missed')
  if(inspect&&!result.complete){
-    advance(1.749);use();advance(.785)
+    advance(1.749);use();advance(1.763)
     check(a.anim==='study'&&action,'Pick up')
     use();advance(.814)
     check(result.complete&&journey.kits.portrait,'Did not turn')
@@ -2683,7 +2709,7 @@ tests.piece=()=>{
  playPitch(false)
  check(!activity&&tale('pitch').stage===2,'Interrupted')
  attn(6,lottery.bed.position.z+.154)
- advance(1.78)
+ advance(2.429)
  check(activity?.anim==='study'&&action,'Did not pick back up')
  use();advance(1.13);hearAll()
  advance(1.24)

@@ -58,6 +58,7 @@ const passengersLegs=(()=>{
  const sleeve=makeFist(palm,'palm')
  sleeve.quaternion.setFromUnitVectors(up,new V(.535,.006,.824).normalize())
  sleeve.scale.y=.735
+ left.userData.palm=palm
  pair.userData.left=left
  movingShadows(pair)
  return pair

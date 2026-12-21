@@ -59,12 +59,12 @@ These are automated game-clock results. The route tests wait for recorded voices
 | No side stories, quick approach to the loading shed | 30 minutes |
 | No side stories, also follow the watch and walk most of the way | 42 minutes |
 | The [two walks in the guide](../review/Low-Water-guide.md#an-afternoon-in-brunswick), including 16 side stories | 2 hours 3 minutes |
-| All 23 marked stories, using the mare and a shorter way through the yard | 2 hours 19 minutes |
-| All 23 marked stories, riding and taking the longer route | 2 hours 26 minutes |
-| All 23 marked stories, on foot | 2 hours 43 minutes |
+| All 23 marked stories, using the mare and a shorter way through the yard | 2 hours 22 minutes |
+| All 23 marked stories, riding and taking the longer route | 2 hours 29 minutes |
+| All 23 marked stories, on foot | 2 hours 46 minutes |
 | All 28 including five off the sketch | 2 hours 53 minutes |
 
-We also took the direct route in Chromium at normal speed. The reunion took **31 minutes 2 seconds** with graphics, audio and fades running. The game counted 30 minutes 21 seconds. The driver played 327 lines from 22 roles and reached the end without being caught. A second run followed both walks on the guide map. It took **2 hours 3 minutes 2 seconds** with 1,188 lines from 76 roles. A real-time run of all 28 stories took **2 hours 53 minutes 28 seconds** and played 1,674 lines from 88 roles.
+We also took the direct route in Chromium at normal speed. The reunion took **31 minutes 11 seconds** with graphics, audio and fades running. The game counted 30 minutes 28 seconds. The driver played 328 lines from 22 roles and reached the end without being caught. A second run followed both walks on the guide map. It took **2 hours 3 minutes 2 seconds** with 1,188 lines from 76 roles. A real-time run of all 28 stories took **2 hours 53 minutes 28 seconds** and played 1,674 lines from 88 roles.
 
 The sketch records 23 stories. Five more start in the street. The tests choose one branch in each story. They know where to look and when to move. A first visit may take considerably longer and an experienced player can be faster.
 
@@ -93,9 +93,15 @@ npm test
 | `node test/voyage.cjs` | Rehearse the direct route at normal speed in Chromium. The browser has to be able to render in real time. For the shorter automated check, run `HZ=60 node test/voyage.cjs --fast`. |
 | `node test/voyage.cjs --afternoon` | Follow the 16 stops on the guide map, between the opening at sea and the reunion. Add `--fast` to test the route in less time. |
 | `node test/voyage.cjs --long` | Walk through all 28 stories and reach the reunion using keyboard and mouse events. Add `--fast` for an accelerated pass with the same dialogue lengths. `SCENES="pitch barlow" node test/voyage.cjs --fast` tries just those two from Market day. |
+| `node test/voyage.cjs --stream` | Play the web build in a fresh browser with a simulated connection. Delay each request and fail the first model, texture and voice request. Add `--long` for the full route. The test uses files on disk and never contacts the live site. |
 | `npm test -- reload` | Reload after 52 checkpoints, including a single surname, a partly read clipping and Ned going past the last stack, then come back to Sunday after the ending. |
 | `npm test -- --steps direct briskHorse` | Compare the quick way through with the longer ride. The per-section log lets us see where the player was working, walking or standing still to listen. Speech time can overlap all three. |
-| `node test/rig-stations.cjs` | Exercise grips, hems, foot plants, oars, the boat, the locker and the bucket exchanges. Run after building the strict simulation. |
+| `npm test -- --steps offing otherBearing dusk morning` | Watch the lights, raise and lower the glass, and check the view and replies on the ninth morning. |
+| `npm test -- --steps throws needle scowAgain glassHands basket benchExit wicker tread` | Check throws, sewing, the lead and pole, mirror, orchard, bench exits, laundry lids and repairing the loose step. Includes early releases, second attempts and uneven frame timing. |
+| `npm test -- --gpu --steps corners thinLinen coins casting thinCasting pitch piece` | Put the cloth down midway, check all six throws from the board to the first frame in flight, measure both hands against the counter and resume an unfinished game with Martin. |
+| `npm test -- --gpu --steps claw beatHands twoTunes` | Measure the nail, hammer and wedge at 24, 60 and 120 frames per second. Test rapid taps against the table and both ends of the tin, then play through two tunes. |
+| `node test/die.cjs 2500` | Replay 2,500 seeded throws from each end of the tray. Check that the die stays in place at release and the scorer reads the visible face. |
+| `node test/rig-stations.cjs` | Check the die pickups, press tray, wharf crank, horse lead, hems, foot plants, oars, boat, locker and bucket exchanges. Run after building the strict simulation. |
 | `node test/image-static.cjs` | Check hat placement relative to the skull and look for repeated rows in the final display shader. |
 | `HZ=30 VERIFY_POSES=1 MOTION=/tmp/low-water-motion.json node test/voyage.cjs --fast --long` | Check the articulated figures across the chapter and write out the largest changes per joint and scene. |
 | `node controller-check.cjs` | Emulated standard controller in the normal distribution file. |
@@ -114,6 +120,10 @@ npm test
 | `node stills.cjs` | Rebuild the practice pictures from `simulation.html`. Run `npm run build` afterward. Use `--guide` for the companion pages only. |
 
 Regenerate the light and window maps only after changing the static scene. [radiance/bake.sh](radiance/bake.sh) uses a C++17 compiler, Playwright Chromium and Python with Pillow. It writes a simulation build while working. Let a test run finish first.
+
+### Before publishing a build
+
+Run `node release-check.cjs dist Low-Water.html` from this directory with Git, tar and Gitleaks 8.30 or newer available. For a download, add the path to its ZIP. This optional check prints the commit and file count, checks for credential filenames and runs Gitleaks with values redacted on the history leading to that commit, an exported copy of its files and any outputs you supply. The check runs locally. Review the committed files, generated media, metadata and credits as well. A clean pattern scan can miss secrets.
 
 ## Production notes
 

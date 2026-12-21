@@ -94,31 +94,32 @@ function tossToTray(a,t,o,side){
  a.anim='toss';a.start=time;a.other=side
  a.last=o.die.position.clone()
  a.aimed=false;a.hover=null
- if(side){
-    a.source.set(-.022,.116,-.079)
- }else{
-    a.source.set(.028,.116,.079)
- }
+ a.throw=bones(side)
+ a.source.copy(a.throw.origin)
+}
+// Measure the die from the pad of the first finger. Keep that same
+// offset through the first free frame as the hand opens.
+function takeBone(o,p,lift,roll,closed,away=0){
+ playHand(o,p.x+.005,p.y+.0417+.044*sin(PI*away),p.z+.026+.063*away,lift,roll,closed)
 }
 function throwMotion(a,t,o,dt){
  const {die,wrist}=o
  if(a.anim==='toss'){
     const u=time-a.start
     const side=a.other
-    const up=smooth((u-(side?.24:.291))/.203)
-    const down=smooth((u-.468)/.123)
+    const up=smooth((u-(side?.265:.308))/.315)
+    const down=smooth((u-.611)/.126)
     const flight=a.source.clone()
     flight.y+=.071*(1-down)
     die.position.lerpVectors(a.last,flight,up)
-    die.rotateX(1.74*dt*sin(u*8)*up)
-    if(!side)playHand(o,die.position.x,die.position.y+.009,die.position.z,smooth(u/.292),.64*up,.143+.29*smooth((u-.182)/.12))
-    if(u>.584){
-       a.throw=bones(side)
+    if(!side)takeBone(o,die.position,smooth(u/.292),.64*up,.143+.29*smooth((u-.182)/.12))
+    if(u>.737){
+       a.throw.release(die)
        a.anim='flight';a.release=time
     }
  }else if(a.anim==='flight'){
     const away=smooth((time-a.release)/.277)
-    if(!a.other)playHand(o,.028,.125+.044*sin(PI*away),.079+.063*away,1-away,.626,.433*(1-away))
+    if(!a.other)takeBone(o,a.source,1-away,.64,.433*(1-away),away)
     let n=a.throw(die,dt)
     if(n){
        wrist.visible=false

@@ -79,6 +79,12 @@ function tuckCuff(h){
  axis.sub(cuff.position)
  cuff.quaternion.setFromUnitVectors(up,axis.normalize())
 }
+// Lower both the lead and the coiled line below the gunwale before
+// bringing up the pole. The pole heel follows the same path in reverse
+// on a new cast. Both ends of its four-metre shaft must clear the view.
+const lineLift=.464,poleLift=.505
+const rightBelow=new V(.252,-.469,-.152),leftBelow=new V(-.252,-.469,-.152)
+const laidBack=new T.Quaternion().setFromAxisAngle(new V(1,0,0),.762)
 function readyWeight(a){
  const gear=lineMotion,{lead,thread,fingers:h,other:l,coils,handle,grip}=gear
  const point=a.drop
@@ -91,6 +97,8 @@ function readyWeight(a){
  const arc=t>0?sin(PI*clamp(t/.334)):0
  const rest=point&&point.putAway?smooth((time-point.putAway)/.628):0
  const lift=inspect*(1-rest)
+ const stow=point?.fromPole&&t<0?smooth(-t/lineLift):
+    a.log.readings===3&&point?.putAway?smooth((time-point.putAway-.142)/.486):0
  const side=Math.min(.247,C.aspect*.20)
  const breath=prefs.still?0:.005*cos(time*2.29)
  const reel=Math.sin(12*time)*winding
@@ -102,6 +110,8 @@ function readyWeight(a){
  h.rotation.set(.039+.083*toss+.192*lift,-.121-.116*toss,-.206*.46-.612*toss-.226*lift)
  l.position.set(-side,-.164-breath+.062*lift+.088*reel,-.498-.053*toss+.04*reel)
  l.rotation.set(.118-.179*lift,.313,.257)
+ h.position.lerp(rightBelow,stow)
+ l.position.lerp(leftBelow,stow)
  const weight=lead.block
  const pivot=new V(.0,-.063*(1-lift),.0).applyQuaternion(h.quaternion).add(h.position)
  const upturned=new T.Quaternion().setFromUnitVectors(up,new V(.431,-.246,-.889).normalize())
@@ -135,7 +145,7 @@ function readyWeight(a){
  thread.bend(start,flying?end:new V(.004,.05,0).applyQuaternion(h.quaternion).add(h.position).lerp(end,lift),flying?.134+.629*(1-winding):.343)
  tuckCuff(h);tuckCuff(l)
 }
-function sounderPole(a){
+function sounderPole(a,stow=0){
  const {lead,thread,fingers:h,other:l,coils,handle,grip}=lineMotion
  lead.block.visible=l.visible=thread.line.visible=grip.visible=false
  handle.visible=h.visible=true
@@ -148,14 +158,18 @@ function sounderPole(a){
  h.position.set(Math.min(.292,.214*C.aspect)+.012*force+.593*cut,-.164-.046*force-.473*cut+toward,-.506-(.135-.233*b)*force)
  const tilt=.214+(.49-.96*b)*pull+.036*Math.sin(time*1.61)
  h.rotation.set(tilt+pitch*.49,.023,.227+.184*force,'YXZ')
+ h.position.lerp(rightBelow,stow)
+ h.quaternion.slerp(laidBack,stow)
  tuckCuff(h)
 }
 function scowHands(a){
  const {palm}=lineMotion
  lineMotion.set.visible=true
  palm.visible=false
- if(a.log.readings!==3||a.drop||a.weightReady||a.handOver>time)return readyWeight(a)
- sounderPole(a)
+ if(a.drop?.fromPole&&a.drop.at-time>lineLift)
+    return sounderPole(a,1-smooth((a.drop.at-time-lineLift)/poleLift))
+ if(a.log.readings!==3||a.drop||a.handOver>time)return readyWeight(a)
+ sounderPole(a,1-smooth((time-(a.poleAt??-5))/poleLift))
  if(!a.secured||time-a.secured>1.058)return
  const q=smooth((time-a.secured)*4.49)*(1-smooth((time-a.secured-.383)*1.481))
  const target=boatToUnload.keg.getWorldPosition(new V())

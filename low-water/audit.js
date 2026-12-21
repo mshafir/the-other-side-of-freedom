@@ -3245,6 +3245,21 @@ function customerOutcomes(natural=false){
 }
 tests.sales=()=>customerOutcomes()
 tests.fromStreet=()=>customerOutcomes(true)
+function passingFenn(wide){
+ const t=tableAt(2)
+ for(let i=0;i<512&&voiceId!=='rootFree4';i++)update(.042)
+ check(voiceId==='rootFree4'&&queue.includes('rootFree5'),'Waiting for Fenn')
+ const finish=until
+ travelTo(t.host.x,t.host.z-(wide?14:12))
+ update(.038)
+ check(!marketCustomers.current()&&!queue.length,'A new line followed Boston')
+ check(voiceId==='rootFree4'&&until===finish,'Cut Fenn short')
+ while(time<finish+.14)update(.04)
+ check(voiceId!=='rootFree5','Voice from across the square')
+ return {finish}
+}
+tests.passFenn=()=>passingFenn(true)
+tests.justAway=()=>passingFenn(false)
 function rootStep(state){
   for(let i=0;i<599;i++){
      const d=onionThrow.see()
@@ -4221,11 +4236,18 @@ function deliverLoaf(shared=true,shot='',amount=.473,trial=false,reload=false){
     if(voiceId==='slitHand')hearAll()
     touch(shared?2:1);keys.KeyE=true
     if(shot==='share'||shot==='both'){advance(amount,.027);return show()}
-    advance(1.066)
+    advance(.481,.017)
+    if(shared&&trial&&breadWindow.clear()&&i===0){
+       check(t.loaf===2&&recentlySaid('slitOne',1),'No reply while giving the heel')
+       check(!recentlySaid('slitWarm',1),'Prisoner felt the bread too soon')
+    }
+    advance(.585,.017)
     keys={};if(t.stage===2)advance(.867)
  }
  check(t.stage===3&&t.shared===shared,'Window '+[t.loaf,t.shared])
- hearAll();approach(183,121,1);attn(183,122.91)
+ hearAll()
+ if(shared&&trial)check(lineHistory.get('slitWarm')>lineHistory.get('slitOne'),'Reversed replies')
+ approach(183,121,1);attn(183,122.91)
  check(t.complete&&!!journey.kits.feed,'Bread')
  hearAll()
  if(trial&&!shared){
@@ -4234,10 +4256,22 @@ function deliverLoaf(shared=true,shot='',amount=.473,trial=false,reload=false){
     yaw=Math.atan2(x-a.x,z-a.z);pitch=-.29
     for(let k=0;k<6&&!t.gave;k++){
        advance(.849)
-       touch(2);keys.KeyE=true;advance(1.058)
+       touch(2);keys.KeyE=true
+       const {right,small}=breadWindow
+       let carried=0
+       for(let i=0;i<64;i++){
+          update(1/60)
+          if(!t.gave&&small.visible){
+             check(right.visible&&right.position.distanceTo(small.position)<.119,'The spare roll left his fingers')
+             carried++
+          }
+       }
+       if(t.gave)check(carried>16&&right.visible,'Missed the handover of the spare roll')
        keys={}
     }
     check(t.gave&&!!journey.kits.feed===(journey.choices.scales==='feed'),'Gave a roll')
+    advance(.41,.025)
+    check(!breadWindow.right.visible,'The roll is gone but his hand is still out')
     hearAll()
  }
  if(trial){talk('hester');check(t.reported&&(!t.gave||t.toldHer),'No news in the bakery')}
@@ -7665,6 +7699,63 @@ tests.earlyLight=()=>{
 }
 
 
+tests.morningSight=()=>{
+ tests.earlyLight()
+ const a=activity,{pilot,distant,debris,ship}=a.art
+ hush()
+ const ray=new T.Raycaster(),dir=new V(),target=new V()
+ ray.near=.03;ray.far=7
+ function above(object,x,y){
+    object.getWorldPosition(target)
+    target.x+=x;target.y+=y
+    return target
+ }
+ function clear(object,x,y){
+    ray.set(C.position,dir.subVectors(above(object,x,y),C.position).normalize())
+    const block=ray.intersectObject(pilot,true).find(hit=>{
+       for(let node=hit.object;node;node=node.parent)if(!node.visible)return false
+       return true
+    })
+    check(!block,'Obstructed bearing '+[object===distant?'canvas':object===ship?'oars':'spar',x,y,block?.distance])
+    return target.project(C).x
+ }
+ const before=distant.position.z
+ let sail,oars
+ for(let frame=0;frame<200;frame++){
+    update(.055)
+    pilot.updateWorldMatrix(true,true)
+    sail=clear(distant,0,6.25);oars=clear(ship,0,.75)
+    clear(distant,-3,9);clear(distant,3,3);clear(debris,0,.46)
+    check(sail<-.09&&sail>-.95&&oars>.25,'Sail to port, oars to starboard '+[sail,oars])
+ }
+ check(distant.visible&&debris.visible&&distant.position.z<before-3.6,'The sail should be moving away')
+ function hold(object,y,seconds=1.68){
+    const offset=above(object,0,y).sub(C.position)
+    yaw=Math.atan2(-offset.x,-offset.z)
+    pitch=Math.atan2(offset.y,hypot(offset.x,offset.z))
+    advance(seconds,.017)
+ }
+ activityKey('KeyC')
+ hold(distant,6.25,.296)
+ hold(debris,.46,.189)
+ check(!spoken.has('pWrong')&&!spoken.has('pDrift'),'Mistook a sweep for a sighting')
+ activityKey('KeyC');advance(.12,.017)
+ const lowering=C.fov
+ activityKey('KeyC');advance(.095,.017)
+ check(lowering>C.fov&&lowering<68&&!$('glass').hidden,'Glass lost on a partial lift')
+ hold(distant,6.25)
+ check(spoken.has('pWrong')&&!a.seen,'No response to the sail')
+ hush();hold(debris,.46)
+ check(spoken.has('pDrift')&&!a.seen,'No response to the spar')
+ hush();hold(ship,.75)
+ check(a.seen&&a.step===5,'The approaching boat should trigger the alarm')
+ endActivity()
+ beginPilot({step:5,u:.388,v:-3.395,hand:3,along:0,bite:0,yaw:.369,pitch:-.042})
+ advance(.33,.03)
+ check(above(activity.art.distant,0,6.25).project(C).x<-.09,'Restored the old obstructed bearing')
+ return {sail,oars,bearings:1000}
+}
+
 function wellCamera(spec,draw=true){
  const [t=1,k=1,j=0]=spec.split(':').map(Number)
  if(activity)endActivity()
@@ -8185,7 +8276,7 @@ function chestTouch(){
  advance(.152)
  check(activity?.kind==='chest','Did not start on chest')
 }
-function chestPull(i,wait=.965){
+function chestPull(i){
  const a=activity
  const b=indoor.chest.boards[i]
  let p
@@ -8195,7 +8286,11 @@ function chestPull(i,wait=.965){
     if(a.selected===i+1)break
  }
  check(a.selected===i+1&&action,'Reach board '+i+' found '+a.selected)
- use();advance(wait,.032)
+ use()
+ check(a.lift?.q===b,'Wrong board in hand '+i)
+ // Both a short tug on a trapped board and a full lift have to settle.
+ for(let n=0;a.lift&&n<44;n++)update(.032)
+ check(!a.lift,'Lift never settled '+i)
 }
 function lidAndGlass(){
  const a=activity
@@ -8243,6 +8338,7 @@ tests.stoneChest=()=>{
  takeGlassUp()
  insidePin(q=>q.p.distanceTo(caseSight.table)<.14,'table')
  check(silverStory().glass===2,'Did not place the glass')
+ traceGlass(60,false)
  return {boards:count,opened:silverStory().opened,glass:silverStory().glass}
 }
 
@@ -8773,6 +8869,13 @@ tests.stepRecord=()=>{
  at(a.kit.hole,'pull')
  a.hand.y-=.461;a.onAim();advance(.087,.025);letGo(1.226)
  resume('removed')
+ const wrong=a.kit.scraps[0]
+ at(wrong.rest,1);letGo(.61)
+ const before=wrong.item.position.clone()
+ at(wrong.rest,'back');letGo(.039)
+ check(before.distanceTo(wrong.rest)>.035&&before.distanceTo(wrong.item.position)<.03,'Shim snapped back')
+ letGo(.805)
+ check(wrong.shade.visible&&wrong.item.position.distanceTo(wrong.rest)<.0001&&!t.fit,'Oak did not return to the pile')
  at(a.kit.scraps[1].rest,2);letGo(.241)
  at(a.kit.target,null,false);letGo(1.449)
  resume('fit')
@@ -9443,7 +9546,8 @@ function hearJasper(s=233,iron=2,mode='both',open=null,quick=false){
  p.move(a-bareHouse.a+1.269,b-bareHouse.b-.852)
  advance(.207,.03);view(1.442,-2,.874)
  if(s<0)return info()
- operate(...(quick?[1.084,-1.808,.871]:[1.471,-2,.864]))
+ const {tinAt}=shutterYard.pair.duet.kit
+ operate(...(quick?[tinAt.x,tinAt.z,.871]:[1.471,-2,.864]))
  check(activity?.kind==='duet','Fiddle at supper '+[activity?.kind,voiceId,x-a,z-b,JSON.stringify(state()).slice(-214)])
  const k=activity
  let wood=-3,sign=-1,now=-3,stage=-1,turns=0,n=0

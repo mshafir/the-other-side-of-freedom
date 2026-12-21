@@ -163,11 +163,16 @@ function throwWeight(a){
     if(time>a.warnAt||!a.warnAt){label('Look over the bow');a.warnAt=time+5}
     return
  }
+ // A second look at the bottom is still possible after picking up the
+ // pole. Reverse whatever part of the pickup has already happened.
+ if(a.log.readings===3){
+    cast.fromPole=true
+    cast.at+=lineLift+Math.min(poleLift,time-(a.poleAt??-5))
+ }
  a.drop=cast
  a.attempts++
  a.planted=1
- rustle(1248,.562,.138,.107,-.047)
- cue('creak',.11,.15,1.21)
+
  if(!a.log.fat){
     a.log.fat=true
     converse('shoalFat','shoalFat2')
@@ -175,6 +180,12 @@ function throwWeight(a){
 }
 function wetLine(a){
  const d=a.drop,t=time-d.at
+ if(t<0)return
+ if(!d.castHeard){
+    d.castHeard=true
+    rustle(1248,.562,.138,.107,-.047)
+    cue('creak',.11,.15,1.21)
+ }
  if(!d.wet&&t>d.hit){
     d.wet=true
     disturb(d.end.x,d.end.z,1.786)
@@ -218,6 +229,7 @@ function wetLine(a){
  if(d.waitForVoice&&d.words===voiceId&&!d.spoke)d.spoke=time
  if(y>3.073&&!d.putAway&&(!d.waitForVoice||!listening()||d.spoke&&time-d.spoke>1.958||y>12.616))d.putAway=time
  if(d.putAway&&time-d.putAway>.628){
+    if(a.log.readings===3)a.poleAt=d.putAway+.628
     a.drop=null;a.planted=0;a.lastAct=time;a.aimAt=time+21
     if(a.handOver===Infinity){
        a.handOver=0

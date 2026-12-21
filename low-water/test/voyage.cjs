@@ -13,14 +13,37 @@
 // With --long, POINTS=/tmp/your-empty-folder writes each story's
 // checkpoint there. FROM=brother POINTS=... tests Continue at that point.
 const {resolve}=require('node:path')
-const {readFileSync,writeFileSync,mkdirSync}=require('node:fs')
+const {readFileSync,writeFileSync,appendFileSync,mkdirSync}=require('node:fs')
 const {pathToFileURL}=require('node:url')
 const {execFileSync}=require('node:child_process')
 const {chromium}=require('playwright')
+const local=require('./stream.cjs')
 const assert=require('node:assert/strict')
 const here=resolve(__dirname,'..')
+// A long trip can have hundreds of thousands of measurements. Playwright's
+// object serializer duplicates them in the renderer. Transfer the requested
+// log in chunks and keep just the visibility transitions for verification.
+async function readPoses(page,path){
+ const {count,study}=JSON.parse(await page.evaluate(()=>{
+    const {events,...rest}=window.closePoseStudy()
+    window.recordedPoses=events
+    return JSON.stringify({count:events.length,study:{...rest,events:events.filter(e=>e.k==='edge')}})
+ }))
+ const {events,...summary}=study
+ writeFileSync(path,JSON.stringify(summary).slice(0,-1)+',"events":[')
+ const chunk=4096
+ for(let i=0;i<count;i+=chunk){
+    const rows=await page.evaluate(([start,end])=>
+       JSON.stringify(window.recordedPoses.slice(start,end)).slice(1,-1),[i,i+chunk])
+    appendFileSync(path,(i?',':'')+rows)
+ }
+ appendFileSync(path,']}')
+ return study
+}
 async function run(){
  const fast=process.argv.includes('--fast')
+ const streaming=process.argv.includes('--stream')
+ assert(!(fast&&streaming),'Use --stream at normal speed for real audio and network timing')
  // --afternoon follows the shorter walk in the guide. No campaign
  // state, travel allowances, skill values or speech timings change.
  const afternoon=process.argv.includes('--afternoon')
@@ -35,7 +58,7 @@ async function run(){
     return resolve(folder,id.replaceAll(' ','-')+'.json')
  }
  if(!process.argv.includes('--existing')){
-    const flags=fast?['--simulation','--strict']:[]
+    const flags=fast?['--simulation','--strict']:streaming?['--local-stream']:[]
     execFileSync(process.execPath,['build.cjs','--voyage-test',...flags],{cwd:here,stdio:'inherit'})
  }
  const browser=await chromium.launch(!grab?{args:['--enable-unsafe-swiftshader']}:{channel:'chromium',args:['--enable-gpu']})
@@ -52,10 +75,12 @@ async function run(){
       failed(e)
     })
     page.on('console',m=>{
+      if(streaming&&m.type()==='error'&&m.text().includes('status of 503')&&m.location().url.startsWith(local.site))return
       if(m.type()==='error'){errors.push(m.text().slice(0,325));console.error('Console',errors.at(-1))}
       if(m.text().startsWith('Passage')||process.env.TRACE&&m.text().startsWith('retry'))console.log(m.text().slice(0,304))
     })
-    page.on('request',r=>{if(/^https?:/.test(r.url()))errors.push('Network request')})
+    const reviewStream=streaming?await local.stream(page,resolve(here,'.web-build-voyage'),errors,95):null
+    if(!streaming)page.on('request',r=>{if(/^https?:/.test(r.url()))errors.push('Network request')})
     const file=resolve(here,fast?'voyage-fast.html':'voyage-check.html')
     if(folder){
        mkdirSync(folder,{recursive:true})
@@ -68,7 +93,7 @@ async function run(){
        assert.equal(data.id,from)
        await page.addInitScript(({key,save})=>localStorage.setItem(key,JSON.stringify(save)),data)
     }
-    await page.goto(pathToFileURL(file).href,{timeout:130000})
+    await page.goto(streaming?local.site:pathToFileURL(file).href,{timeout:130000})
     if(fast)await page.waitForFunction(()=>window.loaded?.(),null,{timeout:75000})
     await page.locator('#go').waitFor({timeout:70000})
     if(process.argv.includes('--falloff')){
@@ -89,7 +114,8 @@ async function run(){
        await page.evaluate(f=>window.poseMarks(f),frames)
     }
     if(fast&&process.env.SKIN)await page.evaluate(k=>window.scanSurfaces(k),process.env.SKIN)
-    if(fast&&process.env.BONES)await page.evaluate(k=>window.filterPoses(k),process.env.BONES)
+    const bones=process.env.BONES||(process.env.VERIFY_POSES&&'^edge/')
+    if(fast&&bones)await page.evaluate(k=>window.filterPoses(k),bones)
     const options={market,scenes,long,afternoon,from,motion:!!process.env.MOTION,jitter:+process.env.JITTER||0,backup:!!folder&&!from,trace:!!process.env.TRACE,hz:+process.env.HZ||30,stopAt:process.env.UNTIL||''}
     const report=await Promise.race([page.evaluate(opts=>window.walkVoyage(opts),options),failure])
     if(process.env.KEYFRAMES&&fast){
@@ -101,8 +127,7 @@ async function run(){
        }
     }
     if(process.env.MOTION&&fast){
-       const study=await page.evaluate(()=>window.closePoseStudy())
-       writeFileSync(process.env.MOTION,JSON.stringify(study))
+       const study=await readPoses(page,process.env.MOTION)
        console.log('Motion samples',study.samples,'frames across',study.people.length,'actors and',study.fists.length,'hand rigs')
        if(!(report instanceof Error)&&process.env.VERIFY_POSES){
           const whole=long&&!afternoon&&!scenes&&!from&&!options.stopAt
@@ -123,6 +148,7 @@ async function run(){
        assert(report.voices>100)
     }
     delete report.course
+    if(streaming)console.log('Stream',reviewStream())
     assert.deepEqual(errors,[])
     console.log('Passed',fast?'fast':'live',JSON.stringify(report))
  }finally{await browser.close()}

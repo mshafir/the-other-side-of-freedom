@@ -22,7 +22,8 @@ function startField(){
  addReflections()
  // Prioritize the first sounds of the voyage and the patrol. Defer the
  // heavier location loops until approached.
- const background=Object.keys(fieldBank).filter(s=>!s.startsWith('vs')&&fieldBank[s].length<91000)
+ const background=Object.keys(fieldBank).filter(s=>!s.startsWith('vs')&&
+    !(WEB_RELEASE&&fieldBank[s].startsWith('./'))&&fieldBank[s].length<91000)
  function stream(){
    for(let n=0;n<4&&background.length;n++)cacheCue(background.shift())
    if(background.length)setTimeout(stream,148)

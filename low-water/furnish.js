@@ -34,7 +34,7 @@ function fitRoom(kind,env){
    counterMotion(b,g,model)
    b.hit=block(b.a,b.b,.47,.47)
    model.rotation.y=b.standing=a*.18
-    if(kind==='orchard')b.walkAisle([[.655,-1.279],[-.827,-1.186]])
+    if(kind==='orchard')b.walkAisle([[.655,-1.279],[a,v-1.018]])
  }
  fill.intensity=theme==='iron'?.89:quiet?1.48:1.24
  key.intensity=theme==='iron'?71:quiet?137:108

@@ -99,6 +99,7 @@ function netGuest(){
     bench.visible=!phase&&!room&&d<52
     if(!bench.visible)return
     if(!cat)cat=makeTabby(mat)
+    if(WEB_RELEASE&&d<14)cacheCue('catPurr')
     if(d>23&&open<.03&&cat.asleep)return
     cat.asleep=d>23&&open<.03
     if(activity?.kind==='tabby')return

@@ -186,9 +186,22 @@ function coveredLaundry(base,i){
  const lid=rushBasket(top,'lid')
  lid.position.x=-.458
  bit(top,coinShape,0x50301b,-.458,.016,0,.459,.011,.622)
- const bow=Array.from({length:14},(_,j)=>new V(-.458+.135*cos(j*PI/13),.023+.113*sin(j*PI/13),0))
- const handle=mesh(new T.TubeGeometry(new T.CatmullRomCurve3(bow),23,.021,8,false),new T.MeshStandardMaterial({color:0x9a7140,roughness:.713}),top)
- handle.castShadow=true;handle.receiveShadow=true
+ // Short loops at the two ends of the cover. A handle at the
+ // centre would pull the arm right through the mat as it turns.
+ for(const edge of [-1,1]){
+    const root=groupAt(top,-.458,.015,edge*.606)
+    const cord=new T.MeshStandardMaterial({color:0xb88e58,roughness:.836})
+    const path=Array.from({length:43},(_,j)=>{
+       const a=j*PI/42
+       return new V(.16*cos(a),.052*sin(a),edge*.151*sin(a))
+    })
+    const handle=mesh(new T.TubeGeometry(new T.CatmullRomCurve3(path),37,.019,8,false),cord,root)
+    handle.castShadow=true;handle.receiveShadow=true
+    for(const end of [-1,1])for(let i=0;i<4;i++){
+       const band=loopAt(root,end*(.158-.005*i),.004+.005*i,edge*(.009+.008*i),.022,.0047,i%2?0x86653e:0x69452b)
+       band.rotation.set(0,0,0)
+    }
+ }
  // The blue mark is on the underside of a band and the turned cuff
  // of a single shirt. It has to read when crouched, in moving shade.
  linenTally(top,-.486,-.03,-.157,.217,.339,i,true)

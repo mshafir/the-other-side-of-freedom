@@ -35,8 +35,12 @@ function ironSheave(parent,x,y,z,r,stay=-1){
  }
  return collectBoards(body)
 }
+// The operator and the drum use the same throw, wound radius and
+// axle. Shorten the lever enough to clear the chest at the top.
+const wharfCrank={throw:.219,wound:.212,height:1.067,depth:.748}
 function wharfWinch(o){
- const base=o.base,drum=o.drum=groupAt(base,0,1.067,.748)
+ const {throw:reach,wound,height,depth}=wharfCrank
+ const base=o.base,drum=o.drum=groupAt(base,0,height,depth)
  // Splayed foot, top trunnion, cap, two carrying timbers.
  sawn(base,tarredOak,0,.249,0,.526,.529,.561)
  bit(base,lathe,wheelEdge,0,.55,0,.374,.142,.374)
@@ -60,11 +64,11 @@ function wharfWinch(o){
       bolt(base,rubbedEdge,x,.26,-.713,.023)
       bolt(base,wharfIron,x,.279,.642,.026)
    }
-   shaftRing(base,s*.731,1.067,.748,.122,.132,wharfIron)
+   shaftRing(base,s*.731,height,depth,.122,.132,wharfIron)
  }
  for(let z of [-.637,.46])sawn(base,bruisedOak,0,.174,z,1.577,.166,.192)
  shaftRing(drum,.016,0,0,.061,2.131,wharfIron)
- shaftRing(drum,0,0,0,.157,1.238,bruisedOak)
+ shaftRing(drum,0,0,0,wound-.024,1.238,bruisedOak)
  for(let s of [-1,1]){
     shaftRing(drum,s*.518,0,0,.274,.061,tarredOak)
     shaftRing(drum,s*.559,0,0,.284,.033,wharfIron)
@@ -77,11 +81,11 @@ function wharfWinch(o){
  // rotation. Turning the jib alone does not raise the barrel.
  let spool=[]
  for(let i=0;i<=336;i++){
-    const b=i*tau/14,r=.182+.027*clamp((i-302)/15)
+    const b=i*tau/14,r=wound+.027*clamp((i-302)/15)
     spool.push([.446-i*.002671,.003*cos(i*4)+r*sin(b),r*cos(b)])
  }
  cable(drum,spool,.0216,0xb69368,526)
- cable(base,[[-.386,1.06,.553],[-.384,1.48,.471],[-.326,2.829,.342],[-.264,3.878,.278],
+ cable(base,[[-.386,height,depth-wound-.011],[-.384,1.48,.471],[-.326,2.829,.342],[-.264,3.878,.278],
    [-.241,4.202,.221],[-.185,4.331,.179],[0,4.412,0]],.0193,0xb59261,58)
  // Drum brake and the long two-handed crank.
  shaftRing(drum,-.92,0,0,.385,.126,tarredOak)
@@ -100,11 +104,11 @@ function wharfWinch(o){
  bit(base,cube,wharfIron,-.831,1.072,.392,.073,.893,.066)
  threadLine(base,-.834,1.506,.396,-.838,1.569,.863,.037,wharfIron)
  shaftRing(drum,.872,0,0,.123,.164,wheelEdge)
- sawn(drum,rubbedEdge,.914,.127,0,.059,.356,.077)
- shaftRing(drum,.911,.262,0,.058,.074,wharfIron)
- shaftRing(drum,1.184,.262,0,.021,.529,rubbedEdge)
- shaftRing(drum,1.187,.262,0,.033,.47,yardCedar)
- for(let u of [.975,1.393])shaftRing(drum,u,.262,0,.037,.025,wharfIron)
+ sawn(drum,rubbedEdge,.914,reach*.5,0,.059,reach+.094,.077)
+ shaftRing(drum,.911,reach,0,.058,.074,wharfIron)
+ shaftRing(drum,1.184,reach,0,.021,.529,rubbedEdge)
+ shaftRing(drum,1.187,reach,0,.033,.47,yardCedar)
+ for(let u of [.975,1.393])shaftRing(drum,u,reach,0,.037,.025,wharfIron)
  collectBoards(base);collectBoards(rocker);collectBoards(drum)
 }
 function jibArm(o){

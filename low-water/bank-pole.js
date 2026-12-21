@@ -8,7 +8,8 @@ function bankPole(){
  const look=new T.Euler(0,0,0,'YXZ')
  const low=new T.Quaternion().setFromEuler(look.set(.131,.012,-1.214))
  let taking=false,stoop=-1,got=false,stuck=0,began=0,distance=0
- let measure=1,pace=0,blocked=false,bend
+ let measure=1,pace=0,blocked=false,bend,unslung=-9,ashore=-9
+ const shoreAt=new V(),shoreTurn=new T.Quaternion()
  // The split tree is on the direct line from the upper part of
  // the bank. Only take a step around it if both legs are walkable.
  function stepAround(){
@@ -29,6 +30,7 @@ function bankPole(){
     return via
  }
  function clear(){
+    unslung=ashore=-9
     if(!taking)return
     taking=false;stoop=-1;stuck=0
     staff.userData.release(0)
@@ -138,7 +140,32 @@ function bankPole(){
     elbow.sub(cuff.position)
     cuff.quaternion.setFromUnitVectors(up,elbow.normalize())
  }
+ function unsling(){
+    // This tick still has the yard pose. Do not expose the old hand
+    // before the next frame has solved its grip in the river.
+    unslung=time
+    staff.visible=false
+ }
+ function lower(){
+    if(!staff.visible)return
+    // The last plant may still be forward when his foot finds firm
+    // ground. Lower from that exact grip before freeing the hand.
+    ashore=time
+    shoreAt.copy(staff.position);shoreTurn.copy(staff.quaternion)
+ }
  function carry(){
+    const leaving=phase===2&&time-ashore<.681
+    if(leaving||phase===1&&time-unslung<.583){
+       if(leaving){
+          staff.visible=true
+          staff.position.copy(shoreAt);staff.quaternion.copy(shoreTurn)
+       }
+       const down=leaving?smooth((time-ashore)/.681):1-smooth((time-unslung)/.583)
+       staff.position.lerp(home.set(.431,-.55,-.071),down)
+       staff.quaternion.slerp(low,down)
+       aimSleeve()
+       return
+    }
     if(phase||taking)return
     // In the village carry the pole down beside the leg. That leaves
     // the right hand free on screen at doors, tables and the gate.
@@ -158,5 +185,5 @@ function bankPole(){
     reach(8.5,height(8.5,3.655)+.035,3.655,.461,take)
     for(const u of [7.447,7.939,9.051,9.568])reach(u,height(u,3.655)+.032,3.655,.267,take)
  }
- return {approach,invite,raise,carry,clear,get busy(){return taking}}
+ return {approach,invite,raise,carry,clear,unsling,lower,get busy(){return taking}}
 }

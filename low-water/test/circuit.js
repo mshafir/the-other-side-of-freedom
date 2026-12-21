@@ -415,10 +415,14 @@ function* visitBrunswick(c,id){
        yield* listen();tap()
        const a=activity,at=time
        while(activity===a){
-          const p=a.track,dest=p?p.shade===2?(p.u>0?-1.24:1.23):p.u:a.basket
+          // On the first tree catch the bad one, follow Elias's
+          // warning and save the pair. Dodge it on the other two.
+          const p=a.track,dest=p?p.shade===2&&q.i?(p.u>0?-1.24:1.23):p.u:a.basket
           steer(0,a.basket>dest+.135,a.basket<dest-.135)
           yield
-          if(!p&&action&&a.t>14)tap()
+          if(a.reject){
+             if(a.reject.take==null&&time-a.reject.at>2.87&&action)tap()
+          }else if(!p&&action&&a.t>14)tap()
           insist(time<at+110,'Fruit left '+q.i)
        }
        steer()
@@ -513,7 +517,7 @@ function* visitBrunswick(c,id){
     yield* delay(1.41);yield* listen()
     insist(a.anim==='end'&&t.scores?.[0]>0,'Scoring '+t.scores)
     if(!t.complete){
-       yield* delay(1.75);tap();yield* delay(.79)
+       yield* delay(1.75);tap();yield* untilOk(()=>a.anim==='study'&&action,3,'Pick up a counter')
        insist(a.anim==='study'&&action,'Inspect')
        tap();yield* delay(.82)
        insist(t.complete&&journey.kits.portrait,'Old coin')

@@ -121,7 +121,7 @@ function holdList(g,boy){
     const f=smooth((a-.322)/.649)
     g.fold=f
     const glance=raised&&activeFace===g?.054*sin(time*4.037):0
-    const hip=walk?.061*sin(g.stride):.0029*cos(time*1.97)
+    const hip=g.armWalk*.061*sin(g.stride)+(1-g.armWalk)*.0029*cos(time*1.97)
     const end=.141+.353*u+.046*sin(u*PI)-.139*deny
     grip.quaternion.slerpQuaternions(low,high,u)
     contact.set(-.309+.071*u-.038*sin(u*PI)-.132*deny,.778+.409*u+.103*deny+.26*glance+.007*sin(time*2.262),end+hip)
@@ -154,12 +154,12 @@ function holdList(g,boy){
     const u=smooth(a)
     g.tug=u
     deny+=((strike?1:0)-deny)*clamp(dt*7.39)
-    const swing=walk?.081*sin(g.stride):.023*cos(time*1.904)
+    const swing=g.armWalk*.069*sin(g.stride)+(1-g.armWalk)*.023*cos(time*1.904)
     high.setFromEuler(TILT.set(.216,-PI+.453+deny*.237,-1.226+.131*sin(time*4.944)))
     grip.quaternion.slerpQuaternions(low,high,u)
     const act=voiceShape?.accent||0
     const up=activeFace===g?act*.031:0
-    grip.position.set(-.277+.153*u+.069*deny-.068*sin(PI*u),.737+.461*u+.041*deny+.006*sin(time*2.443)+up,
+    grip.position.set(-.277+.153*u+.069*deny-.068*sin(PI*u),.758+.44*u+.041*deny+.006*sin(time*2.443)+up,
         .119+.449*u+.071*deny+.066*sin(PI*u)+swing)
     sleeve(g.height,u)
  }

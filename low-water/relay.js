@@ -274,6 +274,17 @@ function reaching(h,b,dt){
  g.yaw+=clamp(normTurn(forward+turn-g.yaw),-dt*4.7,dt*4.7)
  g.group.position.set(g.x,underfoot(g.x,g.z)-.017,g.z)
  g.group.rotation.set(0,g.yaw,0)
+ // At the near end Hannah takes a backward step as she swings
+ // round. A straight line from Boston's grip to Beth cuts through
+ // Hannah's waist. Carry the bail round her apron, then hand over.
+ if(!give&&row===0&&parcel===b.emptying&&parcel&&t<.838){
+    const c=cos(g.yaw),s=sin(g.yaw)
+    const p=parcel.position
+    const depth=(p.x-g.x)*s+(p.z-g.z)*c
+    const near=.328-depth
+    const arc=.5*(near+hypot(near,.064))*smooth(t/.31)*(1-smooth((t-.631)/.207))
+    p.x+=s*arc;p.z+=c*arc
+ }
  const watch=activeFace===g||!moving&&(row===3&&give||row===0&&!give)
  let head=moving&&t<.874?turn:watch?normTurn(Math.atan2(x-u,z-v)-g.yaw):moving?turn:(give?-1:1)*(.344+.182*sin(time*1.74+i))
  g.gear.power.value.set(0,0)
@@ -293,7 +304,8 @@ function reaching(h,b,dt){
     if(parcel===b.held&&!give)parcel={position:bucketPost}
     if(h.i===7)aimLoad(h,parcel,t,0,ready*(1-smooth((t-.59)/.379)))
     else{
-       aimLoad(h,parcel,t,0,ready*(1-smooth((t-.551)*5.771)))
+       const change=!give&&row===0?.469:.551
+       aimLoad(h,parcel,t,0,ready*(1-smooth((t-change)*5.771)))
        aimLoad(h,parcel,t,1,ready*smooth((t-.263)*5.762))
     }
  }
@@ -309,6 +321,32 @@ function relayPoint(give,progress,p){
  const start=give?1-smooth(q*1.519):smooth((q-3.427)*1.76)
  p.set(x+start*.352,give?y-start*.087:y-start*.23,z-.112*right*start)
  return p
+}
+function carryPail(parcel,b,give,dt){
+   const old=parcel.progress
+   // A player at the end of Hannah's reach leaves her an extra
+   // step to take. Let her turn with the handle before passing it.
+   let rate=give?1.242:1.476
+   if(!give&&old<.861){
+      if(!old||b.extraStep==null){
+         const p=b.handedOff,post=relayPoint(false,0,liftPoint)
+         b.extraStep=smooth((hypot(p.x-post.x,p.z-post.z)-.666)/1.223)
+      }
+      rate-=.408*b.extraStep*(1-smooth((old-.624)/.237))
+   }
+   parcel.progress=Math.min(give?3.879:4,old+dt*rate)
+   relayPoint(give,parcel.progress,parcel.position)
+   if(!give&&parcel.progress<.816)parcel.position.lerp(b.handedOff,1-smooth(parcel.progress/.816))
+   const swing=.167*sin(PI*parcel.progress)+.043*cos(time*2.8)
+   parcel.rotation.set(.083*sin(time*2.27),.372*sin(time*1.227),swing)
+   parcel.water.rotation.z=-swing*.79
+   if(Math.floor(old)<Math.floor(parcel.progress)){
+      cue('creak',.069,soundPlace(parcel.position.x,parcel.position.z),1.278)
+      if(give)cue(alternateCue('drip',5),.062,soundPlace(parcel.position.x,parcel.position.z),.937)
+   }
+   if(!give&&parcel.progress>=4){
+      parcel.visible=false;b.emptying=null
+   }
 }
 function passItAlong(b,dt){
  b.rally+=dt
@@ -326,20 +364,7 @@ function passItAlong(b,dt){
     for(let give of [true,false]){
        const parcel=give?b.passing:b.emptying
        if(!parcel)continue
-       const old=parcel.progress
-       parcel.progress=Math.min(give?3.879:4,old+dt*(give?1.242:1.476))
-       relayPoint(give,parcel.progress,parcel.position)
-       if(!give&&parcel.progress<.816)parcel.position.lerp(b.handedOff,1-smooth(parcel.progress/.816))
-       const swing=.167*sin(PI*parcel.progress)+.043*cos(time*2.8)
-       parcel.rotation.set(.083*sin(time*2.27),.372*sin(time*1.227),swing)
-       parcel.water.rotation.z=-swing*.79
-       if(Math.floor(old)<Math.floor(parcel.progress)){
-          cue('creak',.069,soundPlace(parcel.position.x,parcel.position.z),1.278)
-          if(give)cue(alternateCue('drip',5),.062,soundPlace(parcel.position.x,parcel.position.z),.937)
-       }
-       if(!give&&parcel.progress>=4){
-          parcel.visible=false;b.emptying=null
-       }
+       carryPail(parcel,b,give,dt)
     }
  }
  for(let h of relayLocals)reaching(h,b,dt)

@@ -3,6 +3,11 @@
 // terrain, never people. The same impact drives the sound, the guards,
 // the linen buyer, the quay sentries and the men out on the road.
 const handCast=groupAt(S)
+// The cast hand has a slightly cupped shape while holding the stone.
+// Its fingers relax as the throw passes the eye.
+handCast.userData.resting=true
+const releasePose=new T.Object3D(),rockInHand=new V(-.016,-.004,-.035)
+const loadCast=.234,castRelease=.154
 const tossCuff=makeFist(handCast,'palm')
 const flint=new T.DodecahedronGeometry(.031,1)
 {
@@ -16,7 +21,7 @@ const flint=new T.DodecahedronGeometry(.031,1)
 }
 const stone=mesh(flint,new T.MeshStandardMaterial({color:0xa7aaa4,map:texture('rock_face_03Diffuse'),normalMap:texture('rock_face_03nor_gl'),roughness:.717}))
 stone.receiveShadow=true
-const throwElbow=new V(),hillShot=new V()
+const throwElbow=new V(),spinRock=new T.Euler()
 let windStone=null
 function stoneThrown(){return !!(pebble||windStone||stone.visible||handCast.visible)}
 function restPebble(){
@@ -25,7 +30,7 @@ function restPebble(){
 }
 restPebble()
 function canThrow(){
- if(!started||activity||room||rowTask||transition||fieldMap||journey.rest||paused||glassUp||dive||inPrologue||boatTrip)return false
+ if(!started||activity||room||rowTask||transition||fieldMap||journey.rest||paused||glassUp||dive||inPrologue||boatTrip||wickerLift.active)return false
  if(phase===2||phase===3)return !journey.ashore&&time-lastCast>=3.6
  return time-tossTime>=2.5&&z>=0&&(phase===1||!phase&&(inYard||escortActive()))
 }
@@ -36,30 +41,35 @@ function liftPebble(touch=false){
 }
 function letFly(){
  if(!windStone)return
- const strength=clamp((time-windStone.from-.164)/.657)
+ const held=time-windStone.from
  windStone=null
- toss(strength)
+ toss(clamp((held-.164)/.657),held)
 }
-function handThrow(age,power,aiming=false){
- const p=aiming?smooth(age/.234):1-smooth((age-.194)/.355)
+function castPose(pose,age,power,raised){
+ const swing=smooth(age/.196)
+ const side=Math.min(.273,C.aspect*.176)
+ const wave=.011*sin(time*1.87)+.021*sin(moveTime)
+ pose.position.set(side-.176*swing,-.224+wave-.344*(1-raised)+.101*swing+.091*power,-.418+.083*power-.217*swing)
+ pose.position.applyQuaternion(C.quaternion).add(C.position)
+ pose.rotation.set(-.206+power*.463-.212*swing,-.316+.308*swing,-HALF-.281+.337*swing,'YXZ')
+ pose.quaternion.premultiply(C.quaternion)
+}
+function handThrow(age,power,aiming=false,held=loadCast){
+ const swing=aiming?0:age
+ const lift=smooth((age+(aiming?0:held))/loadCast)
+ const p=lift*(1-smooth((swing-.194)/.355))
  handCast.visible=p>.008
  if(!handCast.visible)return
  staff.visible=false
- const swing=aiming?0:smooth(age/.196)
- const hand=handCast.position
- const side=Math.min(.273,C.aspect*.176)
- const wave=.011*sin(time*1.87)+.021*sin(moveTime)
- hand.set(side-.176*swing,-.224+wave-.344*(1-p)+.101*swing+.091*power,-.418+.083*power-.217*swing)
- hand.applyQuaternion(C.quaternion).add(C.position)
- handCast.rotation.set(-.206+power*.463-.212*swing,-.316+.308*swing,-HALF-.281+.337*swing,'YXZ')
- handCast.quaternion.premultiply(C.quaternion)
+ castPose(handCast,swing,power,p)
+ handCast.userData.release(.916*(1-smooth((swing-.086)/.092)))
  throwElbow.set(.39,-.487,.074).applyQuaternion(C.quaternion).add(C.position)
- throwElbow.sub(hand).applyQuaternion(handCast.quaternion.clone().invert()).sub(tossCuff.position)
+ throwElbow.sub(handCast.position).applyQuaternion(handCast.quaternion.clone().invert()).sub(tossCuff.position)
  tossCuff.scale.y=clamp(throwElbow.length()/.47,.78,1.672)
  tossCuff.quaternion.setFromUnitVectors(up,throwElbow.normalize())
- if(aiming||age<.159){
-    stone.position.set(-.016,-.004,-.035).applyQuaternion(handCast.quaternion).add(hand)
-    stone.rotation.copy(handCast.rotation)
+ if(swing<=castRelease){
+    stone.position.copy(rockInHand).applyQuaternion(handCast.quaternion).add(handCast.position)
+    stone.quaternion.copy(handCast.quaternion)
     stone.visible=true
  }
 }
@@ -100,7 +110,16 @@ function flightPath(origin,distance,power,angle){
  if(!contact)contact='grass'
  return {origin,velocity,finish,contact,duration}
 }
-function toss(charge=0){
+function castStart(charge){
+ castPose(releasePose,castRelease,charge,1)
+ const from=rockInHand.clone().applyQuaternion(releasePose.quaternion).add(releasePose.position)
+ if(throwObstacle(from.x,from.y,from.z)){
+    if(listenRound.length>.11)from.copy(C.position)
+    else from.set(x,eye-.128,z)
+ }
+ return from
+}
+function toss(charge=0,held=0){
  if(!canThrow())return
  const trail=phase>=2
  if(trail)lastCast=time
@@ -110,14 +129,11 @@ function toss(charge=0){
  const far=length+charge*(trail?3:2)
  const angle=yaw
  // Hand starts slightly off axis. Let the stone pass just inside the dot.
- handThrow(.151,charge)
- const from=stone.position.clone()
- if(throwObstacle(from.x,from.y,from.z)){
-    if(listenRound.length>.11)from.copy(C.position)
-    else from.set(x,eye-.128,z)
- }
- const path=flightPath(from,far,charge,angle)
- pebble={...path,angle,charge,trail,start:time+.154,hit:false}
+ // Predict the release without posing the visible hand. A short tap
+ // continues the existing lift first, a held throw goes straight ahead.
+ const windup=Math.max(0,loadCast-held-.089)
+ const path=flightPath(castStart(charge),far,charge,angle)
+ pebble={...path,angle,far,charge,trail,held:held+windup,start:time+windup+castRelease,hit:false}
  cue(alternateCue('earth',5),.113,.47,1.379)
  rustle(861,.167,.089,.081,.293)
 }
@@ -282,10 +298,21 @@ function acrossYard(){
  }
  if(!pebble)return
  const p=pebble,t=time-p.start
- handThrow(t+.154,p.charge)
+ handThrow(t+castRelease,p.charge,false,p.held)
  if(t<=0)return
  stone.visible=true
- stone.rotation.set(7*t,11*t,5.2*t)
+ if(!p.thrown){
+    // A player can lean, turn or run between letting go of Q and
+    // releasing the stone. Keep the chosen aim but leave the palm
+    // where it is now, testing the adjusted arc against cover.
+    const from=castStart(p.charge)
+    const dx=from.x-p.origin.x+sin(p.angle)*p.far
+    const dz=from.z-p.origin.z+cos(p.angle)*p.far
+    p.angle=Math.atan2(dx,dz)
+    Object.assign(p,flightPath(from,hypot(dx,dz),p.charge,p.angle))
+    p.thrown=releasePose.quaternion.clone()
+ }
+ stone.quaternion.setFromEuler(spinRock.set(7*t,11*t,5.2*t)).multiply(p.thrown)
  if(t<p.duration){
     stone.position.copy(p.origin).addScaledVector(p.velocity,t)
     stone.position.y-=4.905*t*t

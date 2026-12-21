@@ -117,7 +117,9 @@ function cooperReport(a,base,freeTable){
     if(cooper.visible){
        cooper.position.copy(iron.position)
        cooper.position.y+=.021+.048*(1-grasp)
-       cooper.position.z-=.024+.584*(1-grasp)
+       // The eye backs up for a narrow screen. Let the cooper come
+       // from beyond the far edge even in the wider field of view.
+       cooper.position.z-=.024+.819*(1-grasp)
        cooper.rotation.set(-HALF,1.136,0,'XYZ')
        cooper.rotateOnWorldAxis(up,PI+iron.rotation.y)
        propHand(cooper,blue,forearm.set(.317*cooper.position.x-.533,.297,-1.489))

@@ -136,7 +136,7 @@ function pitchSurface(g,w,h){
 }
 function scoreTile(parent,side){
  const s=side?-1:1
- const base=groupAt(parent,s*.315,.012,s*.676)
+ const base=groupAt(parent,-.315,.012,s*.676)
  // Scratch the score into two little slates when pieces come to rest.
  const wood=paintedPlank(0x8f6343)
  bit(base,cube,wood,0,0,0,.405,.016,.169)
@@ -189,9 +189,10 @@ function squareTable(landing){
  }
  for(let i=0;i<6;i++){
     const side=i%2?-1:1
-    const a=groupAt(bed,(.076+.057*Math.floor(i/2))*-side,.011,.725*side)
-    bit(a,coinShape,edgeMetal[i%2],0,0,0,.0195,.009,.0195)
-    a.rotation.x=.032*i
+    // Lay each player's three castings on the narrow strip of bare
+    // wood in front of the score slate, beside their throwing hand.
+    const a=chalkChip(bed,i%2)
+    a.position.set((.148+.072*Math.floor(i/2))*side,.00394,.799*side)
     stacks.push(a)
  }
  bit(bed,coinShape,0xece2c5,.373,.011,-.63,.009,.074,.01).rotation.set(.943,.29,HALF)
@@ -204,7 +205,7 @@ function squareTable(landing){
  const penumbra=softSpot(bed,0,0,.147,.282,.0012,.46)
  const painting=chalkChip(bed,0)
  const spare=chalkChip(bed,0)
- spare.position.set(-.232,.011,.693)
+ spare.position.set(-.051,.004,.693)
  const contact=softSpot(bed,0,0,.068,.066,.001,.616)
  function tuckThumb(v){
     palm.userData.tuck.value=v

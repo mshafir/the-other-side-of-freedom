@@ -21,7 +21,7 @@ function pitchEdge(t){
  if(dist(p.x,p.z)<2.912){
    const play=spare.visible?inspectCounter:startPitch
    reach(p.x,p.y,p.z+.154,.598,play)
-   if(spare.visible)reach(p.x+.694,p.y+.012,p.z+.232,.197,play)
+   if(spare.visible)reach(p.x+spare.position.z,p.y+.012,p.z-spare.position.x,.197,play)
  }
 }
 function pitchFrame(a){
@@ -74,8 +74,14 @@ function holdCounter(a){
  const gap=raw-sight
  return raw-.886*gap*(1-smooth(abs(gap)*4.309))*smooth(Math.min(raw,1-raw)*21)
 }
+// Hold opposite edges between the right thumb and forefinger. The
+// offsets are relative to the face of the counter. The same contact
+// survives the pickup, draw and release, whatever power the player sets.
+const tossPose=new T.Quaternion().setFromEuler(new T.Euler(-.5841,-.0593,1.5847))
+const tossOffset=new V(.006129,.048708,.040016),throwTilt=new T.Euler()
+const launchHeight=.00394+.094+.021*abs(sin(.454))
 function pitchFingers(a,chip){
- const {palm,penumbra}=lottery
+ const {palm,penumbra,tuckThumb}=lottery
  const lead=a.anim==='lead',throwing=a.anim==='loft'&&a.last?.side===0
  const beat=throwing?time-a.release:0
  const toss=throwing?smooth((beat+.116)/.116):0
@@ -84,45 +90,70 @@ function pitchFingers(a,chip){
  palm.visible=penumbra.visible=lead||throwing&&beat<.413
  if(!palm.visible)return
  const angle=a.angle,age=time-a.until
- const approach=lead?1-smooth(age/.243):0
- const lift=lead?1-smooth((age-.192)/.248):0
+ const approach=lead?1-smooth(age/.211):0
+ const lift=lead?1-smooth((age-.211)/.202):0
  const pile=lottery.stacks[lead?a.list.length-1:a.list.length-2].position
- const h=(.107+.088*drawn+ease*.126-away*.083)*(1-lift)+.014*lift+.061*sin(PI*lift)
+ const rock=.143*drawn+.454*toss
+ const h=(launchHeight+.088*drawn)*(1-lift)+pile.y*lift+.061*sin(PI*lift)
  const x=(.121+a.target.x*.026*(1-toss)+.069*sin(angle)*ease+.206*away)*(1-lift)+pile.x*lift
  const z=(.731+.113*drawn-.128*ease+.447*away)*(1-lift)+pile.z*lift
- palm.position.set(x+.013+.233*approach,h-.039+.099*lift+.029*approach,z+.044+.306*approach)
- palm.rotation.set(-.061+.263*drawn-.53*ease-.873*lift,-angle*.27*(1-lift)+.134,-1.319+drawn*.229+ease*.24-.232*lift)
+ const free=clamp(beat/.087)
+ // Pick the casting up flat, roll it onto its edge while sighting,
+ // then bring the leading edge level for the release.
+ const aim=(.84-.248*angle)*(1-lift)
+ const lean=-(.69+.067*drawn)*(1-lift)*(1-toss)
+ palm.quaternion.setFromEuler(throwTilt.set(rock-.678*ease,aim,lean-.214*ease,'XZY'))
+ palm.position.copy(tossOffset).applyQuaternion(palm.quaternion)
+ palm.quaternion.multiply(tossPose)
+ palm.position.x+=x+.233*approach
+ palm.position.y+=h+.029*approach+.063*sin(PI*approach)+.073*free*(2-free)+.053*ease-.119*away
+ palm.position.z+=z+.306*approach
+ tuckThumb((1-smooth(approach))*(1-smooth(free)))
  penumbra.position.set(palm.position.x+.042,.0019,palm.position.z)
  penumbra.material.opacity=(.521-drawn*.17)*(1-approach)*(1-away)
  if(lead||beat<=0){
    const piece=lead?chip:castPieces[a.list.length-1]
    piece.p.position.set(x,h,z)
-   piece.p.rotation.set(.143*drawn+.454*toss,(1-lift)*(throwing?a.last.angle*toss-angle*(1-toss):-angle),.078*(1-lift)*(1-toss))
+   piece.p.rotation.set(rock,(1-lift)*(throwing?a.last.angle*toss-angle*(1-toss):-angle),lean,'XZY')
    piece.p.visible=true;piece.drop.visible=false
  }
 }
 function placeMartinHand(a,item){
  const his=a.anim==='him'||a.anim==='loft'&&a.last?.side===1
- const rest=new V(-.205,martin.h*.199+martin.pod.level-martin.sitFloor+.727,.469)
+ const rest=new V(-.205,martin.h*.199+martin.pod.level-martin.sitFloor+.775,.469)
  if(!his){
     martin.gear.grip(1,rest,1,.883,-.221,.186)
     return
  }
- const wait=a.anim==='him'?clamp(1-(a.until-time)/.744):1
- const step=a.anim==='him'?0:smooth((time-a.release)/.263)
- const extend=smooth(wait)
- const rise=.017+.132*sin(wait*PI)+.123*step
+ const before=a.anim==='him'
+ const remaining=before?a.until-time:0
+ const since=before?0:time-a.release
+ const pile=lottery.stacks[before?a.list.length+1:a.list.length].position
+ const lift=smooth(1-remaining/.744),flick=clamp(1-remaining/.154)
+ const follow=smooth(since/.239)
+ const swing=sin(PI*lift),rock=.15*swing+.454*smooth(flick)
+ const x=pile.x*(1-lift)-.121*lift
+ const y=pile.y+(launchHeight-pile.y)*lift+.054*swing-.038*sin(PI*flick)**2
+ const z=pile.z-.013*lift+.081*flick*flick
+ // Aim the pads a finger's width behind the high edge of the chip.
+ // The next frame of the toss starts on this very same arc.
  const d=lottery.bed.position
- const gripX=-.119,at=d.y+.043+rise,along=-.785+.061*extend+.045*step
+ const gripX=x-.004
+ // The fingertips clear the spinning edge while it is still rising.
+ const free=clamp(since/.113)
+ const at=d.y+y+.0623+.004*sin(rock)+.033*free*(2-free)+.025*follow
+ const along=z-.009+.059*follow
  const q=new V(martin.z-d.z+gripX,at-martin.sitFloor+martin.h*.199,d.x+along-martin.x)
  q.applyAxisAngle(up,HALF-martin.yaw)
- const waiting=a.anim==='him'?1-smooth(wait/.284):smooth((time-a.release-.232)/.278)
+ const waiting=before?smooth((remaining-.744)/.561):smooth((since-.219)/.359)
  q.lerp(rest,waiting)
+ q.y+=.051*sin(PI*waiting)
  martin.gear.grip(1,q,1,.915,-.249,.167)
- if(wait<1){
-   item.p.visible=true;item.drop.visible=false
-   item.p.position.set(gripX-.013,at-d.y+.016,along+.032)
-   item.p.rotation.set(.253*wait,wait*.661,-.134)
+ if(before){
+   item.p.visible=true;item.drop.visible=lift<.317
+   item.drop.position.set(x,.001,z)
+   item.p.position.set(x,y,z)
+   item.p.rotation.set(rock,lift*(.382+.113*cos(.89*a.until))*2.683,0)
  }
 }
 function launchCounter(a){
@@ -154,7 +185,10 @@ function callPitch(a){
    if(score[0]>score[1])t.wins=(t.wins||0)+1
    t.best=Math.max(t.best??-6,score[0]);t.scores=score
    const win=score[0]===score[1]?['tpDraw','tpDraw2']:score[0]>score[1]?['tpWin']:['tpLoss']
-   if(!t.complete)t.stage=2
+   if(!t.complete){
+      t.stage=2
+      lottery.spare.visible=!counterToKeep(a).piece
+   }
    a.anim='end'
    a.until=time+1.61
    if(listening())converse(...win)
@@ -212,54 +246,157 @@ function rollingChips(a,dt){
 }
 
 
-// Put the counter between the player and the board. Attach it to the
-// hand's position in view space so the distance is stable at any FOV.
+// Pick the nearest bright counter without asking Boston to reach over
+// Martin's half of the table. If they all went off, use the spare.
+function counterToKeep(a){
+ let nearest,reach=.944
+ for(let i=0;i<a.list.length;i++){
+    const p=a.list[i]
+    if(p.side||p.lost||p.over)continue
+    const d=hypot(p.x+.097,.873-p.z)
+    if(d<reach){reach=d;nearest={piece:p,token:castPieces[i].p}}
+ }
+ return nearest||{token:lottery.spare}
+}
 function inspectCounter(){
  const a=activity
  if(!a)return startPitch(true)
  if(a.anim!=='end'||a.t<.626||time<a.until)return
+ const {piece,token}=counterToKeep(a)
  a.anim='study';a.exam=time;a.flip=null
- for(let p of a.list)if(!p.side&&!p.lost){p.lost=true;break}
- lottery.spare.visible=false
+ a.take=keepCounter(token)
+ if(piece)piece.lost=true
+ token.visible=lottery.spare.visible=false
  $('finger').hidden=true
  rustle(681,.13,.053,.001)
 }
+
+// Work in board coordinates. The seated left hand slides the piece off
+// the edge. The open right hand catches it and turns it up to the light.
+function keepCounter(token){
+ const {painting,palm,bed,contact,tuckThumb}=lottery
+ const left=passengersLegs.userData.left
+ const lap=left.position.clone(),rest=left.quaternion.clone()
+ const board=bed.getWorldQuaternion(new T.Quaternion())
+ const local=left.parent.getWorldQuaternion(new T.Quaternion()).invert().multiply(board)
+ // Offsets measured from the finger pads on the two rendered meshes.
+ // Reflection across X changes the signs of the Y and Z quaternion axes.
+ const finger=new V(.005302,-.060289,-.052477)
+ const pad=new V(-.012265,.043584,-.025542)
+ const slidePose=new T.Quaternion(-.354005,-.178571,-.745359,.535942).normalize()
+ const mirror=left.userData.palm.quaternion.clone()
+ mirror.y*=-1;mirror.z*=-1
+ const wrist=local.multiply(slidePose).multiply(mirror.invert())
+ const support=new T.Quaternion(.278875,.462801,-.482431,.689422).normalize()
+ const origin=token.position.clone(),angle=token.quaternion.clone()
+ const draw=.313+.213*clamp(hypot(origin.x,.837-origin.z))
+ const get=.438,edge=get+draw,fall=.086,catchAt=edge+fall,showAt=catchAt+.628
+ const speed=.77,well=new V(.026,-.0323,.837+fall*speed)
+ const lower=new V(.235,-.084,1.044)
+ const flat=new T.Quaternion().setFromAxisAngle(new V(1,0,0),-HALF)
+ const coin=flat.clone().invert(),corner=new T.Quaternion()
+ const rotation=new T.Quaternion(),face=new T.Quaternion()
+ const point=new V(),centre=new V(),deck=new V(),at=new V()
+ const q=new T.Euler()
+ const base=clamp((.713-origin.z)*1.38)
+ function move(a){
+    const t=time-a.exam,turn=a.flip==null?-1:time-a.flip
+    const dip=turn<0?0:smooth(turn/.195)*(1-smooth((turn-.659)/.293))
+    const flick=.286,flight=.252,air=clamp((turn-flick)/flight)
+    const reveal=smooth((t-catchAt-.056)/.572)
+    const lift=smooth((t-catchAt)/.588),lean=smooth(t/get)*(1-smooth((t-get)/draw))
+    const gaze=a.look==null?0:smooth((time-a.look)/.825)
+    const pocket=a.endAt?smooth(1-(a.endAt-time)/.81):0
+    const wait=1-smooth((t-edge+.23)/.388)
+    // Bring Boston's left shoulder over the square and let him sit back
+    // as the piece slides toward his right hand.
+    // Leave room for the short arc above the palm when the player flips it.
+    const scale=clamp((.98-C.aspect)*1.64)
+    C.position.set(bed.position.x+1.068-.427*base*lean+.063*(1-wait)*(1-lift),
+      bed.position.y+.886-.213*base*lean,bed.position.z-(origin.x*.671+.063)*lean)
+    C.rotation.set(-.839-.126*(1-wait)*(1-lift)+.671*gaze,HALF,0)
+    C.fov=(2*Math.atan(Math.tan(31*PI/180)*Math.max(1,.985/C.aspect))*180/PI)*(1-reveal)
+       +(35+scale*12+dip*8+gaze*16)*reveal
+    C.updateProjectionMatrix();C.updateMatrixWorld(true)
+    const u=clamp((t-get)/draw),drag=smooth(u)
+    deck.copy(origin).lerp(at.set(well.x,.004,.837),drag)
+    deck.z+=speed*draw*u*u*(u-1)
+    const approach=smooth(t/get),reach=approach*(1-smooth((t-edge)/.441))
+    at.copy(deck).sub(finger)
+    at.y+=.00306
+    left.parent.worldToLocal(bed.localToWorld(at))
+    left.position.lerpVectors(lap,at,reach)
+    // Lift clear of the lip before reaching over it.
+    left.position.z=lap.z+(at.z-lap.z)*reach*reach*(2.2-1.2*reach)
+    left.position.y+=.173*sin(PI*reach)
+    left.quaternion.copy(rest).slerp(wrist,reach)
+    // Wait until the shoulders are moving back before offering the palm
+    // beneath the lip. Keep the piece supported
+    // while tipping the hand toward the eye.
+    const present=smooth((t-edge+.26)/.236)
+    centre.lerpVectors(lower,well,present)
+    point.set(-.013+.021*gaze,.009-.047*dip-.149*gaze-.378*pocket,
+       -.203-.141*dip-.237*gaze-.095*pocket)
+    if(!prefs.still)point.y+=.0018*sin(3*time)
+    bed.worldToLocal(C.localToWorld(point))
+    centre.lerp(point,lift)
+    face.setFromEuler(q.set(-1.031+.043*sin(time*1.08),.091,.142))
+    face.slerp(flat,dip)
+    rotation.copy(flat).slerp(face,lift)
+    // Lift the pads into a toss. Match the upward and downward speed
+    // of the counter on the two sides of its free flight.
+    if(turn>=0){
+       const compress=.093
+       const low=1-clamp(Math.max(flick-turn,turn-flick-flight)/compress)
+       const shift=9.81*flight*.25*compress*low*low
+       centre.y+=shift
+    }
+    palm.visible=present>0
+    palm.quaternion.copy(rotation).multiply(support)
+    palm.position.copy(centre).sub(at.copy(pad).applyQuaternion(rotation))
+    tuckThumb(.477*present)
+    painting.visible=contact.visible=true
+    if(t<=edge){
+       painting.position.copy(deck)
+       painting.quaternion.copy(angle).slerp(corner.identity(),drag)
+       contact.position.set(deck.x,.0017,deck.z)
+       contact.quaternion.identity()
+    }else{
+       if(t<catchAt){
+          const s=t-edge
+          painting.position.set(well.x,.004-4.905*s*s,.837+s*speed)
+       }else{
+          painting.position.copy(centre)
+          painting.position.y+=4.905*flight*flight*air*(1-air)
+       }
+       corner.setFromAxisAngle(up,-PI*air)
+       painting.quaternion.copy(rotation).multiply(corner).multiply(coin)
+       contact.position.copy(centre).add(at.set(0,0,-.0047).applyQuaternion(rotation))
+       contact.quaternion.copy(rotation).multiply(coin)
+    }
+    contact.material.opacity=.499*(1-.694*sin(PI*air))
+    return {ready:t>=showAt,turned:air===1}
+ }
+ return {move,rest(){left.position.copy(lap);left.quaternion.copy(rest)}}
+}
 function studyCounter(a){
- const {painting,palm,bed}=lottery
- const moving=a.flip!=null
- const f=smooth((time-a.exam)/.586),q=moving?smooth((time-a.flip)/.561):0
- const hold=1-Math.min(1,abs(.5-q)*2)
- C.fov=57-f*23;C.updateProjectionMatrix();C.updateMatrixWorld(true)
- bed.updateMatrixWorld(true)
- let pos=new V(-.013+.015*sin(PI*q),.012-.142*(1-f)+.002*cos(3*time),-.184-.214*(1-f)-.025*hold)
- let axis=new T.Quaternion().setFromEuler(new T.Euler(.053+.058*sin(time*1.08),.197+.111*sin(time*1.597)-q*PI,.147-.067*q+.177*hold,'YXZ'))
- const turn=new T.Quaternion().setFromAxisAngle(up,-HALF).multiply(C.quaternion)
- function placement(o,p,angle){
-    o.visible=true
-    o.position.copy(p).applyQuaternion(turn).add(bed.worldToLocal(C.position.clone()))
-    o.quaternion.copy(turn).multiply(angle)
+ const {ready,turned}=a.take.move(a)
+ if(a.flip==null&&ready){
+    signalPiece(lottery.painting.getWorldPosition(new V()),.22)
+    action=()=>{
+       if(a.flip!=null)return
+       a.flip=time
+       impact(1103,.538,.035,.086)
+    }
  }
- // Turn it over on the pads of the fingers.
- placement(painting,pos,axis.multiply(new T.Quaternion().setFromAxisAngle(new V(1,0,0),HALF)))
- const pose=new T.Quaternion().setFromEuler(new T.Euler(1.317-.16*hold+.056*q,.343-.421*hold,-1.384-.125*q))
- placement(palm,pos.clone().sub(new V(-.009,.009,-.057).applyQuaternion(pose)).add(new V(0,-.003*hold,-.017*hold)),pose)
- lottery.tuckThumb(.477+.523*hold)
- placement(lottery.contact,pos.clone().add(new V(-.002,-.002,-.007-.014*hold)),new T.Quaternion())
- if(!moving&&f>=1){
-    signalPiece(bed.localToWorld(painting.position.clone()),.22)
- }
- if(!moving&&f>=1)action=()=>{
-   if(a.flip!=null)return
-   a.flip=time
-   impact(1103,.215,.035,.086)
- }
- if(q===1&&!a.seen){
+ if(turned&&!a.seen){
    a.seen=true
    resolve('pitch','A woman in a cap, cast from a chalk mold. Martin said his mother held still while he drew her.','portrait')
    if(!listening())sayHere(martin,'tpSide','tpSide2','tpSide3','tpSide4','tpGive')
    else converse('tpSide','tpSide2','tpSide3','tpSide4','tpGive')
  }
  if(a.seen){
+    if(a.look==null&&voiceId==='tpSide2')a.look=time
     action=()=>endActivity(true)
     if(!listening()&&time-a.flip>1.293)a.endAt??=time+.873
  }
@@ -309,6 +446,7 @@ function startPitch(counterOnly=false){
        saveWalk(true)
     },
     onEnd(done){
+       a.take?.rest()
        lottery.clear();standFrom(martin)
        lottery.spare.visible=!t.complete&&t.stage===2
        if(!done&&a.list.length<6&&a.anim!=='end'&&a.anim!=='study')sayHere(martin,'tpLeave')
@@ -338,9 +476,7 @@ function startPitch(counterOnly=false){
        if(a.anim==='end'&&time>=a.until){
           if(counterOnly)inspectCounter()
           else if(!t.complete){
-            let p=a.list.find(v=>!v.side&&!v.lost)
-            if(p)signalPiece(lottery.bed.localToWorld(new V(p.x,.047,p.z)))
-            else signalPiece(lottery.bed.position.clone())
+            signalPiece(counterToKeep(a).token.getWorldPosition(new V()))
             action=inspectCounter
           }
           else action=()=>{endActivity(true);startPitch()}

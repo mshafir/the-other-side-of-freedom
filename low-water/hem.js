@@ -159,10 +159,12 @@ function hydeBorder(parent,whole=false){
 }
 // Turn the last flap back. The row of tiny crosses is still visible
 // when the player comes back and examines the frame a second time.
-function openTheHem(table){
+function openTheHem(table,pickup){
  const face=hydeBorder(table)
  let settled=false
- const palm=handOnTable(table)
+ // Continue with the hand that made the last stitch. Let it settle at
+ // the edge of the cloth before the old hem starts to move.
+ const {hand:palm,at:start}=pickup
  const point=new V()
  function lift(u,t,h,v,f){
    const fade=smooth(f*1.36)
@@ -172,11 +174,15 @@ function openTheHem(table){
    v.set((u-.5)*.56,.028+sin(phi)*radius+fade*h+bend,-.131+cos(phi)*radius)
  }
  return {
-  show(f){
+  show(f,reach=1){
     if(settled)return
     face.fit((u,t,h,v)=>lift(u,t,h,v,f))
     lift(.85,.89,.001,point,f)
     point.y+=.01
+    if(reach<1){
+       point.lerp(start,1-reach)
+       point.y+=.036*sin(PI*reach)
+    }
     palm.show(point,1-smooth((f-.712)*3.61),.74,.164,.021)
     if(f===1){settled=true;palm.off()}
   },
@@ -188,7 +194,7 @@ function openTheHem(table){
 // Only a few inches of loose yarn can trail the needle. Drawing it
 // to another hole does not lay thread across an occupied one.
 function blanketNeedle(a,table,size){
- const hand=handOnTable(table)
+ const hand=handOnTable(table,{fromBelow:true})
  const set=groupAt(table)
  const tool=groupAt(set)
  const steel=new T.MeshStandardMaterial({color:0xe4dbca,metalness:.35,roughness:.286})
@@ -242,7 +248,7 @@ function blanketNeedle(a,table,size){
    hand.show(at,smooth((time-entered)/.287),.932,.079,.012,-.12,.06)
    ready=true
  }
- return {through,off}
+ return {through,off,finish(){set.visible=false;return {hand,at}}}
 }
 
 
@@ -262,7 +268,7 @@ function handleBlanket(g,dt,d){
  if(showing){
     if(!hem.marked.visible||time<hem.begin||time-hem.saw>1.124){
        hem.begin=time
-       hem.lower=0
+       hem.lower=0;hem.raised=0
     }
     hem.saw=time
  }
@@ -277,7 +283,11 @@ function handleBlanket(g,dt,d){
  const first=smooth((age-.291)*2.88)*(1-smooth((age-3.56)*1.11))
  const answer=voiceId==='thYes'||voiceId==='thCut'
  const live=activeFace===g||roleOf(voiceId)===g.role&&time<until
- const read=clamp(first+(answer?.016:!live?.59:.115)+.078*sin(time*1.71))
+ // Speaker changes on a word boundary. Give the cloth time to
+ // follow her hands when she looks up from the scorch mark.
+ const looking=clamp(first+(answer?.016:!live?.59:.115)+.078*sin(time*1.71))
+ hem.raised+=(looking-hem.raised)*(1-Math.exp(-dt*7.47))
+ const read=hem.raised
  const to=Math.atan2(x-g.x,z-g.z)
  const turn=normTurn(to-g.yaw)
  g.yaw+=clamp(turn,-dt*3.54,dt*3.54)
@@ -299,7 +309,7 @@ function handleBlanket(g,dt,d){
     const tremor=.023*sin(4*tau*u+age*2.83)*t+.012*sin(4.514*u+1.69*age)
     p.set(k*span*(1+.072*t)-.057*pinch*rub,
         height-t*.207-arch*(.036+.035*read)+k*(.019*sin(1.95*age)+.038+.054*read)-.048*pinch*rub,
-        reach-.094*arch+t*(.051-.048*read)+tremor+h-.039*k*read)
+        reach-.094*arch+t*(.051-.048*read)+tremor+h-.039*k*read-.025*(1-u))
  }
  for(let i=0;i<2;i++){
     surface(i?.032:.968,.035,.012,hand)

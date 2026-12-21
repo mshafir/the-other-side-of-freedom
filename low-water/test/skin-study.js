@@ -14,7 +14,10 @@
  function geometry(o){
     let base=lookup.get(o)
     if(!base){
-       base=dressedModels.find(v=>v.o===o)?.variants[0]||o.geometry
+       // Tailored cuffs, the washerwoman's hands and the resting
+       // dress can replace a model *after* its distance variants were
+       // cached. Match the renderer, which keeps the fitted geometry.
+       base=o.userData.fitted?o.geometry:dressedModels.find(v=>v.o===o)?.variants[0]||o.geometry
        lookup.set(o,base)
     }
     if(!base?.index)return
@@ -25,6 +28,10 @@
        for(let k=0;k<n;k++)p.fromBufferAttribute(original,k).toArray(source,k*3)
        const lens=new Float32Array(indices.length)
        const points=new T.BufferGeometry()
+       // The hand shader can open its fingers before fitting the wrist.
+       // A copy of only the static attributes reads a closed fist throughout.
+       points.morphAttributes=base.morphAttributes
+       points.morphTargetsRelative=base.morphTargetsRelative
        for(let j in base.attributes)points.setAttribute(j,base.attributes[j])
        for(let k=0;k<indices.length;k++){
           const i=indices[k],j=indices[k%3===2?k-2:k+1]
@@ -60,6 +67,7 @@
     if(!g)return
     o.updateWorldMatrix(true,false)
     const h=o.getWorldScale(p).y,thing=instrument(o,g)
+    if(o.morphTargetInfluences)thing.morphTargetInfluences=o.morphTargetInfluences
     thing.matrix.copy(o.matrixWorld)
     thing.matrixWorldNeedsUpdate=true
     s.add(thing)

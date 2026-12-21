@@ -128,7 +128,7 @@ function walkingLight(g,i){
  }
  g.lookDown=g.rollTurn=g.closeLamps=g.tug=0
  g.height=g===guards[3]?1.734:1.825+.021*sin(2.6*i)
- g.lift=0
+ g.lift=g.armWalk=0
  g.pace=animateFigure(g.group,'watch',{h:g.height,tint:[0x94796a,0xbdd0e4,0xddc8a6,0x98a3a6,0xc6c5a5][i],sleeve:arm})
  g.arm=arm;g.index=i;g.role="watch"
  softSpot(g.group,0,0,1.35,1.137,.039,.874)
@@ -145,9 +145,11 @@ function watchBearer(g,walk,dt){
  const turning=g.rolling?followRoll(g,dt,atPaper,looking):0
  const glimpse=looking?normTurn(Math.atan2(x-g.x,z-g.z)-g.yaw):atPaper?turning:.37*sin(time*.941+g.index)
  g.pace(g.stride,walk?1:0,glimpse,activeFace===g||challenge&&roleOf(voiceId)===(g===guards[3]?'relief':'watch'),0,null,voiceShape,g.lookDown)
- const swing=walk?cos(g.stride*.983):0
+ // Keep the tail of a step when a sentry stops to address someone.
+ g.armWalk+=clamp((walk?1:0)-g.armWalk,-dt*4.938,dt*5.648)
+ const swing=g.armWalk*cos(g.stride*.983)
  const h=.531+.218*g.lift+.011*swing+.003*cos(time*2.69)
- const forward=.197+.047*g.lift+.024*(walk?sin(g.stride):0)-.101*g.tug
+ const forward=.197+.047*g.lift+.024*g.armWalk*sin(g.stride)-.101*g.tug
  const side=-.198+.044*g.lift-.008*sin(time*1.74)-.127*g.tug
  g.aim.set(forward,h,side)
  g.axis.set(1,.204+.65*g.lift,.034*swing).normalize()

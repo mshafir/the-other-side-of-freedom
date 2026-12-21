@@ -182,10 +182,15 @@ function beginBench(b){
  document.body.classList.add("atbench")
  a.tick(.001)
 }
+// The final task update may put the props back while a gesture is still
+// easing out. No close-view arm or contact shadow can stay on the table
+// when the camera returns to the room.
+const workHands=new WeakMap()
 function workSurface(scene,u,v){
  const work=groupAt(scene,u,.857,v)
  const task={
   table:true,board:work,hand:new T.Vector2(),parts:[],pointer:new V(),
+  clearHands(){work.traverse(node=>workHands.get(node)?.())},
   part(name,node,r,fn,when,up=0){
     const part={name,node,r,fn,when,up}
     this.parts.push(part);return part

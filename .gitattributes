@@ -10,3 +10,5 @@
 *.woff2 binary
 *.ttf binary
 *.mp3 binary
+# The blank line after each SubRip cue includes the final cue.
+*.srt whitespace=-blank-at-eof

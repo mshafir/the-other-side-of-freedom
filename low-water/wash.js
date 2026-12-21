@@ -41,6 +41,75 @@ function dryingYard(){
  washDeck.visible=false
 }
 dryingYard()
+// Choose the nearer end once. Keep the elbow outside the mat even
+// if the player takes a step or turns while letting it fall.
+const wickerLift=(()=>{
+ const left=tableArm(washDeck,'unclasp',true),right=tableArm(washDeck,'unclasp')
+ const grip=new V(),rod=new V(),down=new V(),upArm=new V(),lateral=new V()
+ const front=new V(),above=new V(),axis=new V(),rise=new V()
+ const shoulder=new V(),sight=new V(),lens=new T.Quaternion(),palm=new T.Quaternion()
+ const basis=new T.Matrix4()
+ const rest=1.673
+ let current=null,mount=0,side=1,end=1
+ function clear(){
+    left.off();right.off()
+    current=null;mount=0
+ }
+ function tick(dt,next){
+    if(next&&current!==next){
+       if(current)clear()
+       current=next
+       end=z>=next.v?1:-1
+       side=next.pivot.rotation.y?-end:end
+    }
+    if(!current)return
+    const b=current,far=dist(b.u,b.v)>2.87
+    if(far||transition||handCast.visible||windStone)return clear()
+    mount=clamp(mount+(next?dt/.657:-dt/.742))
+    if(!mount)return clear()
+    // Lead with the eye, then reach. Keep looking into the basket
+    // while the hand lets go before drawing the head back.
+    const lean=smooth(mount/.753),reach=smooth((mount-.484)/.516)
+    const lift=clamp(-b.top.rotation.z/rest)
+    const flip=b.pivot.rotation.y?-1:1
+    front.set(-.805*flip,0,end*.595)
+    lateral.set(front.z,0,-front.x)
+    grip.set(-.458,.067,side*.757)
+    b.top.localToWorld(grip)
+    // Lean over the rim to see the blue marks as soon as the lid
+    // rises. The same hinge can open away from either side of a bin.
+    rise.set(b.u+(grip.x-b.u)*.574-.496*flip,b.y+1.226+.352*lift+.082*sin(PI*lift),b.v+end*.621)
+    C.position.lerp(rise,lean)
+    sight.set(b.u+.168*flip*lift,b.y+.844+.197*lift,b.v+end*(.458-.329*lift))
+    lens.setFromRotationMatrix(basis.lookAt(rise,sight,up))
+    C.quaternion.slerp(lens,lean)
+    C.updateMatrixWorld(true)
+    if(!reach){left.off();right.off();return}
+    // The y-axis of the closed fist follows the actual wicker.
+    rod.set(side*flip,0,0).transformDirection(b.top.matrixWorld)
+    above.set(-.812*flip,-.234+.344*lift,end*(1.047-.703*lift))
+    axis.crossVectors(rod,above).normalize()
+    above.crossVectors(axis,rod)
+    palm.setFromRotationMatrix(basis.makeBasis(axis,rod,above))
+    shoulder.copy(C.position).addScaledVector(front,.083).addScaledVector(lateral,side*.36)
+    shoulder.y-=.351
+    upArm.copy(grip)
+    if(reach<1){
+       belowFrame(washDeck,down,side,.327)
+       down.z=b.v+end*Math.max(.862,end*(down.z-b.v))
+       down.lerp(C.localToWorld(rise.set(side*.467,-.24,-.184)),smooth((lift-.62)/.316))
+       upArm.lerp(down,1-reach)
+       upArm.y+=.086*sin(PI*reach)
+    }
+    const arm=side<0?left:right
+    // Keep the cuff on the outside of the wicker. Rolling a free
+    // fist around a horizontal handle can turn it back on itself.
+    arm.sleeve.userData.braced=.96
+    arm.show(upArm,palm,0,0,shoulder,null,0,dt*8.92)
+    arm.hand.userData.release(.85*(1-smooth((reach-.728)/.272)))
+ }
+ return {tick,clear,rest,get active(){return !!current},...(SIMULATION?{left,right,grip}:{})}
+})()
 function countClothes(t,i){
  t.counted=(t.counted||0)|(1<<i)
  let done=linenBins.filter(b=>t.counted&(1<<b.i)).length
@@ -91,7 +160,7 @@ function watchLinen(t,dt,moving){
  washDeck.visible=nearby
  const g=factor
  g.group.visible=nearby
- if(!nearby){inYard=false;suspicion=0;return}
+ if(!nearby){inYard=false;suspicion=0;if(wickerLift.active)wickerLift.clear();return}
  if(t.stage===1)moveFactor(g,t,dt)
  else faceVisitor(g,dt,dist(g.x,g.z))
  let d=dist(g.x,g.z)
@@ -104,7 +173,7 @@ function watchLinen(t,dt,moving){
     for(let f of r.sheets)f.move(r.amount,time,close<17)
  }
  inYard=t.stage===1&&x>333&&x<365&&z>80&&z<101
- let busy=false
+ let held=null,busy=false
  for(let b of linenBins){
     let done=!!(t.counted&(1<<b.i))
     const current=dist(b.u,b.v)
@@ -126,12 +195,13 @@ function watchLinen(t,dt,moving){
       if(!listening())$('stance').textContent=busy?'Lifting the lid…':!crouch?'C   Crouch':'Hold E   ·   Lift the lid'
     }else b.pulling=false
     b.open=done?1:busy&&b.pulling?b.open:Math.max(0,b.open-dt*.946)
-    b.top.rotation.z=-1.451*smooth(clamp(b.open))
+    // Keep the same count time. Spend the first beat reaching for the bow.
+    b.top.rotation.z=-wickerLift.rest*smooth((b.open-.398)/.602)
     if(crouch&&current<2.48&&((b.pulling&&busy)||done&&(keys.KeyE||holding)&&inView(b.u,b.v,.78))){
-       C.position.y+=smooth(b.open)*.289
-       C.updateMatrixWorld(true)
+       held=b
     }
  }
+ wickerLift.tick(dt,held)
  if(!inYard){suspicion=0;return}
  const angle=((x-g.x)*sin(g.yaw)+(z-g.z)*cos(g.yaw))/Math.max(d,.001)
  const seen=(d<2.9||d<(crouch?12.6:21.42)&&angle>(crouch?.557:.303))&&!blocked(x,z,g.x,g.z,crouch)||moving&&keys.ShiftLeft&&!crouch&&d<10.1

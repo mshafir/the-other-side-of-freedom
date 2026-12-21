@@ -2,9 +2,9 @@
 // separate menu or score display. A listener gets a complete tune too.
 function danceAtHome(room,J,P,heels,walk,face,keeps,glass){
  const {a,b,y}=twoFeet
- const kit=mapleFiddle(room)
+ const kit=mapleFiddle(room),{tinAt}=kit
  const people=redHouseDance(room,kit,J,P,heels,walk,face)
- let warm=false
+ let warm=false,turned=false
  function strings(){
     if(!audio||warm||SIMULATION)return
     warm=true;warmStrings()
@@ -44,14 +44,14 @@ function danceAtHome(room,J,P,heels,walk,face,keeps,glass){
     if(hypot(u-1.396,v+2.061)<2.159){
        for(let k of [0,.255])reach(a+1.404+k,y+.869,b-1.94+k*.098,.187,pluck)
        reach(a+1.832,y+.821,b-1.769,.118,pluck)
-       reach(a+1.084,y+.874,b-1.809,.127,knock)
+       reach(a+tinAt.x,y+.874,b+tinAt.z,.127,knock)
     }
  }
  function atTable(p,quick=false){
     if(activity||!p.resolution||phase)return
     const eye=C.position.clone(),orientation=C.quaternion.clone()
     const from=[x,z,yaw,pitch]
-    const left=new V(a+1.523,y+.832,b-1.831),right=new V(a+1.084,y+.881,b-1.809)
+    const left=new V(a+1.523,y+.832,b-1.831),right=new V(a+tinAt.x,y+.881,b+tinAt.z)
     const to=new V(a+1.247,y+1.251,b-2.54)
     const target=new V(),focus=new T.Quaternion(),tilt=new T.Euler(0,0,0,'YXZ')
     const current={hits:0,metal:0,steps:0,good:0,chain:0,best:0,turns:0,first:0,roll:[],times:[]}
@@ -61,7 +61,7 @@ function danceAtHome(room,J,P,heels,walk,face,keeps,glass){
     let music=null,mode='intro',notYet=0,part=0,n=0
     let retire=0,done=false
     let lastCup=-48,wood=-48,silver=-48,last=-48,lastBeat=-3,spin=0,wants=0
-    let cupOver=0,sample=0,since=0,start=0,lastSpeech=-12,turnsOnStage=0
+    let cupOver=turned?-2:0,sample=0,since=0,start=0,lastSpeech=-12,turnsOnStage=0
     const said={}
     const advance=(name,...ids)=>{
        mode=name
@@ -129,7 +129,10 @@ function danceAtHome(room,J,P,heels,walk,face,keeps,glass){
     const cupBeat=()=>strike(true)
     function restNow(){
        if(retire)return
-       retire=time
+       // Finish a turn already in the hand before getting up. Leave
+       // the tin that way for the next tune, even on an early exit.
+       if(cupOver>0&&time<cupOver-.236)cupOver=0
+       retire=cupOver>0?Math.max(time,cupOver+1.066):time
        if(!done){
           env?.off()
           music=null
@@ -226,7 +229,7 @@ function danceAtHome(room,J,P,heels,walk,face,keeps,glass){
        if(mode==='play')return listen(dt)
        if(mode==='intro'&&t>4.362&&!listening()){
           if(quick||encore){
-             cupOver=1
+             cupOver||=time+.263
              part=quick?Math.min(p.played-1,1+paid):0
              if(quick&&part>1)advance('count','ranPlay','ranPlay2','ranDance')
              else advance('warm','pegAgain','pegReady')
@@ -243,7 +246,7 @@ function danceAtHome(room,J,P,heels,walk,face,keeps,glass){
        }else if(mode==='knock'&&!listening()){
           if(!notYet)notYet=time
           if(n||sample||time-notYet>3.519){
-             cupOver=time+.742
+             cupOver||=time+.742
              advance('learn','pegCup')
           }
        }else if(mode==='learn'&&!listening()&&time>cupOver+.771){
@@ -299,7 +302,7 @@ function danceAtHome(room,J,P,heels,walk,face,keeps,glass){
        undo:cupBeat,putBack:restNow,
        onEnd(){
           env?.off()
-          people.home();glass.rest()
+          people.home(turned);glass.rest()
        },
        tick(dt){
           const t=this.t
@@ -328,10 +331,14 @@ function danceAtHome(room,J,P,heels,walk,face,keeps,glass){
           if(!prefs.still)C.rotation.z+=.003*sin(1.334*t)*show
           C.updateMatrixWorld(true)
           const ready=smooth((t-3.582)/.847)
-          people.play(dt,t,ready,exit,mode==='pluck',music,spin)
+          people.play(dt,t,ready,exit,mode==='pluck'?(n?time-n:-1):null,music,spin)
           glass.wave(.04,t)
           const flip=cupOver?smooth((time-cupOver)/.784):0
-          people.table(t,flip*(1-exit),wood,silver,t>3.829&&exit<.161)
+          // Set one hand beside the cup, then let the other find the
+          // beat. Pull back before the chair and eye begin to turn.
+          if(flip>=1)turned=true
+          const grip=cupOver>0?smooth((time-cupOver+.236)/.236)*(1-smooth((time-cupOver-.784)/.278)):0
+          people.table(t,flip,wood,silver,retire?Math.max(0,time-retire):0,grip)
           if(retire&&exit>=.997){endActivity(done);return}
           if(t<1.391||retire)return
           reach(left.x,left.y,left.z,.196,woodBeat)

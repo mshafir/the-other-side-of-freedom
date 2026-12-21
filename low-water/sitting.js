@@ -142,13 +142,17 @@ function barlowHand(a,o,dt){
  point.y+=.003*sin(time*2.7)
  if(weight>.0001){
     const goal=(a.anim==='flight'?a.source:o.die.position).clone().add(o.table.position)
-    goal.x-=.01;goal.y+=.039;goal.z-=.024
+    // The knuckle lies well above the two curled fingertips.
+    goal.x-=.005;goal.y+=.1062;goal.z+=.004
     point.lerp(goal,weight)
     point.y+=.069*sin(PI*weight)
  }
  const near=point.clone().sub(seat.position).applyAxisAngle(up,-seat.rotation.y)
  const q=new V(near.z,near.y,-near.x).multiplyScalar(1/1.43)
- const lean=o.left.lunge.value=.205*weight
+ const spot=a?.anim==='other'?o.die.position:a?.last
+ const far=weight?smooth((spot.z+.062)/.226):0
+ const across=weight?smooth((spot.x+.065)/.301):0
+ const lean=o.left.lunge.value=weight*(.211+.126*far+.076*across)
  const u=q.x+.057-.029*lean,v=q.y-.361
  q.x=-.057+cos(lean)*u-sin(lean)*v
  q.y=.361+sin(lean)*u+cos(lean)*v

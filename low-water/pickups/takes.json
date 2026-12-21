@@ -20591,7 +20591,7 @@
     "contextFolder": "studio",
     "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
     "take": 3,
-    "text": "All right. Hold your hand out."
+    "text": "All right."
   },
   "slitOneMore": {
     "context": "whistle",

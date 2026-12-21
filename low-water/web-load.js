@@ -49,7 +49,7 @@ function waterfrontLoader(){
        try{
           reset()
           const response=await fetch(path,{signal:cancel.signal,mode:'same-origin',credentials:'omit',
-            cache:i===1?'default':'reload'})
+            priority:path.startsWith('./speech/')?'high':'auto',cache:i===1?'default':'reload'})
           if(!response.ok)throw Error('HTTP '+response.status+' for '+path)
           if(!response.body||!sizes[path]){
              const data=await response.arrayBuffer()
