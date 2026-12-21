@@ -1,0 +1,25 @@
+# Close to the bank. Challenges from the younger of the two.
+listOi|relief|Just a minute!
+listWait|relief|Hey, wait!
+listHey|relief|Hold on.
+listKing|relief|King? Aren't you supposed to be up at the shop?
+listWell|relief|Wait. Was that you at the well?
+listWellYes|relief|You're right. I can smell it too. Go on, then.
+listMare|relief|For Daniel? He should have come himself. Go on back.
+listCoat|relief|For Barlow? He was asking for it an hour ago. Go on.
+listHart|relief|You played ninepins with Ward. All right. I never saw you.
+listTrick|relief|It's a stone. Somebody's throwing stones!
+listBox|relief|That's wood. It hit those boxes.
+listGrass|relief|There. In the grass.
+listCaught|relief|Hold him!
+listRunning|relief|He's running. Stop him!
+listHere|relief|Look, over here!
+listNo|relief|There's nothing here.
+listOffer|relief|Would you come up here a minute?
+listForget|watch|Leave it alone. We've got enough trouble.
+listInk2|watch|Where'd we get to?
+listFoot|watch|I thought I saw somebody behind that stack.
+listStand|watch|Quiet. It moved again.
+listNear|king|He'll be looking right at me if I get up now.
+listStraight2|king|While they're bent over that paper I can get behind them.
+listQuiet2|king|Wait for both their backs to turn.

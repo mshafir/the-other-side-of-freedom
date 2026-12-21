@@ -1,0 +1,68 @@
+# Dramatized conversations by the counter windows, on the street.
+paneFlour|bread|See the one on top? I can tell who made that.
+paneFlour2|king|You can tell from out here?
+paneFlour3|bread|Flour all over it. He doesn't like the feel of dough on his fingers.
+paneOrder|bread|The little ones go to the men on the road. Those big ones are for the jail.
+paneDay|bread|Don't count those. I put one by for the jail before I even opened the door.
+paneClay|apprentice|You like the big jug? Pick it up inside. It's lighter than it looks.
+paneHandle|apprentice|I put that handle on twice.
+paneHandle2|king|Did the first one come off?
+paneHandle3|apprentice|No. Father said nobody's hand was that small. So I showed him mine.
+paneJar|apprentice|Look here. Father put my bowl with his. First time that's happened.
+paneBottle|herb|The blue comes off your fingers. Not so sure about your cuffs.
+paneSecond|herb|The jars with the dark rims are empty. I'm keeping those for someone.
+paneTwo|herb|You see him buying dye again, ask him who's wearing all these shirts.
+paneTape|dealer|The print with the flowers? I can let you have the end of that.
+paneGold|dealer|I’ve got buttons to go with it. They're lying on the newspaper.
+paneTape2|dealer|How long's the stick? Go on. Use the tape I gave you.
+paneMeasure|dealer|You want to try your eye against a yard of tape? Come in. I'll show you.
+paneBalance|dealer|You ought to hear the place go quiet when those two pans come level.
+paneThread|needle|The green thread's already sold. I keep it there because it brings people in.
+paneMiddle|needle|Spools, yes. No, you can't buy them. I can't get any more of that silk.
+paneArm|needle|The blue coat is hanging up in the back. Go on, I'll be right there.
+paneWrap|needle|I wondered if you'd wear that wrap. Any good in the wind?
+panePaper|clerk|The books? Most of those belong to somebody. I put new backs on them.
+panePrint|clerk|You'll see the hole if you hold the paper up to the window.
+panePrint2|king|How do you mean?
+panePrint3|clerk|A sheet can look whole lying on a table. Try getting a finger underneath it.
+paneNames|clerk|I've looked for those three men in every other paper I've got. Nothing.
+paneLinen|laundry|See how those are folded? I do that as I'm counting.
+paneWash|laundry|That tub leaks. Three trips to the cooper, and it still leaks.
+paneAnchor|laundry|The next time I see an anchor on a man's cuff, I might scream.
+paneCask|coop|Bent every hoop in that window. How's that for one morning?
+paneHold|coop|Those little tubs are for my brother. He's down at the wharf betting on a boat.
+paneBarrel|coop|Well, did they give you a share of the winnings? No? That's my brother.
+paneGlance|cart|The spokes are new. That hub's been all the way to Boston and back.
+paneName|king|That's twice as far as I would trust it.
+paneThin|cart|See that split? Start with the thinnest part. It'll tell you how the wood wants to go.
+paneOn|cart|Heard you had a turn with the reins. Get the old girl back in one piece?
+paneForge|forge|I hang up one shoe, some fellow comes along and asks where the other three are.
+paneFire|forge|The little fire's still hot. Get the bellows going and give me a hand.
+paneRing|forge|I could tell it was our wheel when you came round that bend. Quiet as a mouse.
+paneHugh|miller|You can watch those sacks all morning. They're not going anywhere until the wheel turns.
+paneMill|miller|The stick that stopped it was no bigger round than my thumb.
+paneQuiet|miller|There's one place round the side where all you hear is water.
+panePip|farmer|You after the yellow one? Better than that big red one. Come round to the trees.
+paneJuice|farmer|Hold a glass of the new stuff up to the sun. You can see the bits of apple in it.
+paneSweet|farmer|She kept my jug, didn't she?
+paneKept|king|She did.
+paneSwarm|king|Bees. I can hear them from the step.
+paneHoney|orchardwife|Would you mind setting that jug inside?
+paneTrees|orchardwife|Everyone wants to know what the trees were worth. I wish they'd ask how tall they were.
+paneLoft|sail|You’re looking at the way I tied that. How long have you been at sea?
+paneSack|sail|See the way that edge goes thin? Hold that up to the sun, you can count the threads.
+paneBend|sail|You’ll know my knots anywhere now.
+paneFloat|netter|When he comes back, I'm making him take all those floats off and start again.
+panePeep|netter|I keep thinking I see his red cap down the road.
+paneNo|netter|Heard the bell, did they? Here come all the neighbors.
+paneSupper|netter|It's just soup, Boston. If anybody asks what you saw through there.
+paneCargo|king|Every one of those sacks looks heavy. I'd want them well down in the boat.
+paneYard|king|A lot of trouble to go to, for two men to settle a bet.
+paneWager|king|I'd like to see those two try it again, with the tide running the other way.
+paneRag|king|There's a pile of rags on the bench. What would they want with all that linen?
+paneSix|king|Six shirts. If that's where they went, there ought to be something left.
+panePairs|king|Next time I'll look for the stitches first.
+paneEast|inn|I know what you're looking for. A place at a table.
+paneMerry|inn|It's too early for the bottle. I'll let you knock me about at Morris, though.
+paneClose|inn|My wife saw the way you set your men out. She's been trying it on me.
+

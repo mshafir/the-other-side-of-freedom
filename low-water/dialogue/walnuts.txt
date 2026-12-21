@@ -1,0 +1,23 @@
+nutLook|jemima|Wait. Don't move.
+nutBeware|king|What is it?
+nutThere|jemima|On your knee.
+nutPet|king|Is that yours?
+nutHouse|jemima|He lives here. I think the cook brought him up.
+nutHere|jemima|Put your hand out. See what he does.
+nutThank|king|Well, thank you.
+nutJoke|jemima|Oh, he wants it back.
+nutNo|king|It's a gift. I wouldn't dream of it.
+nutHair|jemima|He tried to bury one in my hair.
+nutMove|jemima|There he goes.
+nutMove2|king|I thought he was going up my sleeve.
+nutCold|jemima|Here he comes again.
+nutAgain|king|How many of these have you got?
+nutCatch|jemima|You see? He knows exactly where he put it.
+nutAnother|jemima|He'll do this all afternoon if you let him.
+nutBack|king|I suppose I owe you that one.
+nutStill|jemima|Easy. Let him come to you.
+nutRail|jemima|Has that little thief been getting into your pockets, too?
+nutNibble|king|I know who got here before me.
+nutDye|king|Go on. It's the husks I'm after.
+nutHide|king|Between the rows, I can hardly hear my feet.
+nutSnap|king|That's loud. Better stay between the rows.

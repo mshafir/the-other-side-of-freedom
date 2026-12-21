@@ -1,0 +1,28 @@
+# Grace's blanket is invented. The 1777 provision, cited as past, was temporary.
+thAsk|needle|I’ll pay you a penny if you can read me the name on this blanket.
+thTurn|king|Turn it over.
+thMan|needle|You sound like my brother. I’ve turned it over. All I’ve got is a handful of thread.
+thClue|needle|Come look. Somebody’s pulled the stitches out. The holes are still there.
+thPair|needle|See those little knots? Run the thread from one to the other. Same color. Up or across, never over another thread.
+thWhole|needle|Where you see a hole, a stitch has to go. Hook the last stitch if you want to pull it back out.
+thBack|needle|There’s a few holes left over, see? Lift one end and try again.
+thSmall|needle|That’s a piece of the border. Here’s the corner.
+thEdge|needle|Try the hem. It looks as though two people worked on this.
+thName|needle|M. Hyde. Martha Hyde. Why, she’s just up past the wash house.
+thReason|king|Who brought you this?
+thBought|needle|A soldier. Paid me to cut it into two coats for his boys. He said he’s had it since seventy-seven.
+thQuiet|needle|Don’t go telling her he stole it. Just ask if she knows it. By the wash house.
+thHold|laundry|Let me feel it. There’s a rough place, about here. Yes. I dropped a coal on that once.
+thKept|king|Was it taken from you?
+thSold|laundry|The county sent a man out in seventy-seven to buy blankets for the army. If he thought you could spare one he could take it and pay you what he thought was fair.
+thFair|king|What’s a fair price?
+thTwo|laundry|Depends. Had I told him there were five of us in that bed? Did he bother to ask?
+thYes|laundry|That one I offered to him. My boy was out there too.
+thCut|laundry|Get Grace to cut the boys their coats. Tell her I want my name on them. I’d like to be the one to show them where.
+thReply|needle|She said that? I’m glad you went. You know, I was ready to call the man a thief.
+thReply2|king|So was I.
+thPay|needle|I haven’t seen any of his money yet. Here, take this dark wrap instead. It’s lined.
+thAgain|needle|Martha’s been in. She wants those boys measured all over again.
+thFound|laundry|I’ve had both those boys standing on chairs for an hour. One of them fell asleep.
+thLoop|needle|Stick to the line. No stitching on the slant.
+thNext|needle|Across the street and on uphill, to the wash house. Ask for Martha Hyde.

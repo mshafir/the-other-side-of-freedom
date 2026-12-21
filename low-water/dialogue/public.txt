@@ -1,0 +1,96 @@
+# The inn is fictional. There were restrictions on harboring and serving.
+# First visit to the jug. Boston has leave to go out and no paper to show her.
+ivSent|keeper|Did the joiner send you?
+ivSent2|king|He lets me go for a walk when I'm finished.
+ivSent3|keeper|Have you got that in writing?
+ivSent4|king|I only wanted water.
+ivSent5|keeper|I know. But he can go to a justice and say I sold you rum. Then I'm the one that has to go in and swear I didn't.
+ivSent6|king|Well, I'll pour it myself.
+ivSent7|keeper|Out of the stone jug, then. I just filled it.
+ivGlass|keeper|Not that one. The stone jug.
+ivFilled|king|You fill that from the well up by the jail?
+ivFilled2|keeper|No, the one by the meetinghouse. I keep the good water for upstairs.
+ivFilled3|king|Where do you sleep?
+ivFilled4|keeper|Upstairs.
+ivWater|keeper|There's a whole river of it out there. Leave a little for the next man.
+ivRuns|keeper|Leave some for Barlow. He'll want it when he wakes up tomorrow.
+ivStay|keeper|Barlow, come off that bench. Let a man sit down.
+ivBlue|keeper|Did you win? Good. Maybe now he'll go home.
+ivBend|keeper|He comes in the door, walks straight past the fire and sits down over there. Even in winter.
+ivNo|keeper|Leave the bottles to me, will you?
+ivMuddy|keeper|Where'd you come from and where are you going?
+ivMuddy2|king|I came from New York. I'd like to go back.
+ivMuddy3|keeper|It's the first thing I ask. You'd be surprised how many men come up with a different answer on their way out.
+# Barlow has a reason to avoid Crane.
+ivName|barlow|Name's Barlow. Will you sit down? I'm getting tired of playing both sides.
+ivSit|barlow|Sit down. Just one game.
+ivPennies|king|What are we playing for?
+ivMark|barlow|Chalk marks. Get caught in here playing for money, we'll both be in trouble.
+ivWatch|barlow|Mr. Crane comes in here every afternoon. You hear that stick of his on the step, get your cup over the die.
+ivWatch2|king|He gets after you, does he?
+ivWatch3|barlow|After me? He had a word with my wife.
+ivBoot|barlow|His stick. Quick, cover it!
+ivCup|barlow|The cup!
+ivWhat|crane|What have you got there, Barlow?
+ivWhat2|barlow|Me? I'm trying to get this man to tell me what's wrong with a door.
+ivWhat3|crane|Well, there you are. So am I.
+ivCaught|crane|I'll have that die, if you don't mind.
+ivCaught2|barlow|Oh, for heaven's sake. Look. It's just chalk.
+ivCaught3|keeper|Wipe it off, Barlow. Go on.
+ivCaught4|barlow|There. Everybody happy?
+ivFix|crane|You're the carpenter from New York?
+ivFix2|king|I am.
+ivFix3|crane|We have a door, goes perfectly well in winter. Every summer my wife has to put her shoulder to it.
+ivFix4|barlow|Oil the hinges.
+ivFix5|king|It swells. You'll see where it's rubbing. Take a little off there with a plane.
+ivFix6|crane|Come and look at it tomorrow. I'll settle up with the joiner.
+ivFix7|king|I could come over when I'm done for the day.
+ivFix8|crane|That'll suit us.
+ivFix9|king|Then you could settle up with me.
+ivFix10|crane|I'd have him at my door the next morning asking to be paid all over again.
+ivFix11|king|You're probably right.
+ivFix12|crane|Should we look for you, then?
+ivFix13|king|No.
+ivOff|keeper|Mind the step, Mr. Crane.
+ivParty|barlow|Lift your cup. I want to see if it's still there.
+ivCut|barlow|Well. We keep what we had in the bank. You first.
+ivWife|barlow|My wife makes me fix every door in our house. She's never once offered to pay me.
+ivWife2|king|She must've seen your work.
+ivAfter|barlow|Still your throw.
+ivBrake|barlow|You could put that away. It's a long walk back from nothing.
+ivGreed|barlow|One more, surely.
+ivCare|barlow|You'll have me on the next one if you keep those.
+ivTied|barlow|All square.
+ivOne|barlow|One. There it goes.
+ivLow|barlow|Two. Well, it's a start.
+ivSix|barlow|Six! Here, let me see that thing.
+ivBig|barlow|You know you can stop now, don't you?
+ivHow|barlow|You're still ahead of me. How is that possible?
+ivFun|barlow|Put that one on my side. Thank you.
+ivBad|barlow|Ah. Your throw.
+ivWorse|barlow|Oh, that's twice!
+ivNear|barlow|I'm that close. I'm going again.
+ivAgain|barlow|Go on, have another try.
+ivReturn|barlow|I kept the score. You can check if you like.
+ivGone|barlow|Moved my cup, haven't you?
+ivDraw|barlow|Have a look at the blue coat on the pegs. See that patch by the cuff?
+ivPatch|barlow|If you're out after nine, you’ll want a reason for it. Tell them Barlow sent you with his coat.
+ivPatch2|king|What happens if they ask you?
+ivPatch3|barlow|I'll tell them I sent you with my coat. I can remember that much.
+ivPatch4|king|Why would you do that?
+ivPatch5|barlow|You told Crane no. I've been waiting a long time for somebody to tell him no.
+ivTake|barlow|You can take it with you.
+ivPeg|barlow|It's still there, if you want it. On the pegs.
+ivWarm|barlow|Don't put it on. It took my wife all winter to get the sleeves the same length.
+ivNone|keeper|He made a big show of losing that coat last night, too.
+ivWet|keeper|You'll ruin that coat if you get caught in the rain.
+ivSay|king|Barlow sent me. I'm bringing his coat.
+ivPass|watch|I know that sleeve. Better hurry up. He's going to need it before morning.
+ivSmall|crane|I said I'd pay for it, didn't I?
+ivTold|keeper|I heard you tell him no.
+ivTold2|king|Oh, I was hoping nobody heard me.
+ivTold3|keeper|I didn't say I'd tell anybody.
+ivCoat|barlow|It's mine. Ask me before you start going through the pockets.
+ivNice|barlow|Look at his face. He thinks I've lost.
+ivHold|barlow|Roll again, or tap that cup and put them away.
+ivTry|barlow|I'll give you one for practice. Try the die in front of you.

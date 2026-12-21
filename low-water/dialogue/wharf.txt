@@ -1,0 +1,54 @@
+# Brown's attempted passage with flour for American prisoners is documented
+# on May 24–25, 1778. The coxswain, crane, meeting and conversation are fiction.
+# A hand at the windlass and the American who brought Boston into Brunswick.
+wharfHail|cox|King! Look who it is. Hey, over here.
+wharfMan|king|You're the one who gave us the bread.
+wharfOar|cox|You gave me quite a turn, telling the clerk I let you steer.
+wharfClerk|cox|That fellow who was with you. He gave the clerk an earful.
+wharfAlone|cox|Well, you found somebody to take you on, then?
+wharfSold|king|Take me on? You think I get paid?
+wharfGap|cox|Oh. I didn't know.
+wharfHurry|bow|I'm a hand short up here!
+wharfBrake|bow|Look, see that rope with the red rag? Come take hold of it.
+wharfReady|bow|I'll swing it. When it starts down, give that rope a pull.
+wharfTell|bow|Pull to slow it down, let go to let it fall.
+wharfWait|bow|Hang on a minute. Let me get her clear of the rail.
+wharfDrop|bow|Now!
+wharfStuck|bow|Let a little out. You're holding her up.
+wharfEase|cox|Easy! Easy there!
+wharfSoft|bow|There you go. Didn't even shake the flour off it.
+wharfIn|cox|Right there. That's good.
+wharfFar|bow|The one with the rag tied round it, by the wheel!
+wharfLeave|bow|I'll take it, I'll take it. Mind your feet.
+wharfBang|bow|There's a bit of a dent in that one.
+wharfDent|cox|You'll have to knock that hoop back on.
+wharfWho|king|Where's all this going?
+wharfWhere|cox|Up the river. Why?
+wharfTake|king|Ever take a load to New York?
+wharfBrown|cox|No. Captain Brown tried it once. You remember that, don't you?
+wharfFlour|bow|Flour for our prisoners. Seventy-eight. Got as far as Staten Island.
+wharfTurn|cox|British general over there sent him straight back. Flour and all.
+wharfFlag|bow|Even with a flag up.
+wharfHome|king|I wouldn't need to go that far.
+wharfOther|king|Could you put me down over there? On the other bank?
+wharfLook|cox|King, take a good look at me.
+wharfFace|cox|You've seen me once. You knew me straight off.
+wharfHere|cox|These men grew up with me.
+wharfAgain|king|You could have said no.
+wharfNo|cox|No.
+wharfEmpty|cox|I didn't have to say that the way I did.
+wharfWhy|king|You had to say it some way.
+wharfStock|cox|What's become of the other fellow? The one in the scarf?
+wharfUnsure|king|I hoped you could tell me.
+wharfMorning|bow|Same again? You'll find the rope where you left it.
+wharfOne|bow|One more for the boat, then we'll call it a day.
+wharfDone|bow|You saved my back a bit there. Thank you.
+wharfBung|bow|Leave those be. We're waiting for the miller's man to count them.
+wharfRest|cox|You'll get your feet wet if you stand there much longer.
+wharfStop|bow|Watch it! Get out from under that thing!
+wharfSerious|bow|If that slips the rope, it'll go clean through this deck.
+wharfName|bow|I remember you. Came in on the sweep, didn't you?
+wharfScore|bow|You and I could have done this quicker. He likes to talk.
+wharfDust|king|I've got flour in my mouth.
+wharfPrison|king|Did the men get their flour in the end?
+wharfMaybe|bow|I couldn't tell you. I never heard.

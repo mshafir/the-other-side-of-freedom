@@ -1,0 +1,29 @@
+# A separate watchman by the freight wagons. The incident and all
+# conversations are invented. One response on Sunday night at most.
+emberMind|watch|Leave the middle clear! We've got a wagon coming through.
+emberCoil|watch|That your coat on the rail?
+emberCoil2|king|No. Why?
+emberCoil3|watch|Somebody took the lining out of mine. All the way round the back. Look at this.
+emberCoil4|king|Right off your back?
+emberCoil5|watch|Oh, I was asleep. Had it rolled up under my head.
+emberCask|watch|Easiest place to catch a man is at the well. Six people will tell you which way he went.
+emberCask2|king|Six different ways.
+emberCask3|watch|That's the trouble.
+emberLane|watch|Get those other carts back!
+emberFoot|watch|Watch your feet! Broken glass!
+emberThanks|watch|You there. I got up here just in time to see the last of it. What's your name?
+emberThanks2|king|Boston. Why?
+emberThanks3|watch|My brother's got a shop two doors down. He'll want to know.
+emberLie|watch|My brother says you saved half the street.
+emberLie2|king|It was one load of cloth.
+emberLie3|watch|I told him. He's halfway through telling the whole watch by now.
+emberWater|watch|Look at the state of the mud. And me in my good shoes.
+emberBlue|watch|That blue's dark enough. Maybe nobody'll see the mark.
+emberBlue2|king|She'll see it.
+emberBlue3|watch|Yeah. There's that.
+emberSun|watch|My wife's got the same mark on her buckets. No end of bother getting them back.
+emberRest|watch|You seen a man go through here carrying a pair of stockings? Never mind. There he is.
+emberGuard|watch|Off the road now. You'd be surprised how early the evening watch comes on.
+emberLows|watch|Strange. I'm working the landing tonight and I can barely stand the smell of the river.
+emberQuick|watch|I don't know who you saw leaving. Every man's got a different story.
+

@@ -1,0 +1,45 @@
+dogRoad|king|That dog will hear me if I run. Maybe a stone in the bushes.
+dawn|king|The sun's coming up. I need somewhere to hide.
+wheelRoad|king|I can just see the last wagon. I'll keep the road on my left now.
+# Samuel, his spoon, the checkpoint at the bridge and the dog are inventions.
+rdSpoon|king|The spoon. That's Samuel's cart.
+rdRed|king|I could get behind those barrels. He's stopped this side of the bridge.
+rdSam|samuel|Boston? How did you get out here?
+rdNew|samuel|Don't do that! You'll frighten her.
+rdOnce|king|Can I walk behind you a little way?
+rdLook|samuel|You see the man with the light?
+rdSee|king|I see him.
+rdWife|samuel|You're going after your wife, aren't you?
+rdTry|king|I'm going to try.
+rdAsk|samuel|You have a pass?
+rdOwn|king|No. That's why I want to walk.
+rdDebt|samuel|All right. I owe you one for the barrel.
+rdAway|samuel|If anybody asks, I've never seen you in my life.
+rdLow|samuel|Keep down behind the cart. And when I stop, go past on the right.
+rdWait|samuel|Come on, get behind me.
+rdSlow|samuel|Easy. Walk on.
+rdStep|watch|Hold it there. How far are you going?
+rdTown|samuel|Bonham Town.
+rdPaper|watch|Let's see your paper.
+rdPouch|samuel|In my coat. You want to bring that light a little closer?
+rdCount|watch|You alone?
+rdAlone|samuel|All the way from the Landing.
+rdStop|watch|Wait a minute. What have you got back there?
+rdGoods|samuel|You want to open one?
+rdEmpty|watch|Thought I heard something.
+rdDog|samuel|Hear that? They ought to shut that dog up.
+rdFree|watch|All right, go on.
+rdGo|king|He's keeping him talking. Now.
+rdThump|king|There. Hear the difference on those boards?
+rdHard|king|I can't stay on these logs on my feet.
+rdOther|king|That one's washed out. The other log's sound.
+rdHeel|king|Eliza said let him smell the back of my hand.
+rdSoft|king|Easy now. Easy.
+rdFriend|king|There you are. Go lie down.
+rdWhere|teamster|Where's the dog?
+rdHere|scout|Whistle for him.
+rdFeed|teamster|He only comes if he can hear the dish.
+rdStones|scout|There. Over by the fence.
+rdCall|teamster|Back here. Come on, boy.
+rdGravel|watch|Who's out there?
+rdNothing|watch|Oh, for the love of...

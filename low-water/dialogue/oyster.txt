@@ -1,0 +1,67 @@
+# The cart, its two owners and a game with the shells are dramatic inventions.
+# Kalm heard Philadelphia oyster carts and saw New York oysters used for lime.
+bayCry|oyster|Oysters! Oysters from the bay!
+bayCry2|oyster|Luke, you owe me a penny for that one.
+bayCry3|lime|I was just looking at it.
+bayCatch|oyster|Well, it was in there when I gave it to you.
+baySeat|lime|There you go, Nan. Anywhere on the boards.
+bayPart|oyster|Hold that still a minute.
+bayStrike|oyster|There. Anybody else want one?
+bayMan|lime|Save your shells. I get paid by the barrel.
+bayTry|oyster|You look like you could eat. Go on. That one's yours.
+bayMe|king|I don't have a penny on me.
+bayFree|oyster|I didn't say I was selling you one.
+baySip|oyster|Tip it up. You'll lose the juice.
+bayGone|king|I haven't had one of those in a long time.
+bayNow|lime|You can pay me, though. See the basket? Toss that shell in.
+bayWhose|king|What do you do with them?
+bayBurn|lime|Burn them for lime. Then the bricklayers buy it from us.
+bayLedge|oyster|Pick up an empty one on the cart. Let him get a little farther away.
+bayAgain|oyster|Oh, not with those. Here. Take the empties.
+bayYes|lime|Right in!
+bayBack|lime|All right. Now try it from here.
+bayWalk|lime|Do you mind if I walk?
+bayNo|king|I'd rather you stood still.
+baySneak|oyster|He'll do it anyway.
+bayWide|oyster|Oh, that's wide. Try another.
+bayAft|lime|Up a little. You've got to get over the rim.
+bayLong|lime|Save your arm. That nearly got to the church.
+bayLip|oyster|Oh! It went in and came out again.
+bayFar|lime|You can let it go a little sooner.
+bayHere|lime|Put it out in front of me. I'll walk right into it.
+bayRattle|oyster|It counts. I heard it.
+bayFair|lime|All three. You saw me moving, I never stopped.
+bayBad|oyster|It'll go easier if you let that one settle in your hand first.
+bayFast|lime|Give me a chance to get over there!
+bayFinish|oyster|He used to do that with Ned. Till the two of them wore out my basket.
+bayWho|king|Who's Ned?
+bayBoy|lime|Fellow who brings them up the bay. We haven't seen him lately.
+bayJudith|oyster|His sister's down at the net house. Other end of Water Street.
+bayQuiet|oyster|Those two used to pitch shells for hours.
+bayQuiet2|lime|Don't say anything to his sister, will you? She'll be down here looking for me to pay for the basket.
+bayEven|lime|If you see Judith, tell her I kept a basket aside for her.
+bayLate|oyster|We've had to take what we can get. Nobody here knows what happened to his boat.
+bayAsk|king|Judith's still waiting for word.
+bayAsk2|lime|Ask the cooper on the waterfront. When a boat's late, that's where I go.
+bayAsk3|lime|Those fishing boats? Up the river from the cooper. They've hauled them up on the beach.
+bayLoose|oyster|You've heard something about Ned?
+bayHold|king|Judith can tell you what's happened. I'll leave it to her.
+bayReveal|lime|Ned walked right past the house. Alive and well as you please.
+bayPay|oyster|Well enough to owe me for a new basket.
+bayHush|oyster|No, I haven't heard a thing.
+bayHush2|king|Well, nobody's gone to the net house asking after him, have they?
+bayHush3|oyster|Nobody but me.
+bayBench|lime|Back for another go? Try one while I'm walking.
+bayBest|oyster|I liked that one. Dead in the middle.
+bayRain|oyster|Get under the cloth. There's room.
+bayStop|lime|I'm going to be picking these up all afternoon.
+baySunday|oyster|I've put the oysters away. You can have the shells if you like.
+bayHeat|lime|Have you ever worked at a lime kiln?
+bayNot|king|No. I've had my share of hot days with a saw.
+bayWorse|lime|By noon you'd want your saw back.
+bayTen|oyster|He's trying to get you to take his place.
+bayHide|lime|If anybody asks, you're helping me pick up.
+bayOpen|oyster|You see these here? At low water they're high and dry on the rocks.
+bayGood|lime|Three more! What do you do for a living?
+bayWork|king|Well, I can't make a living at this. You're not paying me.
+bayWork2|oyster|He's got you there, Luke.

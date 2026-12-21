@@ -1,0 +1,22 @@
+# The low hatch, cup and exchanges are invented. King gives no floor plan.
+nearHatch|prisoner|Right up to the bars. Here, I can lean a little.
+
+# The count and the watch at the doors are staged. No word here was recorded by King.
+barsKing|king|I brought him some water.
+barsHere|gaoler|The carpenter. I've seen him in town.
+barsTold|gaoler|I said he could take it in.
+barsClear|watch|All right. Stay clear of the other doors.
+barsWhat|watch|What's that in your hand?
+barsShow|king|Water. Do you want to smell it?
+barsTurn|watch|I can see it's water now.
+barsCalled|watch|I thought I told you to keep your hands out.
+barsPat|gaoler|It's all right. I let him bring it.
+barsDrink|watch|Easy. Let him swallow.
+barsAgain|watch|You with the cup. How's he doing?
+barsAnswer|king|He drank some.
+barsFine|watch|Good. Hold on to it for him.
+barsDown|prisoner|Wait. I can hear his keys.
+barsLoose|watch|This bolt's loose again.
+barsRattle|gaoler|Pull it up, then slide it across.
+barsBread|prisoner|Is that you I hear out there?
+barsLook|watch|The other way, friend. Visitors by the post.

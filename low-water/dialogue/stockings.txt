@@ -1,0 +1,91 @@
+# One domestic reconstruction. The relief effort and the regional gift of
+# stockings have sources. The two kinships, Lydia, the sentry, Eliza, her
+# dog and everything said by them are invented. This is the day guard.
+loopStreet|lydia|Excuse me! Would you mind holding something?
+loopCall|lydia|Here, look up. At the red house.
+loopBusy|lydia|Mind the latch! I've got it.
+loopKnock|lydia|Oh, good. I could use another pair of hands.
+loopOffer|lydia|Have you ever held a skein before?
+loopAnswer|king|How long will I be standing here?
+loopLean|lydia|One hand at each end. I'll get the ball started.
+loopAgain|lydia|Still got time to help me with this?
+loopLeft|lydia|That's it. Lift your left hand a bit. Let the wool come over.
+loopRight|lydia|Now tip it the other way. Up on your right.
+loopWrist|lydia|Watch the strand coming off the top. That hand goes up.
+loopStill|king|I thought I was supposed to stand still.
+loopChair|lydia|Oh, for that I could have used a chair.
+loopHigher|lydia|Little higher on the left.
+loopOver|lydia|Your right hand. Just a bit.
+loopEasy|lydia|There it goes.
+loopOuch|king|Wait a minute. That's my thumb.
+loopTurn|lydia|Oh, I've caught a loop. Give it a little slack.
+loopSlack|lydia|Bring your hands together. Just for a second.
+loopThere|king|There. If you don't pull so hard you'll have enough for a second pair.
+loopThink|lydia|My first ball got as far as Princeton.
+loopFoot|king|You sent them a ball of wool?
+loopHospital|lydia|Well, I did make stockings out of it first. They went to the hospital.
+loopRelief|lydia|The next time they came around for the soldiers they wanted money.
+loopHave|king|Did you give any?
+loopMe|lydia|You ought to see my purse.
+loopBoots|lydia|This pair's for my husband. He's been on his feet all day.
+loopHounds|lydia|And when he gets home all he wants to hear about is that sheepdog of his.
+loopBack|king|Did he leave a dog with his sister?
+loopName|lydia|You've met Eliza! Oh, he'll want to know about the dog.
+loopReveal|lydia|He stands by the ferry. The one who asks to see your papers.
+loopOh|king|I know the man.
+loopWhat|lydia|Did he give you a hard time?
+loopNo|king|He knows my name. Knows the boat they took me off.
+loopHow|lydia|Oh. Where were you trying to get to?
+loopNew|king|New York. My wife's there.
+loopTaken|king|They took me off a boat. He won't let a man like me cross.
+loopWait|lydia|Here, you can put it down if you like.
+loopKeep|king|Keep winding.
+loopLet|king|You'd better get that chair.
+loopAway|lydia|I can finish it. Thank you.
+loopPause|lydia|Here. Give me that end. You go on.
+loopCame|lydia|I thought you'd gone.
+loopCame2|king|I had a minute.
+loopEnd|lydia|Wait. Let me get the last bit off your sleeve.
+loopPink|lydia|You can put your arms down now.
+loopHands|king|For a second I thought they'd stay like that.
+loopEnd2|lydia|What's your wife's name?
+loopViolet|king|Violet.
+loopTide|lydia|I hope you get to see her.
+loopLater|lydia|I keep thinking about what you said. Does Violet know where you are?
+loopLost|king|Last she knew I'd be home in five days.
+loopFirst|lydia|Do you want to see how it's coming along?
+loopEyes|lydia|See that little bit of white? That's so he can find his in the wash.
+loopEyes2|king|You think he'll wash them?
+loopEyes3|lydia|He knows what'll happen if he doesn't.
+loopCallout|lydia|I asked him once if he had to stay out in the rain.
+loopRain|lydia|He said hardly anybody tries to slip across in good weather.
+loopHeld|king|I was at the little red house. I helped your wife wind some wool.
+loopStopped|king|I spoke to your wife at the red house.
+loopWhich|sentinel|Lydia? What did she want?
+loopWarm|king|For you to have dry feet.
+loopGuard|sentinel|She got you to do it? Oh, you poor man. How are your arms?
+loopSore|king|A little better.
+loopMan|king|When you get off, how long does it take you to walk home?
+loopShort|sentinel|Ten minutes. Why?
+loopFree|king|Oh, I was just wondering.
+loopReturn|sentinel|She didn't say what color, did she?
+loopSecret|king|I think it's meant to be a surprise.
+loopMorning|sentinel|You tell her I dry my feet every chance I get.
+loopEliza|wool|My brother keeps asking how the dog's getting on.
+loopHis|king|Your brother stands at the ferry?
+loopSame|wool|That's the one. Will he let you go?
+loopOn|king|Lets me walk right to the end of the wharf.
+loopDifferent|wool|He'd jump in after a man. I don't know what he'd do when he caught him.
+loopDog|wool|He'll be home again by supper. Him and Lydia live in the red house down the hill. By the water.
+loopKnows|wool|He keeps the watch at the ferry. You'll know him by the state of his shoes.
+loopAsk|king|Does he know you've got a better hand with that dog than he has?
+loopAsk2|wool|He'd give you an argument.
+loopKennel|king|Your sister's sheepdog earns his keep.
+loopMine|sentinel|Her dog? Did she tell you that?
+loopName2|king|No, she said you left it with her.
+loopLeft2|sentinel|She won't let me have him back. Says it's a matter of wages.
+loopTell|king|Your husband wanted me to tell you he dries his feet.
+loopTell2|lydia|Did he say how?
+loopTell3|king|He didn't go into it.
+loopTell4|lydia|He stands in the doorway of the tavern and holds them up to the fire. I've seen him.
+

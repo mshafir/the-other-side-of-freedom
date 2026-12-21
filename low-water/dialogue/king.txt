@@ -1,0 +1,75 @@
+# Main voices. Dialogue is original, including King's recollections, unless sourced in the notes.
+capture|older|We took five days of food on the pilot boat. On the ninth day, an American whaleboat came alongside.
+bread|older|I was so hungry I asked the man who took us for bread and water. I was glad to see him.
+bound|older|They fed me. They brought me here to Brunswick. And I was a slave again.
+lead|foreman|Boston. A fellow at the county jail was asking after you. Said he knew you in New York.
+street|foreman|Go up past the English church. Stone tower on the end. Stay on the high side till you come to the well. You'll see the jail right across from it.
+cup|foreman|Here's the cup. Take him a drink, if they'll let you.
+out|king|The English church. There's that square tower. He must've been on one of the boats.
+wife|king|I have a wife in New York. I need her to know I'm alive.
+jailer|gaoler|Visitors by the post. Wait till he's through counting. You can leave water. Keep your hands where I can see them.
+inside|gaoler|The one from New York? In the middle, under the awning. Go ahead.
+noPass|gaoler|Wait here. You hear the man counting? Let him finish.
+drink|prisoner|Come down here, Boston. I can't reach that high.
+low|king|Here. Easy. I'll hold it.
+drag|prisoner|They tied me to the horse's tail. All the way back. Look what it did to my feet.
+why|king|How did they find you?
+why2|prisoner|A man came out with his dog. I heard him whistle. I thought he was calling the dog.
+listen|prisoner|Quiet. He's coming back.
+blank|gaoler|You two. About done?
+road|prisoner|Boston, look at the road. Every wagon stops. Every face gets a look. Even in the dark.
+ferryman|prisoner|Go down to the ferry when you get off work. Ask the old man what he does when the boat can't run.
+remember|prisoner|When you get to New York, tell them I got twelve miles.
+answer|king|I will. Twelve miles.
+wait|prisoner|He checks the end doors. Look at him, Boston. Wait till his back's turned.
+gaolWater|gaoler|The well's just across the street. Pick up the cup off the stones and fill it. I'll wait.
+watchRoad|king|I watched them take a man off a wagon today. Going home on that road would be a gamble.
+ferryAsk|king|You ever get stuck on this side?
+ferryReply|ferry|Stuck? Two hours every tide, regular as the sun. No water under the boat.
+ferryDing|ferry|Look up the river. Three barrels off Jonas's boat. Coming down on us fast.
+ferryStart|ferry|Hop in the little boat. Pull with your left hand to swing right. The other way to swing left.
+ferryAim|ferry|Get alongside each keg and take the rope. Watch the pull toward the bay.
+ferryOne|ferry|Good. Catch the next one before it gets past the pilings.
+ferryTwo|ferry|Easy! Let her drift a little.
+ferryLost|ferry|Too far. I'll haul you in. Start with the one nearest the bank.
+ferryLand|ferry|Now come in beside me. Slow up before you hit the wharf.
+ferryThanks|ferry|All three. I'll be damned. Go tell Jonas. He's at the long wharf, up the river.
+tideLow|ferry|White shirt. Ask him how his brother gets across without paying me a penny.
+tideFirst|king|I can see yesterday's mark. There's fresh mud a hand below it.
+tideThird|king|When the last band shows, the bottom of that boat's in the sand.
+tideBusy|hand|My brother takes his shoes off and walks. Come down on Sunday. I'll show you where.
+where|hand|Look near the ferry. Right of the dock there's a split tree. That's where he'll start.
+shoes|hand|There he is. White shirt. See what he's got over his shoulder?
+teacher|hand|When he stops and feels for the bottom, fix that spot in your mind. Watch for all four turns.
+nightListen|king|There's a man on the landing every night. He must leave sometimes.
+track|keeper|It's Sunday. Every Sunday the man at the watch house comes in here and takes the same seat.
+track2|keeper|He can see the front door from there. Go look where he goes first. Don't let him catch you staring.
+watchStart|king|There's the man. Where does he go when he leaves the river?
+watchHalt|watch|Something I can help you with?
+watchLost|king|I lost him. I know where he sets out. I'll wait there.
+watchGo|watch|Wait for me at the Crown. I'll bring the other fellow in when I'm through.
+watchEnd|watch|Just the two of us till one. Then it's their watch across the water.
+watchStop|king|One in the morning. If the others stay inside, the bank will be clear.
+dusk|older|That Sunday evening I prayed. I had seen the way across. I couldn't be sure I'd be able to use it.
+count|watch|Six. Seven. Who's that by the wall?
+count2|watch|Eight. Nine. That's all of them.
+count3|gaoler|Keep the door shut.
+far|king|Keep the river on my right. I'll make what miles I can before sunrise.
+sound|king|Wheels. Get off the road.
+whistle|scout|Did you hear that in the brush?
+wagon|scout|All clear back here. Go on.
+brush|king|They're coming down the road. I can cut through by the broken wheels.
+rest|older|I walked until five. For the next fourteen hours I lay still.
+fly|king|If I close my eyes now, I won't hear them.
+smell|older|At seven in the evening I set out again. I kept near the road, in the marsh and the bushes.
+island|king|Those lights across the water. Staten Island.
+marsh|king|There's a sail. No. A whaleboat. The same kind that took us.
+skiff|king|There's a little one right alongside it. If I can get there quietly.
+rope|king|The rope's hard as wood. Pull it tight against the blade.
+away|king|Let her drift away from them before you put the oars in.
+officer|officer|Hold there. How did you get across?
+whence|king|I was taken at sea. I've come from Brunswick.
+letter|officer|Show this to the next man who stops you. He'll let you go through to New York.
+alive|violet|Boston? Say something. I want to hear you say my name.
+friends|older|My friends in New York had heard I'd been taken. When I walked in, you should have heard the noise they made.
+

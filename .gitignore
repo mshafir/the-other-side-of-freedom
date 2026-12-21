@@ -1,0 +1,34 @@
+# Local credentials, machine state and capture caches
+.DS_Store
+.env
+.env.*
+*.pem
+*.p12
+*.p8
+*.key
+*.keystore
+credentials*.json
+service-account*.json
+.npmrc
+.wrangler/
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+playwright-report/
+test-results/
+dist/
+scratch/
+
+# Working film files and superseded story studies stay local.
+/production/
+/review/*
+!/review/Low-Water-guide.md
+!/review/Brunswick-making.md
+!/review/Brunswick-evidence.md
+!/review/Behind-the-counters.md
+!/review/Movement-audit.md
+!/review/Brunswick-views/
+!/review/Movement-views/
+/review/Movement-views/*.mp4

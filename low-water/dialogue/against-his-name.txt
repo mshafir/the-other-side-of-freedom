@@ -1,0 +1,44 @@
+# The name against the post. A conjecture about the gap King found.
+listOver|watch|Bring your light up here a minute.
+listLong|relief|Is that the list?
+listBy|watch|Let me get it open.
+listShine|watch|Hold it low. There.
+listWrong|relief|That's my father's name.
+listKeeps|watch|Right where they put it every Sunday.
+listOff|relief|I told the corporal I was taking his place.
+listAsk|watch|What's the matter with him?
+listBoot|relief|His ankle. I had to cut the boot off.
+listInk|watch|Well, you're out here in the mud. As far as they're concerned he's the one doing it.
+listCross|relief|If somebody gets across, who do they come after?
+listFather|watch|Your father.
+listTip|relief|Give me that. I'll put my name in there myself.
+listStop|watch|You fool, you're not even supposed to be here.
+listLet|relief|Give it here.
+listSoon|watch|Wait a minute. Listen.
+listHour|relief|One.
+listUp|watch|That's us finished. They'll be watching from the other side.
+listTalk|watch|Come on. We'll find the corporal at the Crown.
+listHear|relief|Where are you going?
+listBack|watch|I want to look at those boxes.
+listComes|relief|Could've sworn I saw a head come up.
+listCome|watch|Who was that, peering over the top?
+listCare|watch|Down again. There's somebody there.
+listHat|relief|It moved. There by the stack.
+listQuiet|relief|Hold still. I heard something.
+listShow|relief|Step out where I can see you.
+listFound|relief|Hey! Stop there!
+listLose|relief|I must be hearing things.
+listRiver|relief|Something went in the river.
+listSound|relief|I thought it came from this side.
+listLow|watch|Leave it. Come hold this for me.
+listBack2|relief|You were saying?
+listName|watch|You want your name down in place of his.
+listEnd|king|Two lights going up the hill.
+listAcross|king|Their watch on the other side. That's what he said.
+listShadow|king|Keep looking at that paper.
+listStraight|king|They're both looking the other way.
+listFront|king|They'll have to come by me.
+listHide|king|I can just hear them.
+listStill|king|If I stay here he'll see me on the way back.
+listMove|king|It's empty. Go.
+

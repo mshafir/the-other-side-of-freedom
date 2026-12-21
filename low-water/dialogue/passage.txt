@@ -1,0 +1,90 @@
+# The scow. The crew, woman and this particular watchman are inventions.
+# Ben's yarn paraphrases Livingston’s September 1778 account of Thomas Crowell.
+slipCall|passage|Mind the plank. One at a time, please.
+slipHaul|passage|Take a turn round that post. The tide's still running out.
+slipAway|passage|Poles out! Down together now!
+slipEasy|passage|Easy with that horse! Let him look where he's going.
+slipGirl|drover|Go on, boy. She's just a big box, that's all.
+slipGirl2|drover|There you are. I won't tell anybody.
+slipHay|drover|He's got no trouble with the boat. He hates that little bit of water in between.
+slipHay2|king|I don't blame him. I'm looking at the same gap.
+slipHay3|drover|I'll go ahead of him. Once he sees me do it, he'll follow.
+slipHoof|drover|Don't come up behind him like that. You'll lose your teeth.
+slipLand|drover|Thanks for making room for him.
+slipCross|sentinel|How far are you going?
+slipCross2|king|How far will you let me go?
+slipCross3|sentinel|That's the first time anybody's asked me that.
+slipCross4|sentinel|Go right out to the end and back if you like. Stay off the ferry.
+slipWhy|king|Do you know every man you're supposed to keep here?
+slipWhy2|sentinel|No.
+slipWhy3|king|Do you know me?
+slipWhy4|sentinel|King. Taken in a pilot boat.
+slipWhy5|sentinel|You can go and ask the other fellow if you like.
+slipWet|sentinel|Come out of there. Don't think I won't get my feet wet.
+slipWait|sentinel|I said the wharf. You leave the boat alone.
+slipStill|sentinel|No one across. Not till there's water under her.
+slipWork|sentinel|You're working the ropes? Fine. Keep your feet on the wharf.
+slipBread|sentinel|You're the one who brought the food to the jail. Did they let him have any?
+slipBread2|king|Some of it.
+slipGate|sentinel|If you've got business across the river, take it up with my captain.
+slipDark|sentinel|Somebody else has the night watch. Ask him yourself when he gets here.
+slipPaper|passage|Look at that. First thing you see when the tide goes out.
+slipPaper2|king|The stones?
+slipPaper3|passage|That's how they got Captain Crowell. A few years back.
+slipPaper4|passage|He was allowed up here from New York, under a flag of truce. Had to promise he wouldn't take any food back with him.
+slipPaper5|king|Did he?
+slipPaper6|passage|Nine barrels of flour and three little kegs of butter.
+slipSugar|king|How'd they find him?
+slipSugar2|passage|Four men waiting in the reeds. Saw him take it aboard.
+slipSugar3|passage|He tied his papers to a stone. Threw the whole thing over the side.
+slipSugar4|king|And when the water went out?
+slipSugar5|passage|There were the papers. Showed he'd brought sugar to trade for the flour.
+slipSugar6|king|Were you one of the four?
+slipSugar7|passage|I can't sit still that long.
+slipStory|passage|You want the rest of that story?
+slipFeet|passage|We used to lose a shoe a week to that mud. Always the left one.
+slipPoles|passage|You push against the bottom. You'd think it was solid, wouldn't you?
+slipPoles2|passage|When the pole goes straight down, let go. Took me two trips over the side to learn that.
+slipFares|passage|I'd get out of the way now. That horse is coming down.
+slipLate|passage|Her belly's on the bottom. We'll be here a while.
+slipPlease|alice|Can you tell if that boat is going out again?
+slipThere|king|Are you going far?
+slipThere2|alice|Elizabeth Town. If they'll let me through there, New York.
+slipThere3|king|My wife's there.
+slipThere4|alice|My son's there.
+slipWord|king|If you get through, can you take a few words for me?
+slipWord2|alice|I'm not carrying a letter.
+slipWord3|king|You wouldn't have to write it down.
+slipWord4|alice|You know what happens when they stop you? They ask you who sent you, and what he looked like.
+slipWord5|king|I didn't think.
+slipWord6|alice|Well, I did. I told them everything, last time.
+slipName|alice|Just tell me your wife's first name.
+slipName2|king|Violet.
+slipName3|alice|Violet. Well, there's a name I can remember.
+slipName4|alice|I can't promise you anything.
+slipMute|alice|I didn't hear you. Neither did he, I hope.
+slipNear|alice|He's looking over here. Would you mind standing on the other side?
+slipAgain|alice|They wouldn't even let me get on the road.
+slipAgain2|king|How far did you get?
+slipAgain3|alice|You see that house over there?
+slipAgain4|alice|I walked right back onto the same boat.
+slipStillHere|alice|I've been back at the inn two nights. This morning they put my things in the hall.
+slipDoubt|alice|I keep thinking of all the good answers I should have given him.
+slipDoubt2|king|You can try them on me.
+slipDoubt3|alice|You don't ask questions the way he does.
+slipSon|alice|He's seventeen. My son. If you see him, tell him I'm all right.
+slipSon2|king|What's his name?
+slipSon3|alice|I almost said it. And then I saw that fellow behind you.
+slipFace|alice|Thank you. Keep your voice down.
+slipWhat|alice|What's he want now?
+slipStay|alice|If you see me at the ferry again, tell me to go home.
+daylight|king|Half the town can see me from here.
+slipLift|sentinel|Back off the plank.
+slipRope|sentinel|As far as that rope, King. You heard me.
+slipPast|alice|I'll get across next time. I'm sure of it.
+slipKing|king|He knew my name.
+slipKing2|alice|They always know more than you think.
+slipRum|passage|A man's hat came by twice today. I expect he's looking for it.
+slipPenny|passage|You want to see what the river brings up? Look by the posts.
+slipStraight|sentinel|Stay around as long as you like. I can see you better from here.
+slipApple|drover|Keep your fingers flat. He's got a big mouth, this one.

@@ -1,0 +1,21 @@
+# The driver, the cooper, and the packet
+freightAsk|teamster|You might settle a bet. Can a man fit all that on one boat and keep his feet dry?
+freightKing|king|Depends. Are you the man?
+freightBet|teamster|My brother made the barrels. He wants paying twice for the trip. Says there's no other way.
+freightModel|teamster|I made him a little model. It's in the storehouse behind the cranes. See if you can make those numbers come out even.
+freightRule|teamster|Swap the loads around. Same weight on both sides. Then put as much on one end as the other.
+freightTip|teamster|If the two end barrels match what you've got in the middle, she'll sit flat.
+freightMeet|teamster|Here he comes. Go tell him you've worked it out.
+freightDoubt|coop|My brother make you do that? He left you the good load. Try balancing eight all different weights.
+freightDef|coop|Don't forget, the ones on the ends pull three times as hard as the middle ones.
+freightDeal|coop|All right, I'll pay him. If you can run the load to the long wharf without losing it first.
+freightBoat|coop|Boat's by the big dock. Aim for the gap in each pair of flags. You'll have to pull against the tide.
+freightCare|teamster|Watch the sloop. And mind you don't catch the end of the wharf with an oar.
+freightRope|teamster|Steady. Those lines on the other side of the flags are for the nets.
+freightCatch|king|Caught the line. I'll have to back off.
+freightBell|king|Past the ferry. Just a little more.
+freightThrough|hand|You come from the big wharf? He said you couldn't do it in one trip.
+freightPay|king|He's going to have to pay his brother.
+freightEnd|hand|That man's had a new reason every week since April. Here. Set your oars a little wider. Less drift.
+freightEnd2|teamster|My brother says you cheated. He's paid me, though.
+freightLoot|coop|There's milk, flour, a whole set of new plates. If they put one more thing in here, I'm getting out.

@@ -1,0 +1,23 @@
+# The animals Boston meets in town and their habits are invented.
+# Letting the dog come to a still hand is practice for the road.
+curWait|king|No, no. Take your time.
+curStart|king|My fault. I came up too quick.
+curHere|king|Come on, then. See what you make of me.
+curEase|king|There you are. Right there, behind the ear.
+curOther|king|Oh, the other one too?
+curTag|king|Brass, is it? Somebody paid good money for that.
+curRope|king|Little bit of rope. Been to see the sailmaker?
+curLap|king|My hand's clean now. Thank you.
+curHoof|groom|He won't go near a horse. Look where he spends the day.
+curNick|groom|Chip! Let the man be.
+curWood|king|Where'd you get that?
+curWheel|groom|I've got the rest of it on the cart. He chewed it clean off.
+curDrop|king|All right, I'll throw it. You've got to let go first.
+curGo|king|Go on. Get it!
+curFooled|king|Oh, you saw me do that.
+curAgain|king|You're going to wear this arm out.
+curReturn|king|Oh, I remember you. How's that ear?
+curRiver|king|Can't take you with me. Back you go.
+curNo|king|I wouldn't go there either.
+curDock|sail|He’ll have your lunch out of your pocket. Ask me how I know.
+curFood|king|Well, you're out of luck with me.

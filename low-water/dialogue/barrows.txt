@@ -1,0 +1,39 @@
+# Routes and remarks for the working barrows. The baskets on the
+# barrows that supply the market can be lifted out by two people.
+trayOak|yeoman|Hold on a moment. I can't turn with you there.
+trayDust|yeoman|Keep your eye on the ends. They stick out a bit.
+trayCurls|yeoman|The man at the shop says I can have his scraps if I take the shavings too.
+trayCurls2|yeoman|Well, I get paid for the shavings.
+trayLight|yeoman|Run a little string through the curls. Best thing there is for lighting a fire.
+trayGame|yeoman|That dog will pick one piece out of a load, and stand there looking at you until you throw it.
+trayHarm|yeoman|They sent me back with it. Nobody wants a room full of shavings after that fire.
+trayDry|yeoman|I've got dry wood down at the bottom. I hope.
+trayAway|buyer|Could you stand back a little?
+traySide|buyer|I don't want mud all over those.
+trayGreens|buyer|If you're buying anything, go to market before the sun gets on those greens.
+trayGreens2|buyer|By dinner I'll have to be standing there with a pail, splashing them.
+trayBasket|buyer|Oh, I leave the basket with her. See, the whole thing lifts out.
+trayBrown|buyer|I stepped out for a bucket of water and came back to half the town passing it down the street.
+trayWeighing|buyer|All that fuss over the weights. Has anybody thought to check the scales?
+trayCarrot|buyer|You could go all the way down this street planting things with the point of that stick.
+trayCrack|teamster|Mind the wheel.
+traySack|teamster|You can have the handles if you like. Just till we get up the hill.
+trayFine|teamster|That flour's been through the cloth twice. It should be white as your shirt.
+trayFine2|teamster|Whiter, I hope.
+trayBread|teamster|My wife buys the brown. If I bring her white flour she sells it.
+trayGrist|teamster|The miller told me you got his wheel going. You could've waited till Monday.
+trayHelp|teamster|All right. Right there will do.
+trayNew|needle|Careful, that's clean washing.
+traySlow|needle|If I run into you, you'll be lucky. It's the girl who washed all this you want to worry about.
+trayMend|needle|Last time I took this out, a sleeve got into the wheel.
+trayMend2|needle|Tore it right out of the shirt. Buttons and all.
+trayRinse|needle|You worked with Martha, didn't you? My arms were sore for a week after my first day.
+trayGrin|needle|There's a blue coat in here. Every pocket full of cherry stones.
+trayLid|needle|Here comes the rain again.
+trayRam|cart|A little room there.
+trayRope|cart|Care to guess what all that rope weighs when it's wet?
+trayRope2|cart|I told him we ought to sell it to that fellow by the pound.
+trayFlax|cart|From the Landing, all this. I'm taking it down to the boats.
+trayName|cart|You used to have to climb over all the barrels on that wharf. Sol's got most of them out of the way.
+trayRig|cart|You came back with both your hands. I see Kitty took it easy on you.
+trayHail|cart|I can't see past that horse.

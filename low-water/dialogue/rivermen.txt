@@ -1,0 +1,24 @@
+# By hand, from the wharf
+fishDebt|fish|A boy comes by here every morning. Says the ferryman's got nothing to eat. I've seen them eat, the pair of them.
+fishThing|king|And you put one aside for him anyway?
+fishBoy|fish|I'd save him three if I had any to spare. You know how to throw a hand line?
+fishTake|fish|Use my basket. End of this dock. There's two more, by the freight landing and the watch house.
+fishCast|fish|Find the ring on the water. Face it. Take up the line, then let it fly. Watch how much line pays out.
+fishHard|fish|Leave it till the cork goes right under. Then snatch it quick.
+fishPull|fish|When the fish runs, let the line out or she'll break it. Pull while she's resting.
+fishSlack|fish|There goes one. Keep a little tension on the line.
+fishHurry|fish|Too soon. Wait till that red cork disappears.
+fishNever|fish|She stripped the hook. Give it another cast.
+fishSet|fish|Ah! There. You've got her. Short pulls.
+fishRun|fish|Give her line!
+fishLine|fish|Remember the boy? Give them to the ferryman. See what he says.
+fishFirst|king|One white perch. Still moving.
+fishSecond|king|Look at the length of that eel.
+fishThird|king|Stripes all the way down to the tail. Heavy, too.
+fishFly|king|Just missed it.
+fishEmpty|king|Too far from the ripples. I'll bring the line in.
+fishHold|king|Come on. Come on.
+fishLand|ferry|All this for me? Tell that boy I'm his uncle and he can't keep taking advantage of people this way.
+fishKnowing|king|Pieter knows.
+fishSecret|ferry|Don't tell the boy that. Here, give me the hook. I can put a better handle on this for you.
+fishAte|fish|The boy brought some back for me this morning.

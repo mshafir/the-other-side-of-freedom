@@ -1,0 +1,200 @@
+{
+  "walker": {
+    "source": "764b181e9cfeae1fd8ccf46d94aec165722e560ff289af6e5be5f4e94fd1c782",
+    "luma": [
+      0.70515,
+      0.08503,
+      1,
+      1
+    ]
+  },
+  "hand": {
+    "source": "807eaaecd92e2d7c943b401b8f215eeaf32f1eeb1bf6bdedb2a0344537c32fa5",
+    "luma": [
+      0.30138,
+      0.0566,
+      0.13853,
+      1
+    ]
+  },
+  "farmer": {
+    "source": "648ad97ade43db882c6700bdbb7c6d32d06198cd432e314776addb95d762e39c",
+    "luma": [
+      0.07335,
+      0.04587,
+      1,
+      0.55281
+    ]
+  },
+  "carpenter": {
+    "source": "b73796234d44206093c708547ed792c7cfa94a2bfb3697bc6aebe2d6e3f9d8a4",
+    "luma": [
+      0.06782,
+      0.05065,
+      0.10586,
+      1
+    ]
+  },
+  "cooper": {
+    "source": "741d41ca1c473306195f8acc6a4b04c7da9f817dbc094e2b8f44554de235c223",
+    "luma": [
+      0.04613,
+      0.0334,
+      0.09873,
+      1
+    ]
+  },
+  "smith": {
+    "source": "5faf4dd81a46649e259ba5e1dfc363f2ea330c659e7d3334d1b699526496ef0e",
+    "luma": [
+      0.55148,
+      0.03864,
+      0.05611,
+      1
+    ]
+  },
+  "gideon": {
+    "source": "89eafa73b5f2e9ddd453f8f4d5f810bacaaf723ce7b24568cbb8d5c3b4daa530",
+    "luma": [
+      0.03083,
+      0.07414,
+      0.06642,
+      0.05293
+    ]
+  },
+  "caleb": {
+    "source": "d4959f8f86d6c0e32d7c277cb827cf21eb484029dd8bfa85cf63a38835f0ba25",
+    "luma": [
+      0.06036,
+      0.05534,
+      1,
+      1
+    ]
+  },
+  "will": {
+    "source": "f16e41a48bb6f3defa994ff63a4ce483240951c27dae82f1f3ae08a1625b2611",
+    "luma": [
+      0.02889,
+      0.01184,
+      1,
+      1
+    ]
+  },
+  "rider": {
+    "source": "cfd52459c69f90cf3d08117aa1f335f23821878895789f20275d8df40fc5763c",
+    "luma": [
+      0.24068,
+      0.02922,
+      1,
+      0.13626
+    ]
+  },
+  "clerk": {
+    "source": "3a730323d2dd20ff7c9c595b3b80b36359e54af487d1ce2ba1b5a1d3ec082550",
+    "luma": [
+      0.04147,
+      0.09907,
+      0.46105,
+      1
+    ]
+  },
+  "miller": {
+    "source": "c9c7817cca2cc84b505e66aa78bd54f56592d3f59aed21dfaafc260da299a2c2",
+    "luma": [
+      0.04724,
+      0.05299,
+      1,
+      0.05955
+    ]
+  },
+  "micah": {
+    "source": "1ac6f7540c5ba80e2986d8392232daa43cc14561e8b9677aab26d01de493bbe3",
+    "luma": [
+      0.07156,
+      0.23487,
+      0.02608,
+      0.037
+    ]
+  },
+  "seam": {
+    "source": "51302fa9dec738b0a23c14d8d98beda6348daed2e66411ca65c62b7449c46eff",
+    "luma": [
+      0.08327,
+      0.06497,
+      0.22169,
+      0.60769
+    ]
+  },
+  "inn": {
+    "source": "d44e8ce35f162124e6f8aed40324cc94f704654522ba4f4688288cd79e2c1acd",
+    "luma": [
+      0.03637,
+      0.02899,
+      0.05109,
+      1
+    ]
+  },
+  "market": {
+    "source": "28a674c7a123fbd91cde715c7fadbec26b8c6ab6599e67576134672f9ea5dc10",
+    "luma": [
+      0.06811,
+      0.05506,
+      0.11624,
+      1
+    ]
+  },
+  "laundry": {
+    "source": "e2740d70abaebc2ba3d1e1c2fffb2063fced8009df936f52361d012909ffd7c2",
+    "luma": [
+      0.06966,
+      0.07366,
+      0.36658,
+      1
+    ]
+  },
+  "shepherd": {
+    "source": "df76814b1f0aa7794e0e6be057089ffa26cff1cc894dd96cc008731e06e3a48a",
+    "luma": [
+      0.03561,
+      0.06939,
+      0.15217,
+      1
+    ]
+  },
+  "judith": {
+    "source": "b7866bd8e5170dc4d9324a32c0c641088bd270b2b8e184e82442a27faacae926",
+    "luma": [
+      0.0384,
+      0.03391,
+      0.1837,
+      0.48284
+    ]
+  },
+  "maggie": {
+    "source": "702b09dd34df0b19693ef4e2c37698ecc0d7367fe8f895288e027de8be9db868",
+    "luma": [
+      0.27356,
+      0.05291,
+      0.03017,
+      1
+    ]
+  },
+  "kitty": {
+    "source": "48270b79715da1df770b465b6377d2683d8f255a2be490b30efe1853e28feef3",
+    "luma": [
+      0.08919,
+      0.27673,
+      0.49961,
+      0.11071
+    ]
+  },
+  "dyer": {
+    "source": "b307fa0a8c19f3c524519c014cebea91b4eee5160ff366afe85b4a021c1eb1cf",
+    "luma": [
+      0.46335,
+      0.05051,
+      0.12337,
+      0.13924
+    ]
+  }
+}

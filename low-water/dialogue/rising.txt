@@ -1,0 +1,69 @@
+# At the exposed frame
+offMind|cilla|Hey! Look up!
+offHigh|jasper|Easy, now. It's hanging on by one hinge.
+offHigh2|cilla|It was on two this morning.
+offHi|jasper|You ever been up in a house with no floor?
+offJoin|king|I was a carpenter.
+offJoin2|jasper|Well, I wasn't. I got out as far as that first beam.
+offJoin3|jasper|You get that shutter down, I'll take the iron off your hands.
+offWant|cilla|And I want the rest of it.
+offWho|king|Whose house is this?
+offWho2|cilla|Oh, he lives out on the Post Road now. He'll let us take what's loose.
+offWho3|jasper|And there isn't much left that isn't.
+offWhy|king|What are you going to do with half a shutter?
+offWhy2|cilla|Put your head on the pillow in that little red house.
+offWhy3|cilla|Go on. You'll know in a minute.
+offWet|cilla|Look at that. One good rain and my blankets are soaked through.
+offHis|king|I could knock it off and let it fall.
+offHis2|jasper|Sure. Those hinges have seen worse.
+offHis3|cilla|That board's no good to me in pieces, Jasper.
+offHow|jasper|Go in through the front. I got a sling on the stairs.
+offHow2|jasper|There's a little crank under there. Keep turning till the steps sit down in the notches.
+offStuck|cilla|On the other side of the house, by the broken stairs. See the rope?
+offHour|jasper|I'm supposed to be back in the yard. You going up?
+offHour2|king|How much can you get for two old hinges?
+offHour3|jasper|A whole evening.
+offHour4|cilla|He's got a fiddle. I'm waiting to hear it.
+offHair|jasper|Broke my top string. A fellow sold me one on credit. I owe him two hinges.
+offHair2|jasper|If I can't do it, I can go turn his grindstone for him tonight.
+offHair3|cilla|You promised me a dance.
+# A week's wages
+offWages|king|They pay you in things like that? Old nails?
+offWages2|jasper|Usually they pay the man who owns me. This one's mine.
+offWages3|jasper|Know what I made in the army?
+offWages4|king|Whose army?
+offWages5|jasper|Congress. Seven dollars a day. Digging ditches in the rain.
+offWages6|jasper|I remember thinking, a week at that and I'll be a rich man.
+offWages7|king|Did you get any of it?
+offWages8|jasper|I got to hear him count it.
+offWages9|king|I worked four months in New York. Never saw a penny.
+offWages10|jasper|And here you are helping us for nothing.
+offWages11|king|I was told there'd be music.
+offHinges|jasper|I only need the pair. Even if the nails are bent.
+offLink|cilla|His hand goes like that at supper. Moving on the table, like he's playing.
+offShare|cilla|I've paid to hear men play who weren't half as good.
+offShot|cilla|Better go easy. Nobody down here wants another hole in this house.
+offStart|jasper|All right. Put a little weight on the first one.
+offFit|cilla|Hear that? He's got the stairs in.
+offHalf|king|There. The catch holds.
+offTurn|king|That ought to take me.
+offAcross|jasper|See that light board? It's long enough to get you halfway across.
+offAcross2|king|Then I pick it up behind me.
+offSet|king|If I lay it straight, it'll reach the middle beam.
+offSit|king|I can't lift it with my foot on it.
+offSide|king|There's nowhere to put the end. Might try the other side.
+offCrawl|jasper|Get down low. Easier on your knees!
+offEasy|cilla|Careful. Watch that other end.
+offLost|jasper|Grab the edge!
+offGrip|cilla|Stay there, take your time.
+offGround|jasper|Are you hurt?
+offGround2|king|No. Gimme a minute.
+offReset|jasper|You're going to need that plank back. Pull the cord underneath it.
+offLook|jasper|Over by the chimney. There's a bit of floor left.
+offAsleep|cilla|How's the view up there?
+offBlue|king|Cilla, I see your shutter. You'd better step back.
+offStep|cilla|You can let the rope ladder down. Save yourself the climb back.
+offRain|jasper|Leave it till the rain passes if you like. That beam's going to be slick.
+offRust|jasper|You can hear it clear across the river.
+offDrag|king|Stuck fast. I'll try this side.
+

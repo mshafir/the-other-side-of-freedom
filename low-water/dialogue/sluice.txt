@@ -1,0 +1,20 @@
+# A hook at the mill, and a different reunion if Boston has helped Pieter.
+rackLook|miller|Try the hook. It's lying along the side, there.
+rackHand|miller|That's the one. Get the bend of the hook under it.
+rackFirst|king|Hook's too short.
+rackClimb|miller|Climb a step higher.
+rackBorrow|miller|Where'd you get that good hook?
+rackFerry|king|From the ferryman.
+rackRecognize|miller|That's my hook!
+rackTurn|king|Then you know it works.
+rackReturn|miller|He's still got my best line.
+rackKeep|king|He asked me to keep it.
+rackWord|miller|Well, you keep it. I know where to find you.
+rackEasy|king|That one came right out.
+rackDrop|king|Watch your head.
+rackBoth|miller|I'll hold the gate. You keep going.
+rackWatch|king|I'm running out of room up here.
+rackAnswer|miller|You've got more room up there than I have down here.
+rackLate|miller|I should have put it up higher to begin with.
+rackLittle|miller|Try closer to the end where it's free.
+rackCatch|king|I can see it moving now.

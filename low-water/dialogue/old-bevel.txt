@@ -1,0 +1,131 @@
+# Ralph, his chest and a tool found in a roll of canvas. Dramatic inventions.
+ruleVoice|ralph|You wouldn't have three quarters of an inch of wood on you, would you?
+ruleLook|king|Is it the same three quarters you're missing on the other one?
+ruleCount|ralph|Oh, you saw that.
+ruleTry|ralph|First one I cut was short. So I was very careful with the second.
+ruleLook2|king|What are you measuring with?
+ruleWrapped|ralph|Under the bit of paper there.
+ruleStrip|king|You saving this?
+ruleSeed|ralph|Look at the end of the sheet. The bit about flaxseed. I promised to keep it for Peggy.
+rulePeg|king|Woman up the road with all that flax?
+rulePeg2|ralph|She swears they once offered her three dollars for a bushel.
+rulePeg3|king|There's the offer, all right. For last year's growth.
+ruleBack|ralph|That was the spring of seventy nine. See the bit on the other end?
+ruleHorse|king|Sixteen dollars for a horse?
+ruleHorse2|ralph|For a visit from a horse.
+ruleSell|king|Speedwell. Betsy. Something about a sale?
+ruleBuy|ralph|I was there. Thought I'd buy a whole schooner.
+ruleDream|king|And did you?
+ruleLord|ralph|I've got one of her buckets.
+ruleChange|king|A man could be gone for years. His bucket's still going up and down the river.
+ruleWord|ralph|There's a word there that always made me laugh.
+ruleDress|ralph|Apparel. You see that? What do you suppose that means?
+ruleShirt|king|Your shirt. Your coat.
+ruleSail|ralph|Think of a boat getting dressed. They mean her sails.
+rulePocket|king|What happens to the coat?
+ruleCourt|ralph|Well, it ought to go with the man. I wouldn't bet on it.
+ruleSaw|ralph|There's my rule. Turn the brass end out.
+ruleMend|king|You see those two pins?
+ruleMeasure|ralph|There's a good English foot between them. My father set those in.
+ruleOpen|king|Hold the wood still. I'll swing the blade round.
+rulePoint|ralph|Bring that left end up against the pin. As far as it goes.
+ruleOther|ralph|A little more to your left.
+ruleNeed|king|The thing says twelve. Look how much room I've got left.
+rulePin|ralph|Well, the right hand pin might've moved.
+ruleSquare|king|Look at the inch marks. Start on the left and work across.
+ruleCheck|ralph|First one's right.
+ruleCheck2|king|Near enough. What about the sixth?
+ruleSix|ralph|That far out already?
+ruleFoot|king|Every inch on here is a little short. About a sixteenth.
+ruleCross|ralph|Somebody's gone to a deal of trouble to cheat me.
+ruleStrange|king|Could be a good honest foot somewhere.
+ruleDrop|ralph|There. Throw it in the river.
+ruleWait|king|Wait a minute. Who's this at the end?
+ruleMark|ralph|W. H. Does that mean anything to you?
+ruleSource|king|No. How did you come by it?
+ruleStory|ralph|Turned up in some old sailcloth I bought. I rolled it out on the grass and there it was.
+ruleBoat|king|The schooner in the paper?
+ruleCloth|ralph|No, this was just lately. I couldn't tell you the name of the boat.
+ruleDay|king|I came in on a boat with a piece of sack tied in the sail.
+ruleScrap|ralph|No patches on the piece I got. I'd have taken it back.
+ruleWaste|king|I'd give a lot to have a tool like this.
+ruleBad|ralph|Even with the inches?
+ruleGood|king|See that slant on the right, inside your chest? I can copy that.
+ruleTool|ralph|You mean you'd use it as a bevel?
+ruleLift|king|Lay it against that corner. Let me turn it till the brass lies flat.
+ruleGap|ralph|I see light between them.
+ruleAgainst|ralph|Now you've got it. Hold it there.
+ruleLock|king|I'll keep my thumb on the joint. Give me a longer piece of wood.
+ruleHere|ralph|Here you are. You still want a foot.
+ruleClose|king|Let's use those pins of yours.
+ruleCloser|ralph|Lay the new piece between the pins. Mind the left end.
+ruleOld|king|Now, see where the old one comes up short?
+ruleShort|ralph|I can't bear to look.
+ruleLine|king|Let me run the point along the brass.
+ruleForward|ralph|Press down. Come back towards you.
+ruleRun|king|There's your mark. Cut along that.
+ruleIn|ralph|Let's see it in the chest.
+ruleLast|king|Push it in. That end there, under your thumb.
+ruleWell|ralph|Would you look at that. I'll never get it out again.
+ruleWhat|king|That's the idea.
+ruleWho|ralph|Look, if you want the little bevel, it's yours.
+ruleHave|king|What if he comes looking for it?
+ruleKnow|ralph|Well, he's had plenty of time.
+ruleWhere|king|Took me a while to get down here. And I can walk around town.
+ruleGuard|ralph|You think he's locked up somewhere?
+ruleOar|king|The man that took us let me help with an oar. He still handed me over when we got here.
+ruleFriend|king|I had a man stand up for me at the landing. And they still kept me here.
+ruleCapture|king|When they brought me here, they wrote my name down. Wouldn't put down I was free.
+ruleIdea|ralph|I could put a notice up. Found, one folding rule. Marked with those two letters.
+ruleInitial|king|Leave the letters off and see who knows them.
+ruleChoice|ralph|Or put them up where his friends might see. He'd have to tell me what's wrong with it.
+ruleRub|ralph|Rub them on the paper if you like. Otherwise just hang it up.
+rulePress|king|You got a bit of charcoal?
+ruleSmut|ralph|There. Easy on it, I've just washed my hands.
+ruleTell|king|Now he can see it from the road.
+ruleFold|king|I'll keep those to myself.
+ruleCover|ralph|Here's a nail. Put it up on the post.
+ruleDone|ralph|Well, if he comes down here, I'm going to get him to take a look at this chest.
+ruleOdd|king|Ask him what he calls a foot, will you?
+ruleReopen|ralph|Come on back to the chest. I'm where you left me.
+ruleLater|ralph|I had a man in here this morning. Told me his name was William Henry.
+ruleAsk|king|What did he say about the inches?
+ruleAsk2|ralph|He said he was only five foot four, and what was that to me?
+ruleAgain|king|You'll be seeing a good many men with those initials.
+ruleSecret|ralph|I got a man in here this morning who knew both the letters.
+ruleTrick|king|How did he know?
+ruleProof|ralph|Said it was his father's. I told him we liked the extra length.
+ruleCare|king|What did he say to that?
+ruleNo|ralph|He said he liked it too. I've still got the rule.
+ruleGrin|ralph|Here, come take another look at those inches.
+ruleSkilled|king|If I can ever get my own tools together.
+rulePeggy|ralph|If you go up the river, there's a woman with a red strip of cloth on a stick. That's Peggy.
+ruleSide|ralph|It folds right up, see? Fits in the pocket of a coat.
+ruleFold2|king|The coat you wouldn't bet on.
+ruleSmall|ralph|There. Precisely.
+ruleBig|ralph|Go on. Open it all the way.
+rulePins2|king|Just the wood itself. Right up to the left hand pin.
+ruleBlock|ralph|Pull that short board out of the chest. I'll lay it away.
+rulePoint2|king|I need to see the other side.
+ruleGlass|ralph|Have you looked along the brass?
+ruleAgain2|ralph|Another one a little short. I'll get you some more wood.
+ruleOver|ralph|Push it back a little, it's sticking out this side.
+ruleStraight|king|From the top of the mark, straight down.
+rulePalm|king|All the way in, at both ends.
+ruleShow|ralph|Is that where you want it? Hold still, I'll drive it in.
+ruleRead|ralph|Just that bit about the tool. No need to tell him how we found it.
+ruleRub2|king|Rub it across the wood and see what comes through.
+ruleHappened|ralph|You want to hear what happened with that rule?
+ruleName|king|Did you ever find the man?
+ruleMaybe|ralph|Ask me in the morning.
+rulePaper|ralph|A little further. You'll have it.
+ruleOldPaper|king|Do you want that paper back?
+ruleLock2|ralph|Your blade's moved. Bring it back to the corner.
+ruleDip|king|If I take a shaving off this side, it ought to slide in.
+rulePaper2|ralph|Turn it over. There's something stamped on the end.
+ruleGrey|ralph|She's on a white post beside my bench. There, from the road you can just see it.
+rulePlank|ralph|Here, I've laid the piece down for you.
+ruleOne|ralph|We can do the other side of the tray tomorrow.
+ruleKnock|ralph|Just give it a little tap.
+ruleWhere2|king|You know where I'd look for him? I'd start at the jail.
+ruleGone|ralph|I did. They've taken a lot of those men on up the road.

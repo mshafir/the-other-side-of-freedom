@@ -1,0 +1,36 @@
+# Original dramatic responses to small actions, and to a return visit.
+# The mark on Maggie's jar and its eventual use.
+clayThumb|apprentice|Mind the base. There's a thumbprint in it already.
+clayPrint|king|That's mine.
+clayBottom|apprentice|I know. I left it.
+clayHandle|apprentice|It's still wet. You can turn the board if you want a look.
+clayRoll|apprentice|I've seen men take all day over a line that long.
+clayDab|apprentice|Oh, I liked that one.
+clayAgain|apprentice|Leave me a bit of blue for tomorrow.
+clayStamp|king|There's the mark I put on it.
+jarElias|farmer|I had a boy come in this morning. First thing he does, puts it on the edge of the table.
+jarNerve|king|I can see you moved it.
+jarElias2|farmer|I made him move it. I didn't dare touch it.
+jarBaker|bread|Lift that lid and you're sleeping out with the pigs.
+jarExcuse|king|I'm only looking at the blue.
+jarPickles|bread|Well, look from this side. I put your good bit at the front.
+jarBoy|farmer|Still in one piece. You can tell her.
+jarSmell|bread|Can you smell it from there?
+jarSalt|king|What, the bread?
+jarSecret|bread|Oh, good.
+# Signals and smaller choices.
+echoShort|bell|I could manage that much with one hand.
+echoLong|bell|Would you mind if I kept that one?
+echoHeld|bell|You're going to wear that one out.
+echoAtDoor|bell|I can hear you just fine from here.
+jugLeft|herb|Now there's a pint in the middle one.
+jugRestart|herb|You know, I got that far myself.
+jugEmpty|herb|I keep doing that. Lifting the empty one.
+rimAgain|cart|Your cut's right where you left it.
+rimNail|cart|Just leave the pin where it is.
+scaleSpill|dealer|Go easy. You're stretching my string.
+breadBack|bread|You got flour all the way up to your elbows.
+breadSeen|king|Got it in my shoes, too.
+breadPinch|bread|You can put one more in while that one's going.
+ironHold|forge|That's it. Let go of the handles now.
+ironWater|forge|All right. Give it a minute. We'll get the heat back up.

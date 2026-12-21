@@ -1,0 +1,46 @@
+# Fictional witnesses and a check on the daylight shore. The sightings
+# King remembers, and his observation that people waded, are the anchor.
+fordSunday|king|Sunday. Jonas said he'd meet me at the forked tree.
+fordHands|king|His shoes. He means to go all the way across?
+fordJoke|hand|He'd drown before he'd get those shoes wet.
+fordWatch|hand|See his heel? When he does that, the sand's run out. Watch where he turns.
+fordPlain|hand|If you're trying to see where the bottom goes, look at the rocks behind him.
+fordFirst|king|Out to the right. Then back this way.
+fordBoat|hand|Boston, get down. Here comes the watch.
+fordBoat2|hand|Or look at me. I don't want them seeing where you're looking.
+fordBusy|hand|Go on, give me a hand with this knot.
+fordAsk|watch|Jonas! Where'd you get the help?
+fordHelp|hand|Same place you got that boat. Nobody was using him.
+fordPass|watch|He's welcome to the boat, too. I'm about done for today.
+fordCall|watch|You there, by the tree. What are you looking at?
+fordLie|hand|He's looking for the ferry. I said it was the big one, high and dry.
+fordCall2|watch|Get him off the bank. We'll be coming back this way.
+fordDown|hand|You can stand up now.
+fordGone|hand|They've gone by. Look to your left.
+fordMiddle|king|He turned again. Right by those rocks.
+fordCut|hand|Now he cuts across the current. There's a hole straight ahead.
+fordWrong|hand|I said my brother. In the river, there.
+fordTurn|king|He's out past the snag. I can just make him out.
+fordBack|king|I can hear their oars again.
+fordAgain|watch|I asked you once. Come away from the edge.
+fordDaylight|hand|He'll go straight from there. See the gap between those trees?
+fordSpy|king|He'd have to get past them in the dark.
+fordNo|hand|Boston. I didn't show you this so you could try it at night.
+fordWaiter|hand|If you've lost him, he's standing still. See where the water's breaking?
+fordAll|hand|I owe you for those casks. That doesn't mean I owe you my brother.
+fordEnd|king|I won't say I saw him.
+fordLine|hand|You got a good eye. He's about level with those two rocks.
+fordCold|king|I'd like to know what he does in winter.
+fordWinter|hand|You'd have to ask his wife. She brought the poor fool across in a rowboat once.
+fordHail|watch|You on the bank. Keep your eyes on the road.
+fordWet|king|I know that voice. They were watching the spot this afternoon.
+fordWade|king|Left of the little rock. Then out toward the houses.
+fordMend|king|He's out there every Sunday?
+fordVisit|hand|Every chance he gets. His wife lives over there.
+fordBorrow|king|That must take some getting used to.
+fordReason|hand|More years apart than they've had together, I know that.
+fordQuiet|hand|See those men? They've got no need to ask what he's doing over there.
+fordTied|king|I can't look at the river here without somebody thinking I'm going to cross it.
+fordSame|hand|Well. Are you?
+fordName|king|What do I tell them if they ask his name?
+fordTell|hand|You don't know it. Keep it that way.

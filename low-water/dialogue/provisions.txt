@@ -1,0 +1,15 @@
+seaTip|cox|Soak it a little. Here, in the cup.
+seaDry|cox|Mind your teeth.
+seaBite|king|I thought that was my tooth.
+seaSip|cox|Easy. It's all yours.
+seaSalt|king|I can taste the salt on my fingers.
+seaTide|cox|Goes down easier that way, doesn't it?
+seaFirst|mate|Boston, there's another one under your hand.
+seaHere|king|I see it. That's yours.
+seaCold|mate|Are you keeping that one for me?
+seaCold2|king|You'll have to be quick.
+seaCover|mate|Will that hold?
+seaCover2|king|Better than it did the flour.
+seaPoint|mate|A bit further back. At your elbow.
+seaBox|mate|Go on, then. Shake it out.
+seaCover3|mate|You got a good knot in that one.

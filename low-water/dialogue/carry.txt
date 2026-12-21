@@ -1,0 +1,17 @@
+# Daytime preparations that change the escape or bring news.
+postSay|keeper|Daniel said you drove his mare like a gentleman. That makes one of you.
+postAsk2|keeper|If you meet a watchman out there, tell him you’re seeing to the coach. He knows Daniel.
+postWord|king|Daniel asked me to look in on the mare. I’m just on my way back.
+postPass2|watch|That horse again? I’ve got a mind to send him the bill for my time. Go on.
+breadRoad|king|Dry all the way through. I could eat another one just like it.
+breadFor|king|I wonder if he kept that other half for morning.
+marketPay|fruit|I had a woman walk all the way from the Landing to tell me I’d been short with her. She was right.
+marketMade|fruit|Save that piece for the road. It’ll be a while before you see another oven.
+thins|prisoner|Look sharp. Someone’s watching for you on the road.
+wire|laundry|I got the names to three sailors last night. One of them thought he knew Jack. I didn’t ask him how.
+wire2|teamster|I asked all the way down to the water. It turns out everybody knows a man named Jack.
+soap|laundry|You might want to pick that line up again. Somebody’s coming.
+pocketWho|king|He came right up and put his head in my hand.
+waited|rider|Daniel kept a place for me. I won’t leave my coat with anybody again.
+emptySeat|rider|I knew I’d miss the coach. I didn’t think I’d hear you pull the bell.
+

@@ -1,0 +1,34 @@
+# An invented shower. Joel's mother has promised to report on Joel's new shingle.
+tinNamed|hatty|Boston! Come over to my window. Quick!
+tinUnkind|hatty|You there, with my son. Come round here a second.
+tinEar|hatty|Do you hear anything?
+tinEar2|king|Rain.
+tinEar3|hatty|On the roof, yes. Now put your hand in that pan.
+tinTry|hatty|Go on. Feel the bottom.
+tinTouch|king|It's dry.
+tinSleep|hatty|I'll be able to sleep right through it. First time in a year.
+tinNudge|joel|All right, Ma. Can I have the pan back?
+tinBack|hatty|Oh, now you want it. You could have finished that roof last spring.
+tinMoon|hatty|Where are you going with that? Don't you fill it up again!
+tinShy|king|You can have it back. It's starting to come in out here too.
+tinNew|joel|Not a drop over the bed. She says I owe her a pie now.
+tinTin|hatty|There's a hole in that roof just big enough for the whole sky to get in.
+tinBowl|joel|I know, Ma. I'm working on it.
+tinPull|hatty|I had to put a pan there every night. Now I can make a pie.
+tinDamp|king|I hope you don't need this pan for anything today.
+tinSmile|hatty|Oh, I've got another one. That one's been under the bed for a year.
+roofStand|gaoler|A little closer. You're right where the water comes off the roof.
+roofKeys|watch|Right down the back of my neck.
+roofCotton|laundry|Well, that's settled it. In they come!
+roofHold|laundry|All the sheets are in. You can take your time.
+roofDrum|turner|That'll put an end to the dust for an hour or two.
+roofShop|dealer|It's only a shower. Room under here for you.
+roofPrint|clerk|Put that paper inside your coat, will you?
+roofOats|groom|Look at her. She'd sooner stand in the rain than come in with me.
+roofBuns|bread|You can come in, but leave your shoes at the door.
+roofGlass|herb|Pull those bunches back out of the wet.
+roofHead|rider|I'll be glad when I can see out from under this hat.
+roofCask|coop|Hear that? That's the sound I wanted. Leave the head off that barrel.
+roofLane|cart|Nobody runs in this. Takes half the road with him if he does.
+roofPost|king|I should have stayed under that porch.
+roofBird|king|Listen to that. The birds all start up again at once.

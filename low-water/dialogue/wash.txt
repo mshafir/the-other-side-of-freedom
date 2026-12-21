@@ -1,0 +1,47 @@
+# Fictional dispute over a day's washing. A market in clothing and cloth.
+waAsk|laundry|Don’t turn round. See the man out there in the drying yard?
+waWho|king|The one counting?
+waTwenty|laundry|I washed two dozen shirts. He says I brought back eighteen. He’s charging me for the other six.
+waPay|laundry|That puts me in debt to him. I’d have done better staying home.
+waInvitation|king|I can count.
+waYard|laundry|There are three baskets under cover in the yard east of here. Open them. Keep the sheets between you and him.
+waTouch|laundry|If he sees you, pull on a line. It’ll bring the washing down. Mind you keep your head low.
+waDistract|laundry|A stone against a post would turn his head, too.
+waLeave|agent|Yes? Did you want something?
+waClose|agent|Put it back, please. You’re wasting your time.
+waCaught|agent|Out of my yard. Go on. You can take the long way round.
+waListen|agent|Six to a bundle. Yes, I know how many there ought to be.
+waWait|agent|I’ll be down directly. I told you to bring it round the back.
+waStone|agent|Hold on. What’s that?
+waHere|agent|Come on out. I know you’re there.
+waCount|king|Six. There’s her mark. A little anchor.
+waTwo|king|Another six, the same.
+waThird|king|Eighteen. Martha, you’re six short.
+waHeard|agent|And the rest of it? Still at the boatyard?
+waCuts|laundry|His boy came by for a basket to put the scraps in. I told him he could take a torn shirt for a rag.
+waToo|king|How many did he take?
+waCuffs|laundry|He was gone by the time I came back. Look down at the boatyard. If you find a pile of rags, look for the cuffs.
+waCuffs2|laundry|I took up the sleeves on all six. I put a little anchor inside, and he doesn’t know it.
+waHome|king|I’ll need the cuffs. Six anchors.
+waHint|king|I could lift those corners up. There’s something underneath.
+waMove|king|No. Nothing on this one.
+waSix|king|That’s all six. What are they doing here?
+waBoy|caulk|Those for us? Set them over there. We’ve got seams to fill before morning.
+waAsk2|king|Who said you could take them?
+waSell|caulk|Take them? We paid his boy for that whole basket, every rag in it.
+waReceipt|caulk|You can take the cuffs. You’ll have to see the father about the money.
+waReturn|king|I could show him these first. I could take them straight to Martha.
+waOut|laundry|There it is. The little anchor. With the crooked point. I can’t thank you enough.
+waOut2|king|His boy sold them. They’re using good linen to plug holes.
+waNew|laundry|We’ll see if he likes my bill as well as I like his.
+waName|agent|Did you go down to the boatyard? I sent for that boy half an hour ago.
+waFound|king|Your boy sold six shirts for rags. I’ve got six cuffs to prove it.
+waPrivate|agent|Let me settle this. Here. See she gets every penny of it.
+waRight|king|I’m going to tell her where it came from.
+waPay2|laundry|And did he have anything to say to me? No, I didn’t think so.
+waPay3|laundry|I know what he’d have done if he thought it was my boy who’d taken them.
+waCover|laundry|These strips here are good and thick. You’ll get a month out of your boots if you wrap them up.
+waLater|laundry|Funny, I’m counting everything now. I counted the eggs at breakfast.
+waLater2|agent|No, I don’t have any more work today.
+waOpen|laundry|You’re welcome to use the copper. Watch the steam.
+waCloseShave|king|He nearly had me that time.

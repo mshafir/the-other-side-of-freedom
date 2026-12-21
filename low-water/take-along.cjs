@@ -1,0 +1,82 @@
+// Exercise actual menu, Download and file picker in an isolated browser
+// context. A kept moment, a practice run and a rejected import must not
+// change the journey the player can return to.
+const assert=require('node:assert/strict')
+const {readFile}=require('node:fs/promises')
+const {join}=require('node:path')
+module.exports=async function saves(p){
+ const click=id=>p.locator('#'+id).click({timeout:6200})
+ const capture=async name=>{
+   if(!process.env.SNAP_DIR)return
+   await p.screenshot({path:join(process.env.SNAP_DIR,name+'.jpg'),quality:91})
+ }
+ const simulate=arg=>p.evaluate(arg=>window.simulate(arg),arg)
+ const state=()=>p.evaluate(()=>window.checkedState())
+ const reload=async()=>{
+   await p.reload({timeout:100000})
+   await p.waitForFunction(()=>window.loaded())
+   await p.evaluate(()=>window.testSaves=true)
+ }
+ const entry=async contents=>{
+    await p.locator('#fromDisk').setInputFiles({name:'run.json',mimeType:'application/json',buffer:Buffer.from(contents)})
+ }
+ const stored=()=>p.evaluate(()=>localStorage.getItem('low-water.brun.2'))
+ const unchanged=async()=>assert.ok(await stored()===current,'Existing save changed')
+ await p.evaluate(()=>window.testSaves=true)
+ await click('go')
+ await simulate('openBox')
+ await p.keyboard.press('p')
+ await click('saves')
+ await click('keepCopy')
+ await capture('knownCopy')
+ assert.equal(await p.locator('#remove0').count(),1)
+ await click('keepCopy')
+ assert.equal(await p.locator('#remove1').count(),0)
+ const original=await stored(),first=await state()
+ const ready=p.waitForEvent('download',{timeout:4800})
+ await click('downloadRun')
+ const item=await ready
+ const bytes=await readFile(await item.path())
+ assert.deepEqual(JSON.parse(bytes).current,JSON.parse(original))
+ await reload()
+ await click('go')
+ await simulate('needle')
+ await p.keyboard.press('p')
+ const current=await stored()
+ assert.notEqual(current,original)
+ await reload()
+ await click('saves')
+ await capture('saveShelf')
+ for(let s of ['[]','{','{"lowWater":1}',bytes.toString().replace('"current":','"__proto__":{},"current":')]){
+    await entry(s)
+    await p.waitForFunction(()=>document.getElementById('savedNote')?.innerText.includes('could not be opened'),null,{timeout:2100})
+    await unchanged()
+    await click('closePage');await click('saves')
+ }
+ await entry(bytes)
+ await p.locator('#takeOver').waitFor({timeout:2700})
+ await capture('bringOver')
+ await click('tryCopy')
+ assert.equal((await state()).here,first.here)
+ await p.keyboard.press('p')
+ await unchanged()
+ await reload()
+ await click('saves')
+ await click('open0')
+ await click('closePage')
+ await unchanged()
+ await entry(bytes)
+ await click('takeOver')
+ const taken=await state()
+ assert.equal(taken.here,first.here)
+ assert.equal(taken.local,first.local)
+ await simulate('needle')
+ await p.keyboard.press('p')
+ await click('saves')
+ await click('remove0')
+ await click('cancelRemove')
+ await click('remove0')
+ await click('confirmRemove')
+ assert.equal(await p.locator('#remove0').count(),0)
+ assert.notEqual(await stored(),original)
+}

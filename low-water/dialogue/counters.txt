@@ -1,0 +1,77 @@
+# Market voices. All fictional. Prices are deliberately left open.
+wickSpool|chandler|Will you cut some cotton for me, Boston? Look there, on the end of my stall.
+wickHold|chandler|Hold on to the thread. Pull it level with my sample and let go. I'll cut it there.
+wickDouble|king|That's a long wick for a little candle.
+wickRod|chandler|I double it over a stick. Twist the two ends together. Do you see?
+wickA|chandler|That's right. Now cut one for the middle row.
+wickB|chandler|And the short ones. I keep those by the bed.
+wickShort|chandler|Too short. Throw it in the bag. I can use it for a lamp.
+wickLong|chandler|That's a bit long. I'll trim it. Mind that next one.
+wickTry|chandler|Follow the red thread.
+wickOil|chandler|Take some of those ends. There's a little tallow on them.
+wickSqueak|king|You heard our kitchen door from here?
+wickSecret|chandler|I can tell when you go in for supper.
+wickNext|chandler|Give the ends a rub on the bolt. You won't hear it move again.
+wickQuiet|king|There. That's better.
+wickVisit|chandler|You've a bit of cotton on your sleeve.
+wickCall|chandler|Short ones on the left. Run your hand along them. They're cold.
+wickFish|marketfish|How much for the end of a candle?
+wickBoth|chandler|If you think you're paying me in fish again, I haven't finished the last one.
+wickBoth2|marketfish|Well, don't eat it now!
+breadCall|breadstall|Come up where you can see them. I haven't dropped a single one today.
+breadTrade|breadstall|My aunt sent me down with the loaves. She's baking the next lot now.
+breadAsk|king|How's business?
+breadPenny|breadstall|Very good, if nobody asks for change. I don't have any.
+breadJail|breadstall|Aunt Hester said to tell you, tuck that loaf under your arm if you see anybody coming.
+breadJail2|breadstall|Will they let me in too, do you think? I've got a book he might like.
+breadNotice|breadstall|There's a paper on the door of the market house. Some of the words are awful small. Can you make them out?
+breadNo|king|I don't want to see that one again.
+breadSoft|breadstall|Oh. I'll leave it, then.
+breadTouch|breadstall|Press that one in the middle. Still springs back up. Feel it?
+rootsCall|roots|Mind where you're stepping. One of them went under there somewhere.
+rootsSee|roots|I wonder what that fellow's got on the soles of his feet. I saw him out walking before breakfast.
+rootsWho|king|Who?
+rootsRider|roots|The fellow waiting for the coach. I could have walked home by now.
+rootsChange|roots|That fellow with the coat. Did you wait for him in the end?
+rootsYes|king|I did. We got his coat back from the tailor.
+rootsNo|king|I left him behind.
+rootsAlone|roots|That's a lonely sound. Wheels going off down the road without you.
+rootsTouch|roots|The crooked ones go for less. They all look the same in a stew.
+fishCalls|marketfish|Ten more minutes and I'm taking this lot home!
+fishShop|marketfish|Yesterday I sold a woman one just about this size. Came back an hour later, wanted the head.
+fishAsked|king|What had you done with it?
+fishAnswer|marketfish|Sold it to her sister.
+fishCaught|marketfish|Pieter let you try his line? He'll be wanting that hook back.
+fishNow|marketfish|You want a fresh one? Try the far end of the wharves, downriver.
+fishTouch|marketfish|Go ahead. Lift the gill. You'll see red all the way up.
+westApple|windfalls|Small ones off the old stock. No use trying to sell them next to Dinah's.
+westChoice|windfalls|Took a walk past what used to be their orchard. I used to go up there after a good wind.
+westWhose|king|The place that lost the trees?
+westTree|windfalls|Mmm. He'd let me have whatever I could pick up off the ground.
+westTold|windfalls|My daughter wants to know what the blossoms looked like up there. Doesn't remember.
+westTouch|windfalls|Rub it on your sleeve. Look at that shine.
+westFish|landingfish|You were on that pilot boat? Did you see anything of the others?
+westGone|king|I don't know where they took them.
+westWait|landingfish|You'd think a man that went to sea with you would know where to look for you.
+westTell|landingfish|One thing. They took a man out of here yesterday and his people didn't hear till this morning.
+westTouch2|landingfish|Watch that fin. Opened my thumb.
+westNed|landingfish|Ned came by with his sister. She wouldn't let go of his hand.
+rootOther|reddish|I go to the tavern with a basket full. He wants the whole lot for the price of my supper.
+rootOffer|king|Did you take it?
+rootAfter|reddish|After I found out what they were having. Yes, I did.
+rootTell|reddish|If you're after the woman who took in the officers' shirts, she's behind those houses by the yard.
+rootStory|reddish|Martha counted the bundles out loud for me yesterday. You could hear her over by the jail.
+rootFeel|reddish|A bit of earth on there won't hurt you.
+lightOther|rushlight|Oh, I can make you one that won't smell, if you've got the money.
+lightPlain|king|How bad are the cheap ones?
+lightPlain2|rushlight|After half an hour at the fish stall, you won't mind a bit.
+lightBrother|rushlight|You know who could give you a job? Ann. The other candle stall, down by the well.
+lightReply|rushlight|Ann wants me to get the cotton ready. Looks like somebody's done half of it for me.
+lightTouch|rushlight|My wife takes the bent ones. She says they're just the thing for going up to bed.
+
+# Sale notice placed on the surviving post of a conjectural market house.
+hallFirst|king|October. Wait a minute. That's here.
+hallSecond|king|They've got a name there for the schooner. Where are the people's names?
+hallThird|king|Somebody could read all that to Violet and she'd still have no idea if it was me.
+hallAfter|king|Same sheet the cooper kept. Still no names.
+

@@ -1,0 +1,19 @@
+# Advice is tied to what is still wrong on the frame, in that instant.
+yardTake|sail|See the one on your right? Take a turn on the brass handle.
+yardBack|sail|Give me a little slack on the left. The red one.
+yardLift|sail|Take in a turn on the left. See what the middle one does.
+yardFold|sail|Ease the middle one out a turn. Watch the ends.
+yardEven|sail|Haul in on that middle line. Gently, now.
+yardHard|sail|You can stop. That'll pull the nails out of the table.
+yardSoft|sail|There's no more on the drum.
+yardTwice|sail|You've taken that one all the way around and back again.
+yardKing|king|I had it right for a minute.
+yardMissed|sail|I must've missed that.
+yardSeam|sail|Wait. Hold it there.
+yardPress|king|You think it's going to tear?
+yardSewn|sail|I sewed it. I'm worried about the table.
+yardBefore|sail|I left it just as you had it.
+yardAssist|sail|Try turning the wheel from the middle. You get a better grip.
+yardFlour|king|I can still smell the flour.
+yardDust|sail|I keep telling him to shake the sack out.
+

@@ -1,0 +1,55 @@
+# The boats and the order in which he boards and cuts the line are from King.
+# The two boatmen, the divided family, the moving watch and the landing are invented.
+ckSeen|scout|I saw your brother yesterday.
+ckWhere|watch|Where?
+ckHat|scout|Over on the island. Red coat, great big hat. He took it off when he saw me.
+ckSure|watch|How could you tell it was him?
+ckTell|scout|He waved. With the bad hand.
+ckHush|watch|Don't tell my mother.
+ckSay|scout|She knows what side he's on.
+ckWait|watch|She thinks he came home last night. She was up half the night looking for him.
+ckLight|watch|If you see him again...
+ckBar|scout|I won't say a word.
+ckDrop|watch|No. Tell him to go home. Just for the night.
+ckAnother|scout|Try down by the post.
+ckNoise|watch|Shh. Listen to that.
+ckLine|scout|That boat's rubbing up against the post again.
+ckWalk|watch|There's somebody in that boat!
+ckBlade|king|I can lean over the side when he turns that lamp away.
+ckStay|king|Down. Let him look.
+ckNo|king|I'm rocking the whole boat. Slower.
+ckEdge|king|Good thing I had it sharpened.
+ckHelp|king|Just like she showed me. That'll take the slack out.
+ckSlip|king|There goes the first strand.
+ckOne|king|One more. Easy.
+ckCrew|scout|Oars up. Did you hear that?
+ckHold|watch|Off to your left. Look along the shore.
+ckClear|scout|It's just the water. Bring her around.
+ckBack|watch|Get that light up! There's a boat coming through!
+ckStar|king|Somebody's put branches out where it's shallow.
+ckFoul|king|I've caught the blade. Back off.
+ckLand|officer|Who goes there?
+ckSelf|king|Just me. I've come across alone.
+ckAim|officer|Easy now. Bring her in between the lamps.
+ckRight|officer|A little more to your right. That's it.
+ckLeft|officer|Keep her to your left!
+ckCatch|officer|Throw me that line.
+ckGrip|officer|I've got it. Step up here. Watch your feet.
+ckName|king|Are you the commanding officer?
+ckMore|officer|I am. Come in out of the wind.
+ckMove|watch|Look. Something moved in the little boat.
+ckBrush|watch|Where are you throwing that?
+ckWaiter|scout|Up the bank a little. Don't wet your feet.
+ckCold|watch|This is as far as I'm going.
+ckFast|king|Look at that foam. The tide's taking me left.
+ckEdgeBad|king|Oysters. I'll tear the bottom right out of her.
+ckLong|king|There's smoother water past the end of the bed.
+ckKeel|king|Lift the oars. Let the water carry her.
+ckAhead|king|Good. I can make it to the second bed.
+ckVoice|officer|I can see your oars. You can put them down now.
+ckAvast|officer|No, wait. Let me come down to you.
+ckVoiceSelf|king|First tell me whose side you're on.
+ckJaw|officer|Same as yours, I hope. You're on the King's side of the water.
+ckWind|officer|You'll have to mind that wind. Try again.
+ckAsk|officer|Now, where did you come from?
+ckPass|king|I'll need something in writing. They'll stop me at the ferry.

@@ -1,0 +1,110 @@
+# A shared sanctuary. The furnishings and reported sharing of the building
+# have a historical basis. The helpers, the carrying and the exchange
+# about seats are imagined. No reconstructed church policy is implied.
+aisleCall|caleb|Hey! How do you feel about walking backwards?
+aisleWho|king|How far?
+aisleFar|caleb|Only as far as that door. Here. You know what? I'll go backwards.
+aisleSad|mercy|You said that to me, Caleb. He dropped his end on my foot.
+aisleWord|caleb|One time.
+aisleEnd|caleb|Take the end with the rag round it. Only way you're getting it through there is end first.
+aisleHold|caleb|Ready? Lift. Easy does it. I'll tell you if I'm up against something.
+aisleFeet|mercy|A little to your left. There's a stone under his heel.
+aisleOpen|caleb|Hang on. The door's only half open. Get that bolt at the foot of it.
+aisleWind|caleb|That's it, both doors. Should give us a couple of inches.
+aisleBack|caleb|The bare boards by the side door. See? Along there. That'll do.
+aisleAsk|mercy|Wait. Before you put it down. Could you get it any closer to the pulpit?
+aislePaid|king|What about those seats up front?
+aisleCost|mercy|Those belong to people. Even the empty ones.
+aisleHigh|caleb|That long one along the wall, the town officers have that.
+aisleMa|mercy|My mother's ears are going. If you put this one up front, she can follow his mouth.
+aisleMend|king|I can try.
+aisleTry|caleb|We'll have to go between the pillars. There's room to turn once we get up there.
+aisleNarrow|caleb|Mind your end. Pretty narrow in here.
+aisleFront|mercy|Up here! By the blue cloth. Right in front of me.
+aisleDoor|mercy|You can leave it by the side door if it won't go through.
+aisleSlide|caleb|Straight on now. Don't turn till I'm clear of the last pew.
+aisleDown|caleb|Set her down when you're ready.
+aisleFarDone|mercy|Hold it. Right there. Oh, she's going to like that.
+aisleMother|caleb|Ask her if she can hear me say I'm sorry about your foot.
+aisleJoke|mercy|I can hear you. That'll do.
+aisleNearDone|mercy|All right. Let me get that end.
+aisleSoon|king|Will she be all right here?
+aisleNear|mercy|She'll sit by me. I'll tell her when to stand. Thank you, both of you.
+aisleFather|king|On Sundays, after his work, my father used to go into the woods and read till sunset.
+aisleCount|mercy|Did people stop and listen?
+aisleRead|king|I did.
+aisleRope|caleb|Watch the rope. It's usually wound round the pillar.
+aisleTuck|mercy|There. That should keep the rope out of your way.
+aislePulpit|king|That little roof over the preacher. What's that for?
+aisleVoice|mercy|So we can hear him. Stand under it and say something.
+aisleHark|king|Can you hear me, back there?
+aisleHark2|mercy|Right down the street!
+aisleCatch|caleb|Caught my end on the frame. Back up a step.
+aisleStuck|caleb|It's your end. Come off the wall a little.
+aisleBump|caleb|I'm against the pillar. Back up a little.
+aisleHeel|caleb|Hold up. I can't get my foot past.
+aisleLift|caleb|That little stool! Lift your end. Higher.
+aisleDownNow|caleb|We're over it. You can let it down a bit.
+aisleSeat|caleb|We'll never get over the back of that pew.
+aisleRight|caleb|Swing my end to your right a bit.
+aisleLeft|caleb|Bring me round the other way.
+aislePew|caleb|It's as far over as I can go.
+aisleRest|caleb|Good idea. Give me a second.
+aisleAgain|caleb|The end with the cloth. Same as before.
+aisleTrade|caleb|Changing ends? All right.
+aisleReset|caleb|We'll take it out and have another go.
+aisleOther|mercy|You're a carpenter, aren't you? That man could use a carpenter.
+aisleChange|king|How many people do you get in here?
+aisleTwo|mercy|Which Sunday? There were two congregations taking turns in here for a while.
+aisleWhen|king|What happened to the other church?
+aisleWall|mercy|The walls are still there. All black inside. You could rub it off on your hands.
+aisleTalk|mercy|We heard the same story twice. First our minister, then theirs. The second Sunday, I knew what questions to ask.
+aisleOwed|caleb|My father paid for a seat here before he'd put glass in the windows at home.
+aisleNews|mercy|Mother came up to look at it. Sat down and took a good long look at that pulpit.
+aisleFeet2|mercy|She can get in and out that side door without stepping over anybody.
+aisleWife|mercy|You waiting for someone?
+aisleWife2|king|I was hoping a man bound for New York might come in here.
+aisleWife3|mercy|Anyone here going to New York is keeping it very quiet.
+aisleReturn|caleb|Ah. There he is. Don't worry, it can stay just where it is.
+aisleMutter|caleb|I can just about make that turn if you bring your end over.
+aisleBusy|caleb|I'm all right at this end.
+aisleLatch|mercy|There's a bolt down by the floor. On the narrow door.
+aisleMusic|caleb|Somebody told me when the British came, they took that bell down and buried it in an orchard.
+aisleLook|king|Wait. Who'd want to steal a church bell?
+aisleMelt|caleb|You ever see what a cannon's made of?
+# A return to the church. Boston's memory of his father is grounded in
+# the opening page of his memoir. Agnes, the bench and her request are fiction.
+pewSee|mercy|Mother, look. He's the one who helped Caleb with the bench.
+pewWhere|agnes|Come round this way, love. I can't see you.
+pewFace|agnes|Are you the one brought me this seat?
+pewShare|king|I had the easy end.
+pewLaugh|agnes|Caleb said exactly the same thing.
+pewPart|mercy|He can hear you, Mother.
+pewTry|agnes|Would you go and stand up there, under that little roof?
+pewAsk|king|You want me to preach?
+pewWhy|agnes|How long have I been asking you to let me try this, dear?
+pewWeeks|mercy|About six years.
+pewSay|agnes|Just stand there, look right at me, and say something. Let's see what I get.
+pewSignal|mercy|She's watching. The pulpit, over there.
+pewTurn|agnes|Look at me when you say it.
+pewHim|king|My wife's name is Violet.
+pewHer|agnes|Your wife's name is Violet.
+pewDistant|agnes|Something about your wife?
+pewHint|mercy|Mother, he said his wife...
+pewHush|agnes|Hush. Let me get it.
+pewLouder|mercy|Get as close to her as you can. And try again.
+pewWife|king|Her name's Violet.
+pewSoft|agnes|Violet.
+pewHear|mercy|How much of that could you hear?
+pewEnough|agnes|I got the whole thing, didn't I?
+pewShout|agnes|Come back here a second.
+pewBlossom|agnes|On account of the flower? Or the color?
+pewLost|king|What?
+pewViolet|agnes|Her name. Violet.
+pewNever|king|You know, I never asked her.
+pewHome|agnes|Well, there's something to ask her when you get home.
+pewThank|king|Thank you, ma'am.
+pewFinal|agnes|Mercy says you put this one here for me. Come sit with us sometime.
+pewLess|agnes|Do me a favor. Tell my daughter she doesn't have to shout at me.
+pewQuiet|mercy|I heard that.
+

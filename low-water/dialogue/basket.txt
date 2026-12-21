@@ -1,0 +1,22 @@
+# How the player got here can change the very first greeting at the net house.
+baySent|king|Are you Judith? I met Nan up at the market.
+bayFood|netter|Did she feed you?
+bayFresh|king|One oyster.
+bayMore|netter|Oh, she likes you, then.
+bayGone2|king|She said your brother's missing.
+bayWhere|netter|Has anybody heard from him?
+bayNo2|king|I'm sorry, no.
+bayWish|netter|Every time I hear a foot on those boards I think it's Ned.
+bayPlay|king|Luke had me pitching shells. I gather I took your brother's place.
+bayWin|netter|Oh, did he stand still for you?
+bayStep|king|No, he didn't.
+baySmirk|netter|Good. That wouldn't have been fair to Ned.
+bayHome|oyster|I was wondering when you'd be back.
+bayNow2|lime|You know how it goes. Try to get three in. I'll walk.
+bayGreet|netter|Tell Nan the little one came through all right.
+bayAsk4|king|Who?
+bayCat|netter|Her cat. We got her down off the roof. She won't go home now.
+bayCat2|oyster|That cat's getting more to eat at the net house than she ever did with me.
+bayCat3|lime|She goes where the fish are.
+bayCat4|oyster|Oh. She can smell them all the way from here, can she?
+

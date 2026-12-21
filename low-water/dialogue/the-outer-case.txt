@@ -1,0 +1,94 @@
+# With Phoebe at the table, Boston speaks through the torn lock stile.
+silSit|phoebe|There! Just the way she had it.
+silBend|phoebe|Get back behind the door. I'll turn the glass for you.
+silMove|phoebe|Which way? I can tip the glass up and down, too.
+silClear|phoebe|Say when you've got the horse where you can see him.
+silWhich|king|You said the dog was on your left?
+silLeft|phoebe|Yes. The horse was coming up on him, going left.
+silCheck|phoebe|Which way's he going?
+silWrong|king|To the right. That can't be him.
+silClose|phoebe|A little more? This screw doesn't hold like it used to.
+silGlaze|king|I'm looking at the floor.
+silRoof|king|All I've got is the mantel.
+silSail|king|There's a little boat on this one.
+silMills|king|I see a windmill.
+silNothing|king|Hang on. Let me get him right in the middle.
+silKnock|king|Stay there. Don't you move an inch.
+silHorse|king|He's going left. Got his foot right over the dog.
+silSound|phoebe|You see? I told you I could see it!
+silReal|phoebe|Which side is that, out here?
+silFace|king|We'll find out.
+silTurn|phoebe|Leave the door open this time.
+silTap|phoebe|Here. You can tap the tiles with the spoon.
+silTest|king|You can hear it if there's a space behind one.
+silTwo|king|You know there are two horses up here?
+silBoth|phoebe|Yes, but I could only see one.
+silCopy|king|Might help to see what she saw.
+silBack|king|The other way around. I was looking in a glass.
+silDoor|phoebe|You could go back and look again. I'll turn it.
+silWall|king|That one's solid.
+silClay|phoebe|Easy. That's the last spare tile on the shelf.
+silLever|king|Listen to that one.
+silLift|phoebe|That's the sound! That's exactly the sound.
+silEdge|king|There's a gap at the top. Give me a second.
+silChip|king|I can get the handle in under that edge.
+silWorry|phoebe|Careful with it. Mother's going to kill me.
+silLedge|king|Well, would you look at that.
+silPeek|phoebe|Oh! Is it his?
+silEmpty|king|It's just the case.
+silSilver|phoebe|The outer one. There should be another inside it, with the watch.
+silPress|phoebe|Here. Press the little button at the side.
+silWait|king|There's a piece of paper in there.
+silGeorge|king|George the Third.
+silPocket|phoebe|That's Father's. He used to say, I've got a king in my pocket.
+silGirl|phoebe|When I was little I used to make him show me.
+silTime|king|Did you see that hand put the silver in? Or take it out?
+silDoubt|phoebe|I thought I knew.
+silDoubt2|phoebe|I heard the tile go back. That's all.
+silChooses|phoebe|Will you take it down to Philip? Or you can leave it here with me.
+silGive|king|Here. I'd like you to have it.
+silAnswer|phoebe|Thank you. Tell him I'm coming down.
+silPromise|phoebe|What I saw, I can sign. I won't sign for the rest.
+silLeave|phoebe|I'll show him where you got that tile out.
+silQuiet|phoebe|I thought I'd hear it ticking. Isn't that stupid?
+silStay|king|I was listening for it, too.
+silTell|king|I found the case. Your sister's got it.
+silHow|philip|How on earth did she see it?
+silGlass|king|I looked through the same hole. In your mother's glass, I could see the tiles by the fire.
+silList|philip|Then I owe her an apology.
+silHave|king|I brought you this. It was in the wall.
+silOpen|philip|I know that dent. I dropped it in church.
+silTake|philip|There's no watch.
+silWhat|king|No. I don't know what happened to it.
+silInk|philip|I put down an officer here. Did she see which one?
+silSign|king|She saw a hand. A bit of silver. I wouldn't put a name to it.
+silCross|philip|Could you hold the paper still? Just here.
+silLoss|philip|One watch, missing. Outer case returned.
+silPen|philip|There. Do you think she'll sign that?
+silHer|king|You'll have to ask her.
+silTea|philip|If I can get her away from that chimney.
+silBring|philip|Thank you. I mean it.
+silEnjoy|phoebe|Guess what. He's come around to my way of thinking.
+silAfter|phoebe|He sent the case back up. Come here, look at the spoon.
+silRiver|phoebe|Do you want to see clear across the river? The other bedroom. At the back.
+silBowl|phoebe|Take the stool by the window. Look down along the near bank.
+silHear|king|I can hear them calling to each other all the way up here.
+silShort|king|From here I can see where the gravel ends.
+silLong|king|You'd never guess from down on the bank.
+silStair|phoebe|That flight takes you to the street door. The other one goes down to the kitchen.
+silStayIn|phoebe|Here, I'll get the door. Keep both hands on the glass.
+silLeftBit|king|A little more to the left.
+silRight|king|Turn it to the right.
+silUp|king|Tip it back a little.
+silDown|king|Down a bit.
+silRound|phoebe|Again? All right, I'm ready.
+
+
+# The near shoal. Boston can see moving water from the sash.
+sashWater|king|Oh, there's the turn he made. There's a dark line just past that rock.
+sashThread|king|Wait. See the water wrinkle? That's the gravel.
+sashDown|king|It runs to the right, just like I saw from her window.
+sashBend|king|There's the end of it. He's coming back this way now.
+sashRock|king|It breaks a little, just past that first rock.
+sashRidge|king|Smooth as glass over the deep water.
+

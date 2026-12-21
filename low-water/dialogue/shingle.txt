@@ -1,0 +1,32 @@
+# The particular rocks and rowing crews are invented. The quarrel on the
+# bank (numbers 7 and 8) and the order of the crossing come from King.
+shBreak|hand|Those two together. That's where I'd put a hand down if I lost my footing.
+shSee|king|I can just see his shoulders.
+shLow|hand|Tuck in close to one and the boatmen can go right over your head.
+shSnag|hand|See the fork sticking out of the river? He'll turn there.
+shOar|watch|Wait, wait. It's caught.
+shFree|sentinel|Lean on it. Come on.
+shJoin|watch|All right. Together!
+shStill|watch|Hold up. Did you hear something?
+shSound|sentinel|There's water coming in at my feet. That's what you hear.
+shPole|watch|Something knocking on the stones over there.
+shDip|watch|Over there. Hear it?
+shFrog|sentinel|You going to spend all night listening to the frogs?
+shBoots|sentinel|Get me a little closer. I can't see the bottom.
+shLift|watch|You want the light? Hold it yourself.
+shRock|king|If I can get a hand on that rock...
+shNext|king|The white branch. There.
+shWorn|king|Easy. Breathe.
+shMove|watch|Pull away from the rocks!
+shGo|sentinel|All clear. Pull.
+shSpot|watch|Wait. Bring the light back!
+shOver|sentinel|There's somebody out there. I heard him come up.
+shStone|king|Hold on, now.
+shHand|king|I can get my face above the water here.
+shRun|watch|I can see the water moving. Over there.
+shHatch|sentinel|If it wasn't moving I'd be worried about it.
+shDive|king|Three pulls. Then down.
+shThird|sentinel|Keep a good stroke now. Don't make me do all the work.
+shLittle|king|I remember that last little one.
+shEdge|king|Stay to the left of the rocks. That's where he walked.
+

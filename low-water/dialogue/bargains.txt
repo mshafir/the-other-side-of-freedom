@@ -1,0 +1,100 @@
+# Five little scenes at the stalls, overheard or joined on the spot.
+# All five customers already work around the square. Names and actions imagined.
+# Giles brings wood. Raritan Landing account books mention freight and
+# cooperage. No bread contract or shipowner is meant to be identifiable.
+trayWood|giles|Got a heel of bread you can't sell?
+trayWood2|breadstall|I'll take a piece of that kindling for it.
+trayWood3|giles|Which piece?
+trayWood4|breadstall|The one in the middle.
+trayWood5|giles|Oh, you're a devil.
+trayWood6|breadstall|Don't try pulling it out of there. Put the whole thing down.
+trayWood7|giles|Give me a minute. I'm thinking.
+trayBarrel|giles|You want those casks mended?
+trayBarrel2|breadstall|They're my aunt's. She used to send bread down to New York in those.
+trayBarrel3|giles|I've got a good mind to get inside one.
+trayBarrel4|breadstall|You'd be waiting a long time for a boat.
+trayBarrel5|giles|There goes my chance.
+trayMiddle|giles|She drives a hard bargain. Are you any good with knots?
+traySlip|breadstall|Last time he took the one on the end. Didn't even untie it.
+trayTruth|giles|Of course I got it out. It's my string.
+# One of these is said after a customer has taken the dispute about weights public.
+trayEgg|beth|Go on, pick one. Whichever one you like.
+trayEgg2|fruit|Will you take an apple?
+trayEgg3|beth|For that big one? I'll have two.
+trayEgg4|fruit|I thought you said whichever one I liked!
+trayEgg5|beth|I did. You should've liked a little one.
+trayPaid|fruit|Here. I still owe you.
+trayPaid2|beth|That's three.
+trayPaid3|fruit|I know how many it is.
+trayPaid4|beth|What happened to your weights?
+trayPaid5|fruit|I've thrown them away.
+trayNot|fruit|You don't have to go all that way round. I'll sell you apples.
+trayNot2|beth|I'll be going all the way round.
+trayNot3|fruit|Beth, I bought a new set.
+trayNot4|beth|It's a new fruit woman I want.
+traySmall|beth|She could have had two of those little ones.
+traySmall2|fruit|I could hear something moving in one of them.
+trayPeel|beth|I can't afford to fall out with her. I know that.
+# Ann is a chandler. Abby was part of the bucket line.
+trayPin|abby|Have you got anything I can burn a hole with?
+trayPin2|chandler|In what?
+trayPin3|abby|A button. I need the end of a hot wire.
+trayPin4|chandler|And what do you plan to wear while you're doing it?
+trayPin5|abby|I hadn't got that far.
+trayFlame|abby|Ann, can I borrow a light?
+trayFlame2|chandler|Only if I can come with you.
+trayFlame3|abby|It wasn't my fault.
+trayFlame4|chandler|I watched you pass those buckets, and I was holding my breath.
+trayFlame5|abby|Well, if you're coming, bring two.
+trayDim|chandler|You see her with fire, you call me.
+trayPin6|abby|I got the rest of the button off with my teeth.
+# A fish for the man who didn't come ashore.
+trayMan|hal|Any news of your brother?
+trayMan2|marketfish|I heard they're letting some of them off the ships.
+trayMan3|hal|Here. I kept this back for him.
+trayMan4|marketfish|Take it home. If he comes back I'll make him catch his own.
+trayMan5|hal|You sure?
+trayMan6|marketfish|Well, give it here. I could salt it.
+trayKept|marketfish|There he is. Eat yet?
+trayKept2|hal|Where's that fish I gave you?
+trayKept3|marketfish|I put it by for my brother.
+trayKept4|hal|You put it by? You said you couldn't stand salt fish.
+trayKept5|marketfish|It's still there. He may come in tonight.
+trayWait|marketfish|Some days I forget, and I go home the long way, past his house.
+trayAsk|hal|I wish I hadn't asked him.
+# Fenn and Luke, and an onion going the long way home.
+rootFree|roots|Fenn! You left one.
+rootFree2|fenn|Throw it over, then.
+rootFree3|roots|You'll drop it.
+rootFree4|fenn|I won't. Come on!
+rootFree5|roots|Here it comes.
+rootStart|fenn|Look out for your head!
+rootFall|roots|Mind your feet! That's his supper.
+rootFall2|fenn|I had it. I had it right there.
+rootTake|king|I think this is yours.
+rootTake2|fenn|Here! Let me have another try.
+rootHand|roots|You throw it to him. He might catch it this time.
+rootGrab|fenn|A good pair of hands. Over here!
+rootGrab2|king|You're sure?
+rootBack|fenn|Give it a toss! I'll go back a step.
+rootOver|roots|Hey! He paid for it. It belongs to him.
+rootOver2|fenn|I'm right here.
+rootThere|fenn|Oh, just give it to me.
+rootHold|fenn|Got it! Ha!
+rootHold2|king|Hang on to it this time.
+rootSoft|fenn|That's probably the safest way. Thank you.
+rootSafe|roots|Would you look at that? He can catch.
+rootBoot|fenn|Hey! That was my foot!
+rootDrop|roots|Oh, dear. There it goes again.
+rootHim|fenn|Take your time. I'll stand here easy.
+rootMore|roots|That one's going to be a little soft on one side.
+rootElse|king|Here, you had better take it.
+rootHurry|fenn|You wouldn't be taking that home, would you?
+rootStill|roots|He's been on about that catch ever since.
+rootStill2|fenn|I showed my wife how we did it. With a smaller onion.
+rootWife|king|Did she catch it?
+rootWife2|fenn|She'd already chopped the other half.
+rootFind|fenn|Did anybody see where it went?
+rootKeep|fenn|Oh, there it is. I've got it.
+rootRush|roots|There he goes. He's forgotten it again.
+rootFeet|fenn|Just roll it my way. It's been in the dirt already.

@@ -1,0 +1,31 @@
+# New-Jersey Gazette pp 3, issues of October 24 and November 7, 1781.
+# Long s is transcribed in modern type. Spoken comparisons are imagined.
+glassFold|clerk|Hang on. I’ve seen that name before.
+glassHere|clerk|Here. Same jailer. Both dated October fifteenth.
+glassMan|king|You sure it’s the same man?
+glassTake|clerk|Take my glass. Show me where it says Enos on each one.
+glassReturn|clerk|Enos. Look for the big E in both notices.
+glassOld|clerk|Enos Peterson.
+glassNew|clerk|Enos Patterson.
+glassWhich|king|Well, which is it?
+glassNo|clerk|I couldn’t tell you.
+glassAsk|king|If he sailed on that ship, somebody on board knows his name.
+glassOnce|clerk|Now try the other one.
+glassBefore|clerk|Left side. Fourth line down, just past Jack.
+glassAfter|clerk|Right side. Halfway down. Just above the bit about his trousers.
+glassHead|clerk|That’s the heading. I want the last man on the list.
+glassTail|clerk|Peter Hulick. That’s the jailer. Try a little higher up.
+glassClose|clerk|Jack. You’re nearly there. Go on a little.
+glassShip|clerk|There’s the ship. They left that whole line out in October.
+glassThreat|clerk|November seventeenth. Same in both.
+glassMaster|clerk|Their masters.
+glassMaster2|clerk|Their masters, if any they have.
+glassWait|king|Read me those last four words again.
+glassAny|clerk|If any they have.
+glassWhy|king|Then how can he sell them?
+glassBoth|king|He’s Peterson in one paper, Patterson in the other.
+glassBill|laundry|Give me both. I’ll put one under the other.
+glassCargo|teamster|I’ll ask after both. Anyone’s got a question, they can take it up with the printer.
+glassClothes|king|Enos had a white jacket. They agree on his first name. Ask about that.
+glassHome|king|Try Peterson, too. It’s different in the other paper.
+glassTry|friend|Wait. Let me get something to write on.

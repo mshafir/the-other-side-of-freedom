@@ -1,0 +1,55 @@
+beamHigh|bess|How are you with heights?
+beamLadder|king|How far up?
+beamInvite|bess|That last beam. I need somebody to stand where I stood.
+beamWhy|king|What for?
+beamShare|bess|My father's very sure of what you can see from up there. I'd like to know if he's right.
+beamTry|bess|I'll go out on the lane. Give me a wave when you see me.
+beamBefore|bess|You see this handkerchief?
+beamFoot|bess|The ladder's round the back.
+beamEager|bess|Careful! There's a board up there I had to tie up.
+beamRun|bess|There's a red cord. Let it run through your fingers.
+beamCrouch|bess|Mind your head!
+beamFall|bess|Are you hurt?
+beamNo|king|No. Give me a minute.
+beamMore|bess|Keep low. It's easier if you can see your feet.
+beamHighCall|bess|I'm out here!
+beamFar|bess|Go right to the end. By the broken wall!
+beamTall|bess|Stand up. Look over here!
+beamWhich|bess|Which hand?
+beamFirst|king|Your right!
+beamLook|bess|Watch me now. Wave when you see me again!
+beamHere|bess|Can you see it?
+beamSee|king|You've got it in your left hand now!
+beamGood|bess|All right. Come on down!
+beamReturn|bess|I have to ask you something.
+beamWhen|bess|Where was I when I changed hands?
+beamBales|king|Back of the hay somewhere.
+beamSaw|bess|Did you see me do it?
+beamNot|king|You could've handed it to somebody for all I know.
+beamRight|bess|Thank you.
+beamAsk|king|What happened on that road?
+beamName|bess|There was a man here, Joseph. He used to take the team down to the landing.
+beamGone|bess|The day the soldiers came he was coming back up the lane. They called to him.
+beamWhere|bess|I was up there, where you were.
+beamNext|bess|The next I saw of him, he was walking between two of them.
+beamJoined|king|Has anybody heard from him?
+beamMissing|bess|No.
+beamList|bess|Father's making a list of everything he lost to the British. He's got Joseph down just under the horses.
+beamOwn|king|He held Joseph in slavery?
+beamYes|bess|Yes.
+beamSwear|bess|I told him I saw Joseph go. He wants me to swear they took him.
+beamWill|king|Will you?
+beamEnd|bess|I can swear to the horses.
+beamEnd2|bess|I saw them take the horses.
+beamAgain|bess|My father would have gone up himself if he could still climb a ladder.
+beamAgain2|king|Do you think he'd have seen any better?
+beamAgain3|bess|He thinks so.
+beamEarly|bess|Would you go up again? I haven't moved yet.
+beamSaw2|bess|You were looking out over the lane. I saw you.
+beamSo|bess|When I went behind the hay, did you lose sight of me?
+beamApproach|bess|Would you come here a minute?
+beamGoodBye|bess|Thank you for going up there.
+beamKing|king|She saw a man walk off with the British. Her father wanted her to say they'd taken him.
+beamKing2|violet|Did they?
+beamKing3|king|She couldn't see. That's the point.
+beamKing4|violet|I wonder what they put down for us.

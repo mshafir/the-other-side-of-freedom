@@ -1,0 +1,58 @@
+# At the window
+hingeWind|king|Every time it swings out, that hook comes a little farther out of the post.
+hingeLoop|cilla|See the loop? When the wind lets up, take hold of it.
+hingeShy|king|Too far out. Wait.
+hingeWatch|jasper|You can knock the bottom pin out. I'll clear the bricks.
+hingeFall|cilla|If you knock that pin out, it'll smash on the stones.
+hingeLoose|king|That pin's barely in the wood. One more push.
+hingeOut|jasper|Stand clear!
+hingeOut2|cilla|Oh, the whole side's split.
+hingeOut3|jasper|Well, here's one hinge. There's the other.
+hingeOut4|jasper|I'll cut these nails and see what I can save.
+hingeOut5|cilla|Just give me the pieces. I'll have a good fire tonight.
+hingeSnag|king|Ah, it got away from me.
+hingeHold|cilla|Hold on to it! Bring it in!
+hingeCatch|king|One more good pull.
+hingeIn|king|Got it. Nobody under the window, I hope.
+hingeIn2|cilla|Tie that line to it. I'll take it like it is.
+hingeIn3|jasper|With the iron on it?
+hingeIn4|cilla|If he'll let me, yes. I could swing it open when the weather's good.
+hingePliers|king|I've got a pair of pincers up here. Let me try something.
+hingePliers2|jasper|See if you can get a nail started. I'll take whatever comes off.
+hingeFine|king|I'll need the one that's sticking up.
+hingeDark|king|Head's buried. Can't get under it yet.
+hingeLeft|king|That lifted another one.
+hingeSlow|king|Easy. I don't want to take the board with it.
+hingeTip|king|If I let go when the nail gives, I can get it out clean.
+hingeBad|king|That little crack's opening up.
+hingeWorse|cilla|You can leave it on if you have to!
+hingeBest|jasper|Was that one of the nails? I think I felt it.
+hingeBest2|king|You're standing where I told you not to.
+hingeFirst|king|There's one strap loose.
+hingePair|king|Got them both.
+hingeA|jasper|How's the wood?
+hingeB|king|You still want it, Cilla?
+hingeC|cilla|Am I still standing down here?
+hingeLate|jasper|Here. Catch the rope.
+hingeLate2|cilla|There's a line on the end of the sill. Lower it down. I'll take it.
+hingeTied|king|Line's on. Get a little closer.
+hingeDear|jasper|Any chance of that other hinge before you send it down?
+hingeDear2|king|Let me see. I can still reach the nails.
+hingeDear3|cilla|I'm ready. Just feed the rope through your hands.
+hingeGone|king|Here she comes.
+hingeGood|cilla|There. I can take it from here.
+hingeGood2|jasper|I'll get the hammer.
+hingeHard|jasper|Never mind. I'll come round after I finish work.
+hingeOpen|cilla|We've got the hinges. You can help me hang it.
+hingeWarm|cilla|I could use another hand in the red house.
+hingeWarm2|jasper|We'll be next door, if you want to come.
+hingePaid|jasper|Now I can keep that promise.
+hingeBare|cilla|That is the first time in all these months I've stood here without that noise.
+hingeKeep|jasper|Straight as the day they went up.
+hingeHands|king|Last thing I made back home that looked like this was a door.
+hingeWhat|cilla|You make a living at that?
+hingeMine|king|I could if I had my tools.
+hingeDust|jasper|Who do you think left the pincers? Same fellow who started taking the stairs down.
+hingeDust2|king|And why did he stop?
+hingeDust3|jasper|Somebody took his ladder.
+

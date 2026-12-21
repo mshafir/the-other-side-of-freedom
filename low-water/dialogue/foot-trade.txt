@@ -1,0 +1,138 @@
+# Walkers outside the market. Explicitly fictional conversations.
+# Joan & Ellis. Someone else in the jail has people coming to see him.
+pWayJoan|buyer|You mind the step. It's worn right down in the middle.
+pWayEllis|yeoman|She knows the way better than the turnkey.
+pWayStep|buyer|It's my boy. We take it up to him twice a week.
+pWaySling|yeoman|You can give me a turn with that basket anytime.
+pWayNo|buyer|There's a reason there's still a pie in this basket, Ellis.
+pWayKnew|yeoman|You said it was a shirt.
+pWayGoing|yeoman|Up to the jail? See that road past the church? Keep going till you come to the well.
+pWayVisit|king|Do you know if they let you see a man in there?
+pWayWant|buyer|That's up to the turnkey. You have to go and ask him.
+pWayFresh|buyer|You make him give you your cup back. I must have six cups in that place.
+pWayOwn|yeoman|He's asking for water? Don't dip from the bottom of that bucket. It's full of sand.
+pWayFoot|buyer|I did what you did and stepped on mine. It turned out to be a letter to somebody else.
+pWayAgain|yeoman|Saw you come out yesterday. Glad they let you back through.
+pWaySummer|buyer|Last time I went he asked me when the apples would be in.
+pWaySummer2|buyer|You'd think there was nothing else in the world to think about.
+pWayDoor|yeoman|I know a man who used to make those doors. He'd be sorry to see us headed there.
+# An apprentice and her aunt making their way to the ferry.
+pWayArm|dealer|I can get her as far as the ferry. After that she's on her own.
+pWayAunt|apprentice|My aunt told me I have to be smiling when the woman sees me.
+pWaySeat|apprentice|I practiced all the way down here.
+pWayOther|dealer|The other bank. Three miles from the other bank.
+pWayBest|apprentice|I thought you said you liked me better in this one.
+pWaySide|dealer|I said it was the best one. Turn it round. You've got the back in front.
+pWayReason|dealer|I promised my sister I'd find the girl a place.
+pWayReason2|dealer|I'd give a great deal to know if it's a good one.
+pWayLow|apprentice|Oh, she can walk. It's the getting her skirts wet she can't stand.
+pWayMouth|apprentice|I've never seen anybody go so quiet as that man after you spoke to him about those stockings.
+pWayBell|dealer|I heard the bell all the way down at the ferry. Somebody learning the ropes up there?
+# Twelve separate routes. Goods are visible in the street.
+pWayBat|cart|Can you tell if there's a dog behind me without getting him all excited?
+pWaySplit|cart|I let him have a stick. It's been a week.
+pWayYes|cart|You're the one that dog follows, aren't you? I'll be glad to see him change hands.
+pWayPig|cart|She says the pig's in. I'll go and see if she still wants those rails.
+pWayShop|cart|If you're looking for work, try the man at the saw, just west of the forge.
+pWayWick|needle|My mother left a candle at the window for my brother. The sheriff asked her to take it down.
+pWaySign|king|Why?
+pWayShip|needle|He thought she was signaling the boats.
+pWayGone|needle|She sat up in the dark till morning. You know what she said?
+pWayBills|needle|She said she'd saved half a candle.
+pWayRain|needle|Oh, I do hope he took his coat.
+pWayUp|groom|You've got a good seat on you. How long have you been riding?
+pWayWho|king|Long as I can remember.
+pWayLuck|groom|Well, your mare's got one more shoe than mine.
+pWayPen|groom|You know what that little shed's for? They can ask where you're bound before you get a foot on a boat.
+pWayBog|groom|A horse puts a foot in there, it takes three of us to haul him up.
+pWayHands|clerk|I can add a column of figures in my sleep. I've done it twice this week.
+pWaySteps|clerk|My father has me walk up to the church and count the steps from our gate.
+pWaySteps2|clerk|He thinks a man ought to pay less for a house that's farther from a pump.
+pWayRecord|clerk|There he goes again. Poor Toby. I've seen that clasp tear a hole in a coat.
+pWayCrowd|clerk|That's the whole of that page done over again. We're still talking about the names.
+pWayEgg|buyer|If you hold the egg up to a candle, sometimes you'll see the trouble before you put it in the pan.
+pWayEat|buyer|We've had eggs every day for a week. I finally got the hen to sit and we had company.
+pWayShell|buyer|You know Nan? Ask her who got the one with a little crab inside.
+pWayPot|buyer|I heard her tapping away down at that door again. She'll go right through a cup one of these days.
+pWayRidge|rider|I was headed for Elizabeth Town. Thought I could get there quicker if I cut across.
+pWayRidge2|king|Where did you end up?
+pWayRidge3|rider|Right where I started. That was yesterday.
+pWayPost|rider|If you have to have it sent, go up to the stage. I wouldn't hand it to the driver till I saw him getting on.
+pWayHelp|rider|Isaac's got him on the road again. Pity. I was hoping for a place on the next one.
+pWaySmoke|teamster|There's a family out toward the Landing that burned their last bedstead to cook supper.
+pWayNeighbours|teamster|The neighbors brought them a bed. The next night they brought them supper.
+pWayMill|teamster|There's flour all the way up to the eaves in that warehouse. Can you smell it from here?
+pWayCrack|teamster|I could hear that wheel of his all the way from the house. First time in days.
+pWaySold|teamster|Fine time to light a fire. What'd you save?
+pWayWool|apprentice|Don't take a shortcut through the pasture. I went in for a piece of wool and had the whole lot round me.
+pWayBaa|apprentice|If you can get close enough to catch one, you can try telling me which is which.
+pWayRound|apprentice|That little one followed you all the way in. I wonder what you smell like.
+pWayKnit|apprentice|I used to hold it just like you did. And then I married her cousin. Now he has to hold it.
+pWayBride|dealer|I've got three girls and one good gown. I'm not sure who's going to wear it first.
+pWayTrain|dealer|That one you're wearing will do for a wedding. If you're there to feed the horses.
+pWayRed|dealer|You ought to see how this linen looks by candlelight.
+pWayBite|dealer|Oh, watch the edge of this. There was a pin in the last one.
+pWayCold|yeoman|It's cooler in there. And if you keep very still the man at the door will take you for a good listener.
+pWayLate|yeoman|I couldn't see who it was. But somebody up front had a good, long sleep.
+pWayTake|yeoman|I thought I heard the legs scrape. Good thing they laid those boards so thick.
+pWayWet|yeoman|I'll wager every man who's out in this rain will be in a seat for prayers.
+pWayCount|cart|I get a penny for every ten I make. Would you like to make a penny?
+pWayPosts|cart|Pegs. For hanging things on. My own coat's on the floor.
+pWayCup|cart|You kept that ball going a good while. And he swore it couldn't be done.
+pWayBarn|cart|Did you get the hang of splitting the wood? Did they make you sit on it?
+pWayMend|needle|It's a baby's cap. I'm halfway to the door and I've forgotten whether she wanted two of them.
+pWayTwo|needle|Twins last time. Runs in my family too.
+pWayBlue|needle|The best thing about a proper wash is when you get to put the clothes back on.
+pWayFeed|needle|Good of you to stand in for me with Lydia. She gets me every time I go by.
+
+# Boston can follow up. They know one another and he has caught part of the story.
+pWayThat|king|How far does she have to go?
+pWayAcross|king|Won't you go with her, for the walk?
+pWayPlace|king|Who are you going to work for?
+pWayMet|apprentice|A woman who keeps a shop. She wants somebody who can write a good clear hand.
+pWayNote|apprentice|Aunt tells me to send her a letter as soon as I get there.
+pWayNote2|apprentice|I might send her a bill, just to show her I've learned how.
+pWayWhoIn|king|Who are you going to see?
+pWayHome|king|How does he let you know what he needs?
+pWaySon|buyer|Oh, that's easy. I hand the basket in at the window.
+pWaySon2|buyer|When it comes out there's always a finger sticking through that hole in the cloth.
+pWaySon3|buyer|Bit of paper wound round it. That's my shopping for the week.
+pWayPie|king|He know there's a pie coming?
+pWayPie2|yeoman|He'll know when he sees us. I wouldn't come all this way for a shirt.
+pWayCandle|king|Did he get back?
+pWaySoon|needle|In the end. Came in by the back door like the rest of us.
+pWayShut|king|You think they'll let us stay long?
+pWayTrack|yeoman|Depends. If the turnkey's gone to eat, we've got a good half hour.
+pWayTrial|king|Do you mind if I walk up with you?
+pWayOut|buyer|Stay where I can see you. I get to talking and the next thing I know I'm a street too far on.
+
+pWayWindow|buyer|That's our window. You want the man by the rail. He's the turnkey.
+pWayIsIt|king|All that room, and you have to feed him through there?
+pWayWas|yeoman|They let a cat in by the door. I've seen it. In and out all day.
+pWayAfar|buyer|Still with us?
+pWayAfter|buyer|Where did you get to? Did you find your friend?
+pWayStayed|king|Yes. How was your boy?
+pWayFine|buyer|Sent the pie plate home so clean I thought he might've licked it.
+pWayDawn|buyer|Do you go up that way much? We'll be going back in a day or two.
+pWayPass|buyer|You go first. There's room for one.
+
+# West window. The boy never gives a name. The note leaves with his mother.
+pWayFirst|buyer|It's me. Are you up?
+pWayLatch|yeoman|There's a knack to it. Lift the bit of iron in the middle.
+pWayLatch2|yeoman|Give it a try. He's trying from his end.
+pWayLift|buyer|There it goes. Thank you.
+pWayGo|buyer|There you are. Hold it level, sweetheart.
+pWayBoy|westBoy|You got the pie back from Ellis?
+pWayBack|yeoman|There's a good deal more of it left than you deserve.
+pWayBird|westBoy|Ma. Did you get my paper last time?
+pWayHere|buyer|I got it, love. I can't read a word if you roll it up wet.
+pWaySee|westBoy|I wrote it bigger this time.
+pWayRead|buyer|A comb. And what's this?
+pWayTooth|westBoy|A tooth.
+pWayAtooth|buyer|You want me to bring you a tooth?
+pWayComb|westBoy|A fine-tooth comb.
+pWayFine2|buyer|Oh, love. I'll bring it in the morning.
+pWayWe|buyer|Ellis. We're coming back tomorrow.
+pWaySpare|buyer|You see that man making his rounds? When he stops at this end I get a good long look down the other.
+pWayYesterday|buyer|I told him to bring a bit of grease next time. That bolt's a devil, isn't it?
+

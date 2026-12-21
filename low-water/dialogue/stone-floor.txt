@@ -1,0 +1,45 @@
+# Hugh, his grain and his arms. The driver and Sunday details paraphrase
+# the opening of King's memoir. The conversation in the mill is dramatized.
+burrLift|miller|Get one hand underneath. The other one keeps the sack open.
+burrSlip|king|You can have this one. It's heavier.
+burrShort|miller|The last man I had in here thought he'd put his fingers in there.
+burrShort2|king|How long ago was that?
+burrShort3|miller|Oh, I got him out in time. He sells hats now.
+burrOpen|king|Where do you get a tree that big around?
+burrOpen2|miller|That's a wooden cover. There's a pair of stones under there.
+burrOpen3|miller|Bottom one sits still. Top one's got a hole in the middle for the wheat.
+burrTap|king|Is it supposed to knock like that?
+burrTap2|miller|It's shaking that little trough. Watch what happens to the grain.
+burrTap3|miller|If it ever goes quiet on you, get me.
+burrCount|king|How much goes in?
+burrCount2|miller|Depends what that brook's doing. That's what I've put those marks on there for.
+burrBlank|miller|Wait for it. You want to feel the meal when it comes out.
+burrFeel|miller|Rub it between your fingers. Feel the little flakes of bran?
+burrFeel2|king|It's warm.
+burrFeel3|miller|Warm I can sell. Hot, I'm in trouble.
+burrSad|king|I'd hate to have to eat all that.
+burrSad2|miller|You've got a better opinion of my cooking than my wife does.
+burrHelp|miller|Put your hand on mine. There. I'll move it for a bit.
+burrHelp2|miller|You've got it now. I'll let you have it.
+burrGuide|miller|Go easy. She'll get ahead of you if you let her.
+burrHard|miller|Back again. We'll finish off the last of that sack.
+burrSpot|king|A little less now.
+burrDust|king|Hang on, there's something in my eye.
+burrDust2|miller|Other side of the bag, Boston.
+burrQuestion|miller|Did your father teach you?
+burrNo|king|No. He was getting old by the time he took that work.
+burrNo2|king|He ran the plantation for years before that.
+burrHis|miller|Did your father own the place?
+burrDriver|king|He was the driver. The man who owned us put him in charge.
+burrOrder|miller|Did he have to put the others to work?
+burrOrder2|king|He did.
+burrBook|king|At night he'd read to us. Anybody who wanted to could come and listen.
+burrWrong|miller|See which one's bending? That's the one on top.
+burrStill|king|There's another one caught underneath it.
+burrHeavy|king|Thought I had it that time.
+burrBoth|miller|Put a hand on either side and give it a good pull.
+burrRise|king|Stand clear of the wheel!
+burrAll|miller|I'm clear!
+burrAfter|miller|That red rag out there. It's half a shirt I lost to the wheel.
+burrAfter2|king|Where's the other half?
+burrAfter3|miller|Let me know if you find it.

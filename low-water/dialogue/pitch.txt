@@ -1,0 +1,48 @@
+# Martin and his pocket piece are fictional. The chalk squares are a
+# house version of the game of dumps in a 1776 London children's book.
+tpCall|martin|How's your throwing arm?
+tpGame|martin|Three throws. I make that middle square once, you'll never catch me.
+tpAsk|king|I haven't got a penny.
+tpDump|martin|Good. They catch me playing for money, I spend the night in irons.
+tpMade|martin|Here. I made these. Yours are the bright ones.
+tpStart|martin|Take the empty seat. I'll go first.
+tpAim|martin|Try to land it inside a square. You touch a chalk line, you get nothing.
+tpBlack|martin|Black costs you two. Right in the middle pays six.
+tpGrip|martin|Look where you want it to go. Pull your hand back and let it fly.
+tpFirst|martin|Here goes.
+tpNext|martin|Your throw.
+tpTwice|martin|Two more each.
+tpLast|martin|Last one. Make it count.
+tpTake|martin|Oh, very nice.
+tpYes|martin|That's three.
+tpNear|martin|Ah, the edge just caught it.
+tpNo|martin|Right in the black. Ouch.
+tpOut|martin|That's one for the chickens.
+tpSix|martin|Six! How'd you do that?
+tpWhoa|martin|Hey! That was mine!
+tpWall|martin|Ooh, you nearly got me there.
+tpBump|martin|You can knock mine off, you know. They only count where they end up.
+tpDare|martin|Want to try that again?
+tpLosing|martin|I wouldn't aim for a big one if I were you. I'm already losing.
+tpDraw|king|Same score.
+tpDraw2|martin|Well, I haven't lost. That'll do.
+tpWin|martin|Well, that's embarrassing. I've been at this all winter.
+tpLoss|martin|You owe me absolutely nothing. I hate that rule.
+tpLook|martin|Turn one over and tell me who you see.
+tpSide|king|Woman in a cap. That's a fine nose you've given her.
+tpSide2|martin|My mother's. Carved it into the chalk while she was at the window.
+tpSide3|king|Does she know?
+tpSide4|martin|She saw me doing it. Kept looking straight ahead till I was finished.
+tpGive|martin|Keep that one. I've still got the mold.
+tpPiece|martin|It's there on the board if you want it.
+tpGone|martin|Keep her in your pocket. She likes to get out of the house.
+tpLeave|martin|Here you are. I'll look after these.
+tpBack|martin|Got the board out again. You still remember how?
+tpRule|martin|Those dots tell you what it's worth. Count them up after three throws each.
+tpSun|martin|Only a game. No money. Even on a Sunday, I think I'm all right.
+tpStay|martin|Easy. You don't have to throw as hard as I do.
+tpAgain|martin|Another three? Sit down, then.
+tpFoul|martin|Ah, mine's touching. I thought I had it.
+tpLucky|martin|Now if you'd be so kind as to leave that one right there.
+tpOops|martin|Two off my score. I knew I'd do that.
+tpBig|martin|Six. Better get that off there while you can.

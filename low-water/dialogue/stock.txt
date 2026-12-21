@@ -1,0 +1,55 @@
+# Optional exchanges at the shop. The order of the advertisements is real.
+# No connection between this merchant, Lawson and King's captivity is asserted.
+shopStall|dealer|If you came for sugar, you'll have to wait. There's some question about my weights.
+shopBefore|dealer|Did Dinah send you? She sells fruit at the market. Says I sold her short on sugar.
+shopBefore2|dealer|I used her own weights. There's a light one in there somewhere. You can try if you like.
+shopWelcome|dealer|Have another go at the scales, will you? We've got the whole morning tied up in a pound of sugar.
+shopDone|dealer|Did you tell her? How'd she take it?
+shopPublic|dealer|Well, that was some noise out there. I heard every blessed word.
+shopButton|dealer|Double gilt. I thought I was the only one who had them. Then I saw his ad.
+shopWho|king|Who's that?
+shopLawson|dealer|Lawson. Look, he's got his whole shop in that paper. Near the market house.
+shopOld|dealer|Sewing silk. Fans. Handkerchiefs. And here's your buttons, right next to the indigo.
+shopUnder|king|What does it say underneath?
+shopCase|dealer|Court of Admiralty. Allentown. They took some people off a ship.
+shopShip|king|What ship?
+shopMalton|dealer|The Malton. A British privateer.
+shopNames|king|Would you read me their names?
+shopFew|dealer|George Elliot. Benjamin George. Daniel. George Thomas.
+shopNext|dealer|Oh, there are more. Bond Porter. Adam. Gabriel. Edward.
+shopEdward|king|Edward? When was this?
+shopJuly|dealer|July. The hearing was set for the twenty-seventh.
+shopNed|king|No, she said two weeks. Not July.
+shopLast|dealer|They stop at the fold, there. James and Juno.
+shopEnd|king|What happened to them?
+shopLost|dealer|I don't know. I never saw another word about them.
+shopSave|dealer|Here, I'll put it away for you.
+shopFan|dealer|Go on. See how it opens.
+shopFan2|dealer|I'll have to put that one away. Everybody wants to try it.
+shopEye|dealer|You work with your hands. How close can you come to a yard without a rule?
+shopWorth|king|What do I get if I'm right?
+shopBlue|dealer|That end of blue tape. Here. Pull it along the board. Pin it where you think a yard comes to.
+shopHonest|dealer|Within an inch either way. Don't let me see you counting fingers.
+shopShort|dealer|Short. You'd have a line of women outside my door by tomorrow.
+shopLong|dealer|That's generous. You wouldn't be in business long.
+shopNear|dealer|You're out by less than two inches. Try it again.
+shopFair|dealer|Look at that. You've come within an inch.
+shopExact|dealer|Well. I couldn't have done that with a rule.
+shopOwn|dealer|Take it. I said I would.
+shopRedo|dealer|Another go? I'll turn my back.
+shopNail|dealer|You can start at the brass tack. I'll bring out the rule when you're done.
+shopBlueBack|dealer|That was the last of the blue. You can practice all you want.
+shopRibbon|king|It'll give me a better grip if that stick gets wet.
+shopBalance|dealer|Have you tried the tape over by the window?
+shopClaim|dealer|It calls them slaves.
+shopName|king|Edward. Is there another name after that?
+shopOnly|dealer|Just Edward. That's all they've put.
+shopWait|king|Would you leave that out a minute?
+shopPaper|dealer|You want the paper again? Let me get these buttons out of your way.
+shopBundle|dealer|My good buttons! Don't get them mixed up with the brass ones.
+shopMark|dealer|Put a pin in when you're ready.
+shopThimble|dealer|You could fit twice that between your hands. Go on, pull.
+shopMorning|dealer|She was in here before you. Didn't say a word to me.
+shopSmall|dealer|That's half a yard if it's an inch!
+shopPole|king|I could use something like this on a handle.
+shopLook|dealer|The tape? Other table, by the window.

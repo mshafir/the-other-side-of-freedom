@@ -1,0 +1,109 @@
+# Invented households. Historical contexts and time gaps in Brunswick-making.md.
+# Upper road. A lookout, a mother and an unusual piece of furniture.
+stoopCall|rebecca|Mind the mud there. That hole's deeper than it looks.
+stoopCup|rebecca|Is that water going to the jail? They'll want to look in the cup.
+stoopPast|rebecca|Wait a minute. You went in there, didn't you?
+stoopSon|rebecca|Did you see a tall fellow with a burn on his cheek?
+stoopSon2|king|In the stocks?
+stoopSon3|rebecca|No. On the gate. My son. He's in the militia.
+stoopSon4|rebecca|He used to cut across the field when he saw a man in uniform.
+stoopSon5|king|I'd have been right behind him.
+stoopSon6|rebecca|The British were here all winter. Had six men sleeping where I wash the dishes.
+stoopSon7|king|I'd have slept on the floor if they'd taken me with them.
+stoopSon8|rebecca|You'd have gone with them?
+stoopSon9|king|In Carolina, I ran to the British. I was free till the Americans took me off that boat.
+stoopSon10|rebecca|Do you know where my boy was that winter?
+stoopSon11|rebecca|Sleeping under a pile of leaves in the woods.
+stoopSon12|king|Did they ever find him?
+stoopSon13|rebecca|No. I took food out there every night.
+stoopWindow|king|Every night. Weren't you frightened of them following you?
+stoopWindow2|rebecca|Scared to death. Went out that door and came round the front three times some nights.
+stoopWindow3|rebecca|If I got here and saw anybody, I'd just sit a while.
+stoopWindow4|king|Is that why we're sitting here?
+stoopWindow5|rebecca|Well, you did keep looking over your shoulder.
+stoopBread|rebecca|Well. You're not the only one who's gone sneaking around with a piece of bread.
+stoopQuiet|rebecca|I haven't told him we talked.
+stoopAway|rebecca|If somebody asks, you've been sitting right here.
+stoopRun|rebecca|There's no need to run. Plenty of room up here.
+# Market street. The house looks much more expensive from here.
+stoopWim|wim|You there. Do you know anything about building?
+stoopBoard|wim|I need a man to settle something. You a mason?
+stoopBoard2|king|Carpenter.
+stoopBoard3|wim|Better still. My daughter says I paid for four brick walls.
+stoopBoard4|scudder|I said it looks as if you paid for four.
+stoopBoard5|wim|Try the wall at the front. Give it a good knock. Then try the side.
+stoopFront|king|Solid brick.
+stoopCorner|king|Oh, I see. All boards round here.
+stoopStart|scudder|Go on, try the wall facing the road as well.
+stoopFar|scudder|That's the front. Now go round the corner.
+stoopDone|king|That's a plank house with a brick face.
+stoopDone2|wim|A very fine brick face, mind you.
+stoopDone3|scudder|Ask him what he did the day my husband came to call.
+stoopDone4|wim|He came on a good horse. I met him at the road.
+stoopDone5|scudder|And you talked to him for an hour. He never got as far as the gate.
+stoopSonLaw|scudder|I told him before we got married. He knew already.
+stoopHigh|wim|If you don't go calling round the back, we're as rich as anybody on the street.
+stoopHome|scudder|Some days he sits out here with a brick under his foot, waiting for a stranger.
+stoopSeat|wim|Here, sit a minute. She tells this one better than I do.
+# Near the wharves. Amos keeps his skill and his name to himself.
+stoopAmos|amos|You're wearing a groove in that road, friend.
+stoopShip|amos|I've been seeing you down at the water.
+stoopRiver|amos|I hope you're not asking how long a man can swim.
+stoopRiver2|king|You swim?
+stoopRiver3|amos|Not a stroke. Built the ladder to get back out.
+stoopHere|king|A man over at the jail said he got twelve miles.
+stoopHere2|amos|I believe it. You can walk straight out of here. It's at the next house they ask questions.
+stoopHere3|amos|What do they call you over there?
+stoopHere4|king|Boston.
+stoopHere5|king|How about you?
+stoopHere6|amos|Amos. If I ever have to go down that road I'll give them a different name at every door.
+stoopHere7|king|A man calls one of them out after you, how will you know which one to turn round for?
+stoopHere8|amos|Oh, I won't turn round.
+stoopName|king|The sentry at the ferry knows my name.
+stoopName2|amos|Did you tell him?
+stoopName3|king|No.
+stoopName4|king|I hadn't said a word to the man before.
+stoopName5|amos|Fancy that. All those people crossing and the man he knows is the one who's staying.
+stoopRed|amos|I heard the cooper's place was full of people. I'd give them a little room.
+stoopReady|amos|Back again. Good. I was beginning to wonder.
+stoopNo|amos|Wouldn't be much of a ladder if I couldn't mend it.
+stoopSlow|amos|Take a breath. The river'll wait.
+# Well-side. Winifred and the fire.
+stoopAsh|win|I could smell that fire all the way up here.
+stoopBlue|win|You got that bolt of blue cloth out of there? Lord, I thought it was gone.
+stoopNoBlue|win|They've been trying to cut a good piece out of that bolt ever since the fire.
+stoopMissing|win|You missed a sight. Half the market turned out to pass buckets.
+stoopRemember|win|There's a smell you never get out of your nose. Even after the rain.
+stoopBurn|win|See that row of buildings? I saw men take a house down there with hooks, once.
+stoopBurn2|king|What for?
+stoopBurn3|win|To stop it spreading. Fire had jumped the street already. Bakehouse on one side, a cooper's on the other.
+stoopBurn4|win|I kept a little girl on my lap all afternoon. Had her head in my apron.
+stoopBurn5|king|Where was her mother?
+stoopBurn6|win|Right here beside me. Watching them pull the roof off her house.
+stoopSmell|win|If you smell something burning, look under that heap of cloth by the well. I don't like the way it looks.
+stoopBucket|win|My bucket's never come back. Got my whole name on it.
+stoopHand|win|You can carry a bucket or you can stand back. That whole business of running up empty handed, I don't understand it.
+# A stage passenger.
+stoopBag|jemima|You're not the driver, are you?
+stoopRoad|jemima|We were going along nicely until he asked me which county I lived in.
+stoopRoad2|king|Who did?
+stoopRoad3|jemima|The driver. I said, the one we're in. He said, no, you've been out of it two miles now.
+stoopRoad4|king|Was he expected to know where you lived?
+stoopRoad5|jemima|He says I need papers and he's the one they'll fine. I said a fine of twenty pounds might do him some good.
+stoopRoad6|jemima|He brought me back.
+stoopRider|jemima|If I had your horse I'd be in Elizabeth Town by supper.
+stoopCoach|jemima|Are you the one who mended the coach? You've done me a great injury.
+stoopPay|jemima|He asked for the fare back here, too. I put my hands under me and sat on them.
+stoopWait|jemima|I did have a letter. I remember quite distinctly setting it on the mantel.
+# Downriver.
+stoopLevi|levi|You see that little patch of bare ground? Used to be a warehouse there.
+stoopLoad|levi|When I worked up at the Landing we could get seventy barrels on a scow.
+stoopLoad2|king|How many of those did you roll down there yourself?
+stoopLoad3|levi|Do you mean how many I rolled, or how many the fellow with the pencil said I rolled?
+stoopLoad4|king|Did he pay you?
+stoopLoad5|levi|He paid the man who sent me. I put a little cross on my last barrel so I knew when it was time to stop.
+stoopBridge|king|If there's a bridge up there, why do all these people wait for the ferry?
+stoopBridge2|levi|Same reason I sit here when there's a good seat across the street. It's a long walk.
+stoopBridge3|levi|It's the other landing. Upriver. You go on up there, they'll ask you the same questions.
+stoopWork|levi|That was you over on the lighter? Nice work.
+stoopSeat2|levi|If you've got a moment, come on up.

@@ -1,0 +1,13 @@
+# The first dusk. The tower and the raid are historical. The crew's watch is imagined.
+seaTwo|king|I make out two lights. Is one of them the Hook?
+seaTop|mate|The high one. What's the other one doing?
+seaStudy|mate|Keep the tower in the glass. See if the gap changes.
+seaLamp|king|There. A ship. She's passing right across the light.
+seaPast|mate|Ah, she's going by us.
+seaTable|king|I bet they're sitting down to supper.
+seaMercy|mate|Boston, have a little mercy.
+seaTower|king|I thought the Americans took the lamps out.
+seaCasks|mate|Oh, they did. Took the oil too.
+seaBrits|mate|British got her lit again. Otherwise how would they get the fleet in?
+seaSail|king|Sail out there. A light on her stern.
+seaSail2|mate|Can you see the light on the Hook? Watch her against it.

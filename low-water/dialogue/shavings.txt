@@ -1,0 +1,54 @@
+# Optional moments at three outdoor work sites. Dramatized. Only the four
+# shared lines in joinery.txt recount the incident with the stolen nails.
+roseGive|forge|You can have that one.
+rosePoint|king|I just wanted to see the head.
+roseFour|king|Four blows. You can see every one of them.
+roseHear|forge|You been counting?
+roseSay|king|I do that.
+roseSay2|king|There. Right where I found it.
+roseQuiet|forge|I saw you put it back.
+roseBack|forge|I left it out for you.
+roseSome|forge|Only one in the county that's got a name on it.
+roseWarm|forge|Take one off the box. The ones up here'll burn you.
+roseHome|king|Same as the ones in the window.
+roseSoft|forge|I know. I made those, too.
+curlThere|cart|Go on, take one. Hold it up.
+curlYou|king|I can see the house right through it.
+curlGood|cart|I know a man who can cut them so thin, you can read print through them.
+curlWhere|king|Where do I find him?
+curlHere|cart|Oh, he was here this morning. He seems to have lost his touch.
+curlAgain|cart|Thinner than the last one?
+curlRag|king|Getting there.
+curlNo|cart|Well, you don't have to be polite about it.
+curlWind|cart|Here, mind the wind!
+beatFirst|coop|That's how my brother used to get my attention.
+beatJoin|coop|Listen. Knock it back to me. Just the way I do it.
+beatCopies|coop|There you go. Now try this one.
+beatMiss|coop|That's close. Listen again.
+beatOnce|coop|Hold on. Let me finish mine first.
+beatProper|coop|I'd hear that in the street and I'd come running, because it meant he was back.
+beatLate|coop|He used to go to sea. Before the war.
+beatDone|coop|He'd be down here in a minute if he heard us.
+beatTry|coop|Another go? All right, play it back to me.
+beatLeave|coop|Took me a while to get it, too.
+beatKnow|king|Your brother, the one who drives the cart?
+beatYes|coop|If you see him, you can ask him yourself.
+beatCart|teamster|You've been talking to my brother.
+beatCart2|king|Why that particular knock?
+beatCart3|teamster|One knock for every shilling I borrowed from him when I went to sea.
+beatPaid|king|You paid him, then?
+beatLaugh|teamster|Oh, he'd have a lot to say about that.
+beatFence|coop|You'll see five bright nail heads on the end of his box at the big wharf. Do that on there.
+beatEarly|teamster|How did you know that?
+beatOther|teamster|That's not quite the way we do it.
+beatOnceMore|teamster|Go on, do it again.
+beatGood|teamster|Does that sound like five shillings to you?
+beatHold|coop|Watch the mallet. Right along here.
+beatCarry|coop|He'd do one, then three quick ones, then one to finish.
+beatRest|coop|The first two are close together. Leave a little space for the third.
+
+# Distracting the factor a second or third time.
+waStone2|agent|Is that you again? Come on.
+waStone3|agent|If you break one more window, you pay for it.
+waStone4|agent|Whoever you are, you can stop that now.
+waStone5|agent|I've got all afternoon.

@@ -1,0 +1,35 @@
+# An invented prisoner in the shared room by the stocks. No names survive.
+slitHere|below|Here. Down by your knee.
+slitAsk|king|You see the young man in the stocks?
+slitKnow|below|With the torn shirt? That's his plate.
+slitWhole|below|It won't go through like that. Break it.
+slitKeep|below|Easy. Keep hold till I get it.
+slitPlate|below|On his plate. There you go.
+slitHand|below|You couldn't spare me the heel, could you?
+slitOne|king|All right. Hold your hand out.
+slitWarm|below|It's still warm.
+slitOther|king|Sorry. He might need it tomorrow.
+slitSlow|below|Then he'd better eat it slow.
+slitDuck|below|Wait. He's coming back.
+slitAway|below|All right. You can reach in now.
+slitBack|below|I've still got his plate.
+slitLeft|below|Don't leave it on the sill. They'll see it.
+slitGone|below|It's gone down to him. Go look.
+slitTwo|prisoner|We both did. Listen. The loose gate at the loading shed? The weights ought to make ten.
+slitShare|king|He and the fellow at the window split it.
+slitFed|bread|Oh, good. I was worried he'd have to smell it go by.
+slitTurn|king|All of it. Says he's saving some.
+slitNice|bread|There. At least I know he won't have to wait for me in the morning.
+slitHow|bread|There you are. Did he get it?
+slitAll|king|He got the whole thing.
+slitPie|bread|And the little one in the cloth, that's for you. Put it in your pocket.
+slitOneMore|below|Any more?
+slitMine|king|There's this little one I was keeping for myself.
+slitHim|below|You sure?
+slitPush|king|Quick. Take it.
+slitThanks|below|Thank you. I didn't think you'd come back.
+slitShared|king|I should've told her how many men there were.
+slitPocket|king|I keep feeling in my pocket. I know it's gone.
+slitGave|king|And I gave the man at the window mine.
+slitQuiet|bread|Oh. You must have been hungry yourself.
+slitBook|breadstall|I heard they were sharing. I'll see what I can take up tomorrow.

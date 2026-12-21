@@ -1,0 +1,33 @@
+# A fictional shop trading wares from elsewhere in the county.
+potDrop|apprentice|Oh, don't step there. I thought I'd swept it all up.
+potDare|king|One plate? I've broken more than that just getting out of bed.
+potCount|apprentice|Three jars. They came up from Cheesequake. Do you have any idea how long I've been waiting for them?
+potFault|apprentice|I know I packed them right. Go down by the long wharf, would you? There's one crate left.
+potBlue|apprentice|Lift the lid. If you see blue curls, those are mine. Look under the straw before you touch anything.
+potWhere|apprentice|The planks below the sail loft. There's a pile of boxes by the steps.
+potNothing|king|No. Brown all over. No blue at all.
+potPlate|king|Plates. I hope she never has to send them anywhere.
+potRight|king|There they are. Two curls. Like a little spring out of a watch.
+potTip|king|If I lift out the straw here, I can see the bottom.
+potNail|king|There you are. Every time that box hits the ground, the end of that nail hits the jar.
+potClaim|king|I can drive it out. If anyone asks who packed this load, tell them to look at the box first.
+potBroke|apprentice|I thought it was me. He was going to take it out of my pay. Will you show my father?
+potShow|king|Give him this. And next time he makes a box, tell him to turn the ends over.
+potThanks|apprentice|The way he tells it, he taught me everything I know. Come inside. Let me teach you something.
+potShape|apprentice|Put your hand to the clay on the right. Hold it there to push in. Move out to draw the clay out.
+potTry|apprentice|See the brass fingers? Bring the side of the jar up to each one, from the foot to the lip.
+potGood|apprentice|That one's right. Follow it round the shoulder.
+potTop|apprentice|Keep the lip narrow or we'll never get a cork to fit.
+potBlue2|apprentice|I'd put a curl on that. Dip your brush, then draw it on the front. It'll come out blue when we fire it.
+potAgain|apprentice|A little more. Take your time.
+potMark|apprentice|There. Put the brush back in the pot when you're happy with it.
+potDry|apprentice|That'll need to dry. Who are you going to give it to?
+potOne|king|Do you know the woman with the ovens?
+potTwo|apprentice|Hester? She'd want to pickle something in it. Or there's Elias. He smashes one a month.
+potTell|apprentice|Tell one of them I'll send it round when it's ready. Go on, or I'll be tempted to keep it.
+potApple|farmer|For me? Tell her I'll take whatever she sends. I've got a floor down there that's nothing but broken bits of pot.
+potApple2|king|She said as much.
+potUse|bread|I know just where it'll go. I've got six cabbages to get out of sight before my husband sees them.
+potUse2|king|He'll smell them cooking.
+potUse3|bread|I'm going to pickle them. He won't know till Christmas.
+potLater|apprentice|He's been in there all morning turning the nails over. He keeps looking out here to see if I've noticed.

@@ -1,0 +1,17 @@
+# A carpenter at the stocks. The notch and the dialogue are invented.
+# barsSame paraphrases part of King's account, Methodist Magazine p. 110.
+barsFeel|prisoner|Feel that little notch, just under your thumb?
+barsNail|prisoner|I made that with a nail.
+barsWhole|king|That must've taken you all night.
+barsWhich|prisoner|Which night?
+barsClose|prisoner|Take your hand away. He can see you.
+barsHit|watch|Keep your hands off the iron.
+barsSame|older|I was afraid to try it. If they caught me, they'd do the same to me.
+barsWas|king|How long have they had him in there?
+barsNever|gaoler|I couldn't tell you. He was here when I came.
+# A different question by the cup on the table in New York.
+tableWhat|friend|How'd you get close enough to talk to him?
+tableCup|king|They let me take him a cup of water.
+tableCup2|king|I tried the iron. You could see where he'd been working at it.
+tableCup3|violet|After you saw all that, you still went?
+tableCup4|king|Well, I didn't go that night.

@@ -1,0 +1,45 @@
+# An orchard and two imaginary neighbours. The quantities in the recollection
+# are in a sworn New Brunswick loss inventory, Middlesex County, folio 153.
+apCall|farmer|How fast are your hands?
+apTalk|king|Fast enough to keep my fingers so far.
+apWind|farmer|Come on, then. I've got three trees left. We can get a pressing out of them if you keep the good ones off the ground.
+apWay|farmer|Look for the trees I've tied a straw rope to. Get the basket under the branch. Give the rope a tug when you're ready.
+apCatch|farmer|Watch the leaves. I can see them shake from here.
+apRed|farmer|Take the red ones first. The others need another week.
+apGreen|farmer|The next tree's all yellow. Watch it, these come in pairs.
+apBoth|farmer|Both kinds on that one. My boy tried a graft. I laughed at him. Here we are.
+apSpoil|farmer|Leave the black ones to the wasps.
+apFew|farmer|That's all right. There's a few more up there.
+apGood|farmer|I can hear that basket getting heavy.
+apOuch|king|That one went straight down the back of my shirt.
+apOut|farmer|Bring those into the press house. The rest can go to the hogs.
+apHands|farmer|Tip that basket into the mill and turn the handle. Keep going till the teeth stop catching.
+apCrush|farmer|Good. We've got the pulp in cloth. Lean on the bar now. Ease off if you see the juice run over the side.
+apCreak|farmer|Easy. You'll split the cloth.
+apReady|king|I can smell it from here.
+apPrice|farmer|You from New York?
+apYes|king|My wife's there.
+apBurn|farmer|I should take you down to my neighbor's place. The British came through there. Kitchen, barn, shop. All gone.
+apBurn2|king|You think I don't know what they do?
+apNames|farmer|I don't know you at all. Only, when you go back to New York, tell them what you saw. Will you?
+apGate|farmer|Just east of here. They call it the old farm. Round the side, by the straw hives. Take her the first of this.
+apLetter|orchardwife|Is that from Elias? I could do with a drink.
+apRound|king|He said I ought to see your place. He told me about the houses the British burnt.
+apCount|orchardwife|There's a man in town been counting what he lost. He's got the size of everything. Right down to the kitchen.
+apPoint|orchardwife|Can you tell me what he's got to say about his bees? He had the best honey in Brunswick.
+apHouse|king|Two hives of bees. Thirteen empty hives.
+apTrees|orchardwife|Seventy little apple trees. Seventy. You can build a shed in a morning. How long does it take to grow an apple?
+apAsk|king|He told me to tell them in New York.
+apWhom|orchardwife|Who in New York?
+apReply|king|He didn't say.
+apLast|orchardwife|Then tell your wife. Maybe she'll tell somebody else.
+apExtra|orchardwife|Tell him I kept the jug, too.
+apGo|orchardwife|Look under that bit of board. I've put a stone on it to keep it there.
+apTry|farmer|The birds got the rest. Just as well you came by.
+apLeft|orchardwife|Listen. You can hear them working before you reach the hives.
+apNews|king|Elias asked me to tell you. What happened when the army came through Brunswick.
+apNews2|violet|Why me?
+apNews3|king|He wanted someone in New York to know.
+apNews4|king|A whole farm in ashes. Even the young apple trees. Seventy of them. I told the woman I'd tell you.
+apNews5|violet|Our soldiers?
+apNews6|king|That's what she said.

@@ -1,0 +1,84 @@
+# The silver case. A fictional household. See Brunswick-making.md for the
+# distinct sources for the house, the billets, the claim and the watch paper.
+# Philip turns the pages of a private list at the roadside.
+stileCall|philip|Do you know anything about laying tile?
+stileSpoon|philip|My sister wants me to take down a chimney. With a teaspoon.
+stileSee|king|Let me see the spoon.
+stileBent|philip|Well, it's a little bent now.
+stileAsk|king|What's in the chimney?
+stileWatch|philip|Our father's watch, according to her. I've got it here with the things the British took.
+stileLetter|philip|She won't put her name to it.
+stileTurn|philip|Go up to the river window. Turn around. First door on your left.
+stileTell|philip|Tell Phoebe I've got my pen out here. I'll wait.
+stileLift|philip|Press the iron with your thumb. Door sticks a little.
+stileBusy|philip|If she's got you tapping on bricks, I've been all the way up that chimney.
+stileHard|philip|Did she tell you there were twelve of them?
+stileCount|king|Where'd you sleep?
+stileGone|philip|Behind the door, same as her. I spent most of that winter trying not to cough.
+stileCold|philip|If you woke one up you had to go and build the fire.
+stileHint|king|Do you remember a looking glass?
+stileGreen|philip|Down in the kitchen. Big green chest. There's a pile of old boards on top of it.
+stileBack|philip|Ah. That's my doing. Try lifting them from the ends.
+stileDare|philip|You went and looked through that hole, didn't you?
+stileToday|philip|I ought to go up and look myself.
+stileReady|philip|You found something.
+stileSteps|philip|Are you leaving? Give me a minute. Just while the ink dries.
+stileBoots|philip|Hold on. There's a nail in the step. Mind your feet.
+stileStock|philip|That little mare of yours has her eye on my beans.
+stileFlash|philip|It's coming in the window again. The rain.
+stileLate|philip|I wanted to finish before we lose the light.
+stileAgain|philip|Is she still up there?
+# At the top of the stairs.
+stileHo|phoebe|In here! On the street side.
+stileAt|phoebe|Oh, you found the room. Did Philip send you?
+stileSold|king|He's got a list of what's missing.
+stileStrange|phoebe|Read me the part about the watch.
+stileLent|king|He says the British took it.
+stileShut|phoebe|That's Philip for you. He was asleep.
+stileWho|king|What did you see?
+stileMemory|phoebe|A hand. Reaching in behind one of those blue tiles.
+stilePale|phoebe|I saw the silver catch the light. I even heard the tile go back in.
+stileHead|king|Where were you standing?
+stileBehind|phoebe|In the little room behind me. With the door shut.
+stileHinge|phoebe|Here. Go on through. Pull the door to. There's a hole where the lock was.
+stileOwn|phoebe|My brother's outside putting a price on everything we lost.
+stileWrong|phoebe|He wants me to swear to something I didn't see.
+stileOff|king|All twelve in this room?
+stileStraw|phoebe|Twelve officers. On straw. If my mother wanted to get out, she had to step right over them.
+stileBoot|phoebe|She knew every man who slept with his boots on.
+stileDad|phoebe|You should have seen us when they came. We had ribbons hanging out the windows.
+stileHoles|phoebe|You can still see the nail holes.
+stileSoldier|king|When I got to their camp I had the clothes on my back.
+stileRun|king|I thought they'd send me back to the man I ran from.
+stileDid|phoebe|Did they?
+stileNo|king|No. They took me in.
+stileFather|phoebe|My father went out on the road to meet them. In his Sunday coat.
+stileShe|phoebe|They gave him a pitchfork. Had him carry in the straw.
+stileThrough|phoebe|Come around behind the door. You can pull it shut from this side.
+stileGap|phoebe|Get your eye right up to that hole in the wood.
+stileEmpty|king|All I see is a table.
+stileBeside|king|I'd have to see around a corner.
+stileWhere|phoebe|Between the two windows? Oh.
+stileMirror|phoebe|There was a looking glass there.
+stileMark|king|Four little marks where the feet stood.
+stileSaved|phoebe|When they left we put what we could save in the cellar. We thought they'd come back.
+stileKitchen|phoebe|Look in the green chest in the kitchen. Go down both flights of stairs.
+stileStair|phoebe|Go down the stairs. Walk back to the river end of the hall for the next flight.
+stileHorse|phoebe|There was a little dog under the horse's nose. I could've sworn he was about to step on it.
+stileBlue|phoebe|Blue and white. The horse was going to my left.
+stileWhy|phoebe|I watched that dog through the winter. I had a name for him.
+stileName|king|What did you call him?
+stileYap|phoebe|Philip.
+stileWelcome|phoebe|You've got Mother's glass! I forgot how pretty it was.
+stileHad|phoebe|How'd you know to look for that?
+stileTable|phoebe|It goes on the table. Right there between the windows.
+stileBelow|king|Somebody went to a lot of trouble to keep this chest shut.
+stileNails|king|Old fence boards. A few of the nails are still in them.
+stileTop|king|Something's lying across that one.
+stileSave|king|Take the weight off first.
+stileClang|king|That one nearly had my finger.
+stileOne|king|There's room to lift the lid now.
+stileFind|king|Well, there's a face I know.
+stileStove|king|I could almost stand up in that fireplace.
+stileGlass|king|Careful. Mind the banister.
+

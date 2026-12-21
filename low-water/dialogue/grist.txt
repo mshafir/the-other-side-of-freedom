@@ -1,0 +1,41 @@
+# The Sunday turn. The mill and the local custom are invented.
+grStop|miller|Hear that? No, you don't. That's the problem.
+grStone|king|The wheel's stopped.
+grArm|miller|Something came down with the water. Jammed up the gate. How are you on ladders?
+grStep|king|Going up or coming down?
+grWhere|miller|Round the side. Follow the wooden trough uphill. A ladder with a red rag on it. You'll see it.
+grEase|miller|Take the branches out, one at a time. Don't pull on one that's pinned under another.
+grTop|king|That's a lot of wood for one little stream.
+grCatch|king|Something's still on top of that one.
+grTwo|king|If I pull any harder the whole thing will go.
+grTurn|miller|Give a pull on the iron ring on my side. See if you can get the gate up.
+grGo|king|There it goes!
+grInside|miller|Come on in. I've got a job for you.
+grBag|miller|Give me a hand with these last two bags. I'll give you a turn of your own on Sunday.
+grSize|king|What use is a turn to me? I haven't got any wheat.
+grFamily|miller|You'll find some. You look like a man who knows his way around a mill.
+grSunday|king|My father was a mill cutter. I don't think you'd have got him in here on Sunday.
+grTaught|miller|A man of principle.
+grLay|king|No. He was out in the fields half the day. Sundays were the only time he could grow anything for us.
+grBell|miller|That little arm with the chalk on it tells you how much grain to let through. Keep the iron pointer inside the chalk marks.
+grEars|miller|Left to slow it down. Right to feed more. Listen to the stone.
+grTry|miller|First sack's open. Tip it into the hopper.
+grThin|miller|Hear that squeal? Give it a little more grain.
+grThick|miller|You'll choke it! Ease off a bit.
+grTorn|miller|There. I've shut off the water. Put your hand on the sack and we can start again.
+grClose|miller|That's it. You got the sound.
+grNext|miller|One down. Get the other sack. Mind the water. She's coming in fits and starts now.
+grBoy|miller|And what'd he do with the rest of the day? Your father.
+grRead|king|Went into the woods. Took a book. Stayed there reading till the sun went down.
+grWell|miller|Huh. And me offering you a Sunday shift.
+grSit|king|He'd like it up here.
+grPath|miller|You ever want a little peace, there's a seat above the water. Long way up. Just follow the trough to the end.
+grBide|miller|I'll have enough to fill the next wagon by morning. Provided it comes.
+grBook|older|My father was taken from Africa when he was young. Every night he prayed with us, and read to anyone who wanted to listen.
+grBook2|older|When he died we missed him terribly.
+grTime|king|All I can hear up here is the water.
+grQuiet|king|I think I'll stay a little longer.
+grStop2|miller|She'll be running till we run out of grain. That's why I come outside to talk to you.
+dyMother|herb|Know much about plants?
+dyMother2|king|My mother did. There were Native people she knew who taught her about herbs. When anybody took sick, they came looking for her.
+dyMother3|herb|Well, let's see what you picked up.

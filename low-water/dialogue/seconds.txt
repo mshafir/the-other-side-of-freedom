@@ -1,0 +1,18 @@
+yardHey|watch|Hey!
+yardThere|watch|Hold up!
+yardWait|watch|Wait!
+ivSecond|barlow|Oh, I like playing with you.
+ivThird|barlow|You know when I quit? When I think I could get one more.
+ivReady|barlow|Right. Let me at it.
+ivScratch|barlow|Leave a little room for my marks, will you?
+ivStill|barlow|Don't you get tired of my company?
+tpSkip|martin|On the line. Doesn't count.
+tpNick|martin|Oh, look at that. Just the edge.
+waDog|agent|You again! What did I tell you?
+waDog2|agent|Get away from that washing!
+waDog3|agent|Do I have to put a dog in here?
+aisleKnee|mercy|Get down on one knee. Can you see it?
+aisleUp|caleb|Up with it! There’s a stool under us.
+postOther|needle|That's brown. He said blue, didn't he?
+postSleeve|needle|Middle one. Look just under the sleeve.
+

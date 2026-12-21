@@ -1,0 +1,59 @@
+# The repair is fiction. The memory while accounting for three nails
+# follows the memoir, February 1798, at the storehouse in Carolina.
+saUp|king|How far did you get it?
+saUp2|foreman|About there.
+saLean|foreman|I put my back into it.
+saLean2|king|I can tell. You've split the paint.
+saCrack|foreman|Easy. You know what it costs to get a piece of glass in here?
+saTight|king|This side's rubbing. I'll have to get the whole thing out.
+saTool|foreman|Those are my good pincers on the sill. Don't go hammering with them.
+saRub|king|That narrow board's in the way. I'll pull the nails.
+saStick|king|That's for holding it up once I get it moving.
+saNudge|king|Give it a pull. Keep pulling till it's loose.
+saOne|foreman|How many of those do you think you'll need?
+saTwo|king|I plan to put them all back.
+saDropped|king|Where did that go?
+saLeave|foreman|Just leave it. There's half a keg of them downstairs.
+saLeave2|king|I need you to see it.
+saLook|foreman|I saw it go. Right there, between the bowl and the glass.
+saThree|king|Three.
+saThree2|foreman|All right. Three.
+saCarolina|older|In Carolina we were building a storehouse. Nails cost so much they weighed out each man's share.
+saCharge|older|It was my turn to watch the nails while the men ate. When another boy came back I went to get my dinner.
+saTook|older|He took all of one man's nails. They said it was me.
+saDown|older|After the beating, it was three weeks before I could work again.
+saPull|foreman|You should be able to get that strip off now.
+saStore|foreman|You want me to take the other end?
+saStore2|king|You can clear that bench for me.
+saBrace|king|Up on its side in the vise, I think.
+saSmudge|king|Look at the paint the frame's left on the edge. There's two places where it's catching.
+saHere|foreman|Try that little plane there on the bench.
+saCross|king|Hear that? I'm going against the grain.
+saOther|king|Grain turns at the knot. I'll have to come at it from the other end.
+saShort|foreman|Aren't you going to take it all the way down?
+saShort2|king|Only where you see the paint.
+saPlane|king|Start a little before the mark. Keep it going.
+saTurn|king|I'll put the plane down on the other side of that patch.
+saChip|foreman|You're getting a nice shaving off that.
+saGone|king|That's one of them.
+saLast|king|There. I'll try it in the frame.
+saBack|foreman|I've got the nails. You lift it.
+saBump|foreman|Bit higher. I need room for the prop.
+saProp|foreman|That piece of wood on the sill. Set it under there.
+saEasy|foreman|Look at that. I could open it with one finger.
+saEasy2|king|Well, try to stick to one.
+saLater|foreman|There's a good breeze coming in now.
+saLead|king|Did he give you a name?
+saLead2|foreman|No. How many people do you know in that jail?
+saLead3|king|I'd better go see.
+saRoom|foreman|I'll leave that plane out for you.
+saJar|foreman|Did he get his drink?
+saJar2|king|I had to hold the cup up for him.
+saAsked|foreman|Have you stopped at the jail yet?
+saAsked2|king|I'm on my way.
+saNights|king|I can lift it with one hand now. Without a sound.
+saBroke|foreman|Come back to the window when you're ready.
+saPlain|foreman|You left the sash on the bench.
+saLeft|king|I took just enough off. Now to get it back in.
+saPush|king|I can get it past the first mark. It's still rubbing further up.
+saEven|king|That nail isn't quite home yet.

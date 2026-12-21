@@ -1,0 +1,103 @@
+# Encounters for people moving through the streets. All are dramatizations.
+liveWard|king|Are you with Ward's old company?
+liveWard2|watch|You been up to see him? How's the leg?
+liveWard3|king|He says to tell you he can stand without the stick.
+liveWard4|watch|I know he can. I saw him through a hole in the fence, playing ninepins.
+liveWard5|watch|I’ll tell the boys. You're out a little late sometimes yourself. Best stay out of the road on my watch.
+liveWard6|watch|You're the fellow that played with Ward. Get out of the road before the corporal sees you.
+liveWard7|guest|One man came by yesterday. Sat down, said nothing, ate two of my good apples. Best visit I've had in months.
+liveCoat|buyer|Did Hester get that bread to the prisoner? My girl was asking.
+liveCrust|king|He put a piece by for morning.
+liveCrust2|buyer|That's what my girl does. Hides the rest in the bed.
+liveWatch|rider|They were asking about a man with a wooden bucket down at the ferry.
+liveWatch2|king|Did they give a name?
+liveWatch3|rider|When have you ever seen a bucket with a name on it?
+liveFlood|cart|You're the one got those barrels in? The old man told me he did it himself.
+liveFlood2|king|Well, he told me just how he'd have done it.
+liveLine|groom|I saw you down there with Pieter's line. He still making people do all his fishing?
+livePole|king|He does the hard part.
+livePole2|groom|What's that, eating them?
+liveDog|yeoman|You can walk the road again. Eliza's got them all penned up.
+liveDog2|king|That dog could run the place without either of us.
+liveBarrel|rider|You got across with the whole load? Ah. That's sixpence I'm never going to see again.
+liveCoach|needle|Tell your driver he owes me a new petticoat. The road's a sea of mud.
+liveWait|groom|That man you waited for? Wrote a thank you on the back of his pass.
+liveLeft|groom|Your passenger came back. Said he knew where his pass was now. Halfway to Amboy, in his bag.
+liveJar|buyer|Has Hester told you how many cabbages she's putting in that pot? I've got my money on five.
+liveFruit|teamster|There was a time I'd come off that hill with a whole load of apples. Look at the gaps in the rows.
+liveSack|teamster|Don't stop that wheel again. First time in a month my wagon's had the springs down.
+liveRig|dealer|I saw the sail you patched from here. Who taught you that?
+liveRig2|king|Kitty.
+liveRig3|dealer|Well, she ought to pay you. That's a paying job.
+liveBlue|yeoman|That little scrap of blue! Could you make out the name on the stern from up there?
+liveHonest|king|Not with his glass, no.
+liveHeat|buyer|The butter's come and gone. I came down for a pound. Now I'm carrying the plates home empty.
+liveWeight|buyer|Dinah says she owes me two ounces. How in the world does she remember what I bought?
+liveScene|buyer|I asked Jane for the time and got the whole story about the weights. Try getting her off the subject.
+liveScene2|king|Did they make it right?
+liveScene3|buyer|They gave me an apple. I don't even like apples.
+liveThree|rider|A man on the wharf keeps calling out three names. You know who he's looking for?
+liveThree2|king|Sailors. Anybody that might've been aboard the Congress.
+livePrivate|netter|He had his supper. I didn't ask him a single question.
+livePrivate2|netter|Well. I did ask if he'd have some more.
+liveBrother|groom|I went by the net house. Two people wanted to know which boat brought Ned in.
+liveBrother2|king|What'd you tell them?
+liveBrother3|groom|I said I work with horses.
+liveLinen|needle|They've settled with Mrs. Hyde, I hear. She says she'll want her money up front next time.
+liveLinen2|needle|I'd hate to be that boatbuilder when Mrs. Hyde gets there.
+liveHue|needle|Mrs. Van Dyke let me try both dyes on a bit of linen. Held them to the light, couldn't tell them apart.
+liveHue2|king|Keep that to yourself. She'll be mixing a third one for you.
+liveHem|apprentice|I was sent for more buttons for those coats. Grace was smiling. I thought she was ill.
+liveTil|clerk|Someone mended that sash over at the joiner's. He's had his elbows on the sill all afternoon.
+livePins|buyer|I heard you beat Ward. Can I be there when you tell his wife?
+livePins2|buyer|How come every last one of us can beat Ward and you can't?
+livePins3|buyer|A tie. Of all the people to have to play again.
+livePins4|king|Has the man told everybody?
+livePins5|buyer|Far as I know.
+liveMoney|dealer|You still taking the paper? Here, feel how thin it's worn.
+liveMoney2|king|How much did you give for it?
+liveMoney3|dealer|Three eggs. I couldn't get one back now.
+liveSunday|clerk|Look at that. All the doors are open and nobody answers. I hate doing business on a Sunday.
+liveSun2|buyer|My sister's supposed to be at meeting. If you see a woman who looks exactly like me in the tavern, send her home.
+liveFire|king|Did the family in that house ever get the blankets back?
+liveFire2|buyer|One. Her little girl spotted it on a horse. Went right up and pulled it off.
+liveHorse|groom|You know that mare at the livery and me? She's got a fine dry place to sleep. I get to see that she stays dry.
+liveCross|rider|They found a man asleep on the coach roof. Said he'd been there since Newark. Must be nice.
+liveSea|needle|My man follows the water. Every time I see a sail I get up from the table.
+liveSea2|king|I keep thinking about who's looking for me.
+liveSea3|needle|Go on. There's the post house. Try to get a letter through.
+liveOats|teamster|That last hill's a two horse hill. Will you look at the price of oats.
+liveSaw|cart|There's an army wagon out there made out of my kitchen door. You'll know it by the hole where the cat went through.
+liveShop|groom|They'll measure your horse, shoe him, feed him, charge you for a team and ask you to come again.
+liveLineUp|apprentice|If you want to get paid, stand outside the door just before dinner. He won't keep his own dinner waiting.
+liveGown|dealer|Saw a young fellow buy blue cloth for a coat, come back and change it for brown. Can't blame him.
+liveTower|yeoman|The fellow who built that tower never had to carry a bucket up it.
+liveTide|cart|Just look at that mud. There's a good pair of boots buried down there with my feet all but in them.
+liveWater|clerk|I've seen people walk across here when the water's down. Wouldn't do it in these stockings.
+liveGate|buyer|Shade by the gate. Fill your cup over there, just across from the jail.
+liveRing|needle|You can tell who's just come in off a boat. Takes a man a little while to get used to the street standing still.
+liveCoin|buyer|Dropped something? Don't move. If it's silver I get half.
+liveLow|yeoman|Trouble with your shoes? There's a fellow mends them down by the water.
+liveKnee|clerk|My knee does that. Give it a minute.
+liveSlow|groom|Easy, you'll set the horses off!
+liveCare|cart|Hey! Leave some of the road for me!
+liveRun|needle|Watch my elbow!
+liveEasy|teamster|You'll get under the wheels!
+liveTurn|rider|You again! I thought you'd be miles down the road by now.
+liveSecond|buyer|We've been round this way once already. One of us is lost.
+liveStay|yeoman|Good to see a fellow who's not in a rush.
+liveExcuse|dealer|Let me just get round you, love.
+liveNose|king|Here, smell that? That's a whole afternoon with your cousins up in the pasture.
+livePup|king|Look at those feet. Somebody's been in the mud.
+liveBack|king|I know. I'm glad to see you too.
+liveDown|king|Stay there. Good dog.
+liveBirds|bread|Go on, shoo them out. I just swept in there.
+liveCluck|king|Look who came along for the crumbs.
+liveCluck2|bread|I keep trying to count the brown one. She goes round the back and comes out a different hen.
+liveHold|ferry|You won't get a second fare out of him. Watch what he does when she goes out.
+liveLook|king|He's rolled his trousers up.
+liveBoat|ferry|You know what I get out of this? Every now and then somebody drops a shoe.
+liveWardNight|king|One of Ward's men. I might be able to talk to him.
+liveKnock|watch|Did you throw that?
+liveGlass|yeoman|When you're finished looking at me, try the river.
+

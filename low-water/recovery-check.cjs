@@ -1,0 +1,71 @@
+// Exercise a transient graphics interruption on the normal distribution file.
+// The only storage used here belongs to a new, isolated Playwright context.
+const {chromium}=require('playwright')
+const assert=require('node:assert/strict')
+const {pathToFileURL}=require('node:url')
+const {resolve}=require('node:path')
+async function run(){
+ const b=await chromium.launch({channel:'chromium',args:['--enable-gpu']})
+ const errors=[]
+ try{
+    const page=await b.newPage({viewport:{width:1260,height:740}})
+    page.on('pageerror',e=>errors.push(e.message.slice(0,250)))
+    page.on('console',m=>{if(m.type()==='error')errors.push(m.text().slice(0,280))})
+    await page.goto(pathToFileURL(resolve(__dirname,process.argv[2]||'Low-Water.html')).href,{timeout:140000})
+    await page.locator('#go').waitFor({timeout:60000})
+    const frames=count=>page.evaluate(async n=>{while(n-->0)await new Promise(requestAnimationFrame)},count)
+    const saved=()=>page.evaluate(()=>localStorage.getItem('low-water.brun.2'))
+    const interrupt=async()=>{
+       await page.evaluate(()=>{
+          const gl=document.querySelector('body > canvas').getContext('webgl2')
+          window.temporaryLoss=gl.getExtension('WEBGL_lose_context')
+          window.temporaryLoss.loseContext()
+       })
+       await page.locator('#interrupted').waitFor()
+       await page.keyboard.press('Escape')
+       await page.keyboard.press('p')
+       assert(await page.locator('#interrupted').isVisible())
+    }
+    const restore=async()=>{
+       await page.evaluate(()=>temporaryLoss.restoreContext())
+       await page.locator('#interrupted').waitFor({state:'hidden',timeout:60000})
+       await frames(10)
+       assert(!(await page.evaluate(()=>document.querySelector('body > canvas').getContext('webgl2').isContextLost())))
+    }
+    await page.click('#options')
+    await page.selectOption('select[data-pref=mouse]','0')
+    await page.click('#closePage')
+    await page.click('#go')
+    await page.waitForFunction(()=>document.getElementById('sub').textContent.length>1)
+    const words=await page.locator('#sub').textContent()
+    await interrupt()
+    const record=await saved()
+    assert(JSON.parse(record).deck)
+    // Leave the picture off long enough to trigger the explicit reload offer.
+    await page.locator('#tryAgain').waitFor()
+    assert.equal(await saved(),record)
+    await restore()
+    assert.equal(await page.locator('#go').textContent(),'Resume')
+    await page.click('#go')
+    await frames(8)
+    assert.equal(await page.locator('#sub').textContent(),words)
+    await page.keyboard.press('p')
+    await page.click('#quit')
+    await page.locator('#practice').waitFor({timeout:60000})
+    const before=await saved()
+    await page.click('#practice')
+    await page.click('[data-visit="market"]')
+    await frames(48)
+    await interrupt()
+    await frames(22)
+    await restore()
+    await page.click('#go')
+    await frames(33)
+    await page.keyboard.press('m')
+    await page.locator('#folio').waitFor()
+    assert.equal(await saved(),before,'Practice replaced journey')
+    assert.deepEqual(errors,[])
+    console.log('Passed pause on loss, delayed restart offer, same spoken line, market, map, practice save isolation.')
+ }finally{await b.close()}
+}
+run().catch(e=>{console.error(String(e.stack||e).slice(0,700));process.exitCode=1})

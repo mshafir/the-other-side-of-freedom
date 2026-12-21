@@ -1,0 +1,37 @@
+# Two brothers at the storehouse. Chalk numbers are the driver's
+# reckoning for his wager. These aren't registered cask weights.
+pairLighter|teamster|They're little copies of the ones out there. I made the boat too.
+pairCost|king|You could've been there and back by now.
+pairWorth|teamster|I make that trip every day. I only get to make a fool of him once.
+pairWeights|king|What are those, pounds?
+pairPaint|teamster|Oh, we'll be here all night if we try to do it in pounds.
+pairMark|teamster|See that one there? That's the lightest. Number two weighs twice as much.
+pairTip|teamster|Here. Let me point out two you might trade.
+pairOne|teamster|That's the ends even. Now she's leaning to one side.
+pairTwo|teamster|Across you're all right. It's end to end you want to see to.
+pairEven|teamster|Well, you've swapped one for another just like it.
+pairDoor|coop|Who's in here with you?
+pairNo|teamster|A man who knows how to load a boat.
+pairWait|teamster|Look. Tell him how you did it.
+pairComplaint|coop|Can't you see my brother has his thumb on the scale?
+pairFingers|teamster|You can see both my hands from there.
+pairThird|king|If I move this one to the end...
+pairDown|coop|It's a longer arm. You'll put the end of the boat down.
+pairPoint|coop|You might try these two.
+pairBent|coop|That's one end out of the water. How much worse can you make it?
+pairSour|teamster|My brother hasn't paid a wager since the day he was born.
+pairSour2|coop|I haven't lost one yet.
+pairAsk|king|How do I keep them from rolling?
+pairQuarters|coop|These little strips under the cask, see? Rest it there. Keep the belly clear.
+pairHole|teamster|And the bung on top. Remember what happened to the cider.
+pairNoCider|coop|You finished that cider yourself.
+pairRope|king|Same numbers. They're exactly where I put them.
+pairOars|king|That line's catching on the oar.
+pairSet|king|There. Hold.
+pairWrong|king|She's slipping. Have to check her before I turn.
+pairAhead|king|Now, before she swings round.
+pairOther|king|A little wider this time.
+pairDamp|hand|Feet dry?
+pairAlmost|king|One of 'em.
+pairFine|king|Dry as yours.
+

@@ -1,0 +1,28 @@
+# The measure. A fictional dispute over a short pound.
+marketAsk|fruit|I bought a pound of sugar up at Dry Goods. When I got home, I was two spoonfuls short.
+marketWant|king|You want me to go ask for the difference?
+marketGuess|fruit|I'd like to know whose weights were off first. Mine or hers. I left my set up at the shop. Will you have a look?
+marketShop|dealer|Oh, for pity's sake. I used her weights because she wouldn't trust mine. Work it out for yourself.
+marketRule|dealer|One of these is light. Try an equal number on each side. Then pull the little brass lever.
+marketCase|dealer|When you're sure, put the light one on the red velvet.
+marketMore|dealer|Take a few at a time. You can put three of those on the same pan.
+marketEmpty|dealer|You've got to balance the numbers. You're looking for a difference you wouldn't see by eye.
+marketEven|dealer|Even. I suppose that means the bad one's on the table.
+marketUp|dealer|The light one's on the high side. The pointer leans toward the heavy one.
+marketProof|dealer|You could've guessed. I want proof before I pay her a penny.
+marketWrong|dealer|That's a good weight. Go on, see for yourself.
+marketAgain|dealer|You get another try. Split them into three groups this time.
+marketPractice|dealer|That's it. Now try these six. Only two goes, mind. I do have a business to run.
+marketLast|dealer|I've put mine away. These nine are Dinah's. You've got two tries.
+marketMine|dealer|Turn it over. See that little D? That's Dinah's. Are you going to tell her?
+marketWarn|king|What would you do?
+marketAsk2|dealer|Either give her the weight or show the woman buying from her. Depends on who you think you're helping.
+marketBack|fruit|That's my husband's mark. How long have I been using this one?
+marketHurt|fruit|The folks who paid me in kind. All this time they've been getting less than they thought.
+marketQuiet|fruit|I'll tell them. Just let me speak to them myself. Will you take this loaf?
+marketTell|buyer|Show me the mark. Wait. That's the one she used on my wool.
+marketStop|buyer|Dinah! Nobody's leaving this market till we've done that again.
+marketMad|fruit|He could've said it to me. I was standing right here.
+marketLate|fruit|I've laid in a fresh set. You're welcome to check them.
+marketAfter|dealer|She can say what she likes. I'm using my own weights from now on.
+marketJane|buyer|That woman's sold here for years. If she says it's a pound, I believe her.

@@ -1,0 +1,71 @@
+# A composite. The ferryman's casks and the stranding are one accident.
+# The lead, grounded lighter and local cut are inventions. Compare Falconer
+# under SOUNDING. All the observations apply to the bar in the game.
+slipAcross|passage|Look out! We've got a horse aboard!
+slipRoom|passage|Easy! You'll put a hole in her.
+slipBow|passage|Give us room! Go round behind!
+shoalLost|king|Jonas? I picked up three of your barrels downriver.
+shoalSaved|hand|All three? Oh, thank God. All I've got to do now is get the boat off.
+shoalWhere|king|You hit something?
+shoalOnce|hand|Sand. The boys were standing right in it, water up to here.
+shoalWork|king|You want to give it another try?
+shoalCome|hand|Give us a hand. End of the wharf, on the left. Mind the gap when you step across.
+shoalAgain|hand|I'm still stuck, if you can spare the time.
+shoalAim|hand|See that strip of rough water ahead? Throw the weight into it.
+shoalFat|king|What have you got on the end of this?
+shoalFat2|hand|Tallow. Whatever's on the bottom, a bit of it ought to come back.
+shoalSand|king|Sand. Some little stones in it.
+shoalSand2|hand|That's what we're sitting on. You see how the water breaks over it?
+shoalMud|king|Black mud. Look at that.
+shoalShell|king|Gravel. A piece of shell in there too.
+shoalStrip|hand|Now try that gap between the ripples, where it's smooth.
+shoalOpposite|hand|Try the rough patch. The one that looks like a gust of wind on the water.
+shoalHold|hand|Take the line in. Have a look underneath.
+shoalClear|hand|That's the old channel. We've got enough water there.
+shoalCast|hand|Over the side, Boston. You don't want to take my ear off.
+shoalToo|hand|Out in front of us. Here, try again.
+shoalWide|hand|Try a little further out. We're looking for where the sand runs out.
+shoalScrape|hand|Feel that under you? We're back on the bar.
+shoalAgain2|king|Just a second. I've got to get my pole out.
+shoalFeel|hand|Want to try the weight again? The pole will hold us.
+shoalPush|hand|Here. Take a pole. Show me the way out.
+shoalPole|hand|Face the way you want to go. Give it a good shove.
+shoalWave|hand|Keep us off the broken water. Make for that scrap of red cloth on the bank.
+shoalQuiet|hand|If you lose the channel, stop a minute. You can see it from here.
+shoalFail|king|No. Hold up, hold up.
+shoalStop|hand|Plant it right beside you. It'll bring us up short.
+shoalWay|hand|There she goes! Keep her moving.
+shoalStep|hand|Hang on! Barrel's coming loose!
+shoalGrab|king|I've got it.
+shoalFall|hand|Get a hand on that barrel before we lose another one.
+shoalNot|king|Got my thumb between the two of them.
+shoalRace|hand|Tide's still going out, Boston. We're going to be tight getting in.
+shoalHurry|hand|Last bend. Look for the red rag.
+shoalRun|hand|Let her come in easy. I'll get the line.
+shoalHere|hand|Made it. Give me a minute to tie up.
+shoalFall2|hand|If you hadn't found those three, that's a month of my wages gone.
+shoalLate|hand|Look how far it's gone out. Another minute, we'd have been here all night.
+shoalWho|king|Is it true, what I heard about your brother?
+shoalWho2|hand|Well, he says he's paying it back.
+shoalWho3|king|No, at the ferry. Someone said he gets across for nothing.
+shoalWatch|king|That broken water. All that time I thought it was the wind.
+shoalDanger|hand|The wind comes and goes. A patch that stays put, now, I'd take a good look at that.
+shoalKnow|hand|You got it. He takes the bit we had to keep clear of.
+shoalWake|king|It's all the way across.
+shoalMark|hand|Try a little to your left.
+shoalRight|hand|Come round to your right a little.
+shoalTurn|hand|Turn around. We've left the wharf behind us.
+shoalLean|king|How are your hands?
+shoalLean2|hand|Ask me again when I've got the feeling back.
+shoalCalm|king|I make it three barrels saved, a boat and a thumb.
+shoalCost|hand|I never asked you to put your thumb in it.
+shoalBoot|hand|The boat's up at the red cloth now. I'll be there.
+shoalGate|hand|Don't wait for me. Go on aboard.
+shoalCome2|hand|One more go? I'll push when you do.
+shoalHeavy|king|You could take some weight out of her.
+shoalDry|hand|We tried that. That's how you wound up with the barrels.
+shoalLight|king|She feels lighter in the nose now.
+shoalRip|king|The water's doing the same thing here.
+shoalReach|hand|Push. Get your weight behind it.
+shoalUp|hand|Grab hold of the hoop!
+shoalWait|hand|Hold off a second. I want you to see this.

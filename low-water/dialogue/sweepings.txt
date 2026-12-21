@@ -1,0 +1,70 @@
+# Peggy and the sweepings. Nobody in the notice is a speaker.
+flaxCall|peggy|Oh, good. Stand there a minute. Can you feel it?
+flaxWhat|king|Feel what?
+flaxString|peggy|That little bit of wind coming up through your sleeves.
+flaxPlace|king|You brought all this down here for the breeze?
+flaxFan|peggy|They have a big fan inland, for cleaning grain. I can't get near it till Thursday.
+flaxBowl|king|That's a fine basket. Let me have a try at it.
+flaxSight|peggy|One hand on each handle. Watch the one on your left.
+flaxAsk|king|Is this your flax?
+flaxMine|peggy|Well, some of it.
+flaxOut|peggy|Give it a toss, as high as you dare. Let the wind take the straw.
+flaxDark|peggy|Keep the basket under those little brown seeds.
+flaxWait|peggy|Watch that strip of linen. There's no point when it's slack.
+flaxDrop|peggy|Here. Dip the basket first, then let it fly.
+flaxCarry|peggy|See how far it went to your right?
+flaxLeft|peggy|You see where it went? Try moving to your left.
+flaxHop|peggy|That's no higher than a flea can jump.
+flaxDust|king|I got a mouthful of that one.
+flaxFace|peggy|Well, I did wonder why you had your mouth open.
+flaxShot|peggy|There's some good seed on the sheet there.
+flaxBed|king|I'll pick it up.
+flaxLater|peggy|Leave it. You can get it all at the end.
+flaxNear|peggy|Hold it up a little. Look at the light stuff still in there.
+flaxFew|peggy|Just those last few bits of straw. Give it another throw.
+flaxGood|peggy|Oh, that's a good high one.
+flaxMean|peggy|The wind died on you. Let it come back.
+flaxHome|king|Down in Carolina you'd see rice go up like that.
+flaxThere|peggy|In a basket like this one?
+flaxWide|king|Ours were round, and flat. You could hear the rice come down before you got round the house.
+flaxDone|peggy|That'll do. See how it shines?
+flaxSound|king|Listen to that.
+flaxRain|peggy|Sounds like rain on the roof.
+flaxPass|peggy|Tip the clean seed in the open sack, would you?
+flaxAll|peggy|You got it all. Good for you.
+flaxCourse|king|Didn't sound like you meant that.
+flaxPay|peggy|I get the sweepings. That's my pay.
+flaxFair|king|You might have said so.
+flaxRace|peggy|That rather spoils the fun.
+flaxWhite|peggy|Now for the sheet. I could use a hand lifting it.
+flaxFine|peggy|Look at all that lovely seed on there.
+flaxSave|king|You want that back in the sack?
+flaxRight|peggy|Oh, no. He's very particular about what goes in his sack.
+flaxPrice|king|And what do you get for all this?
+flaxPiece|peggy|What's left on that sheet. That's the bargain I made with him.
+flaxSheet|king|If I'd known that, I'd have spilled twice as much.
+flaxNot|peggy|Well, I wouldn't have asked you if I thought you'd do that.
+flaxTook|king|He's getting you cheap.
+flaxElse|peggy|I can do better than this at home. Here, I can't blame the chickens.
+flaxEarly|peggy|I'll keep it going. Come back if you like.
+flaxAgain|peggy|Do you want to finish off that basket?
+flaxLow|peggy|You've got a good arm. Give me a higher throw this time.
+flaxWork|peggy|The little bag with the string is mine. Feel the weight of it.
+flaxOil|king|Is this enough to press for oil?
+flaxOil2|peggy|There's a man up the road takes it in little lots. He puts it all in together.
+flaxSell|king|Do you get paid in oil, then?
+flaxSell2|peggy|Last time I got a good piece of leather to mend my shoe.
+flaxSee|peggy|Don't laugh. It's my best shoe.
+flaxShow|peggy|Come and see what I brought home from your patch of linen.
+flaxReturn|peggy|I had it weighed. You'd never have guessed.
+flaxLast|king|How much?
+flaxJoke|peggy|An ounce less than it weighed here. Every time I walk in there, I lose an ounce.
+flaxTurn|peggy|I've got some more if you'd like another turn.
+flaxWeather|peggy|Oh, I'd as soon try it in the river as out in this.
+flaxUnder|peggy|Help me get the covers on, will you?
+flaxBack|peggy|Good thing we got the covers on in time.
+flaxLoose|peggy|Pull that last corner over, will you?
+flaxNext|peggy|I'll put out a clean sheet. You take the basket.
+flaxHide|peggy|Stow it before it gets any wetter.
+flaxOut2|peggy|Much better. We can finish the rest when the sun comes out.
+flaxWind|peggy|You can tell more about the wind from that strip of cloth than you can from the flags up the hill.

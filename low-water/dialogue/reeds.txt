@@ -1,0 +1,16 @@
+# The hay lane, the birds and the watch walking after them are inventions.
+haulHay|lem|Look at that. A seagull with a whole fish in his mouth. I used to scare them up out of the salt hay when I was a boy.
+haulHow|king|How?
+haulFeet|lem|They sit right on the path where you've been cutting. I could get up to here and just reach out my hand.
+haulKept|king|Ever catch one?
+haulNo|lem|No, but I got a fish.
+rdDry|king|Somebody's been cutting hay. Feels good to get my feet on dry ground.
+rdLem|king|Well, Lem. Let's see how close I can get.
+rdFlock|king|Easy. I'll have every one of those birds up in the air.
+rdFlew|watch|What set them off?
+rdRattle|watch|They were sitting over by that stack.
+rdRush|watch|Who's out there in the hay?
+rdJust|watch|It's the seagulls again.
+rdSink|king|Can't get across here. There's a strip of grass up by the stacks.
+rdBoot|watch|Oh, no. That's the other boot gone.
+rdRoost|king|They're watching the birds. I could get them to look the other way.

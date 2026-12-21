@@ -1,0 +1,31 @@
+# Original dialogue in a dramatized meeting. Identifying facts follow the November 7 Gazette.
+sheetAsk|clerk|King, do you want to see what they're doing with the men they catch at sea?
+sheetWhat|king|Show me.
+sheetSave|clerk|In the shop. The damp got into a bundle. You'll have to piece the page together.
+sheetHelp|clerk|Lay one scrap over another and they'll trade places. Start with the double rule across the top.
+sheetDate|clerk|November seventh. You can just make out the seven.
+sheetColumns|clerk|There's two pieces here about Brunswick. Read them with me. Put your finger where I should start.
+sheetToast|clerk|When the news came about Cornwallis, they fired thirteen guns. Then they sat down to supper at Marriner's.
+sheetTwelve|king|That's a long list of toasts. What's number twelve?
+sheetWord|clerk|Liberty.
+sheetRight|clerk|Three men picked up near here. A jailer in Trenton says he means to sell them to pay his bill.
+sheetWhose|king|Sell them? Does he even know if they're slaves?
+sheetVoice|clerk|No. Here, listen to what the men told him.
+sheetShip|clerk|They said they sailed on the privateer Congress. Prince Forsberg. Jack Williams. Enos Patterson.
+sheetKeep|king|Say those names again. Let me get them right.
+sheetWharf|clerk|Ask the cooper by the big wharf. If a ship's been up here, there's a good chance he's worked on her casks.
+sheetReturn|clerk|I haven't heard if they got out. Have you talked to the cooper?
+sheetBarrel|coop|The Congress? How long do you have? There's more than one vessel by that name.
+sheetHold|king|Three men told the jailer they sailed on her. How do you get word to the ship?
+sheetRoute|coop|You could give the names to a man who works the wharf. The driver by the scow goes down to the bay.
+sheetRoute2|coop|Or give them to the woman who does the washing. Everyone who goes to sea owes her money.
+sheetWorry|king|I'd just as soon the jailer didn't find any buyers.
+sheetRumor|coop|I know. You tell me one name, I'll tell six people. That's why I won't ask you for it.
+sheetQuiet|laundry|Write down all three on the bottom of this bill. I'll ask the next man I know from the privateers.
+sheetWarn|laundry|I can't promise he'll do anything. And I won't have you bringing anyone here to ask about it.
+sheetPass|teamster|Prince. Jack. Enos. I can ask the men at the bay for you. They'll ask me who wants to know.
+sheetLoud|king|Tell them somebody read the paper.
+sheetAgain|clerk|I've kept the two columns together. They belong together, I think.
+sheetAfter|king|I never learned what happened to those men.
+sheetOther|clerk|Listen to the column on the other side.
+sheetCompany|clerk|My brother was at that supper. He'd lost two fingers by then. He could still hold a glass.

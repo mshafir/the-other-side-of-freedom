@@ -1,0 +1,56 @@
+# An imaginary transaction at the smaller wharf. Neither King nor
+# the people in the newspaper identify these two workers.
+bblClear|sol|Mind your toes, please.
+bblWheel|sol|Could you give me a little room? I've only got the one wheel.
+bblBlock|sol|I can wait.
+bblRunning|sol|Look out! I can't stop that fast.
+bblMake|sol|Thank you.
+bblHip|sol|Would you do me a favor? There's a woman down there in a boat.
+bblCrow|sol|If she asks where I am, tell her I'm doing the best I can.
+bblBreak|sol|I told her I'd have that flour aboard before she got back.
+bblGone|sol|She's back.
+bblShow|sol|See those three barrels on the wharf? She wants one of them.
+bblPaid|sol|You got it down there for me?
+bblThanks|sol|Oh, I could kiss you.
+bblHard|sol|She made me sweep up every last bit. Even what got under the boards.
+bblHit|sol|Looks worse than it is. I'll get the cooper to drive it back on.
+bblBoast|sol|You know, she liked the way you handled that rope.
+bblJob|sol|Did she offer you my job?
+bblMine|sol|I won't be using that wheelbarrow long. I'm saving up for a horse.
+bblLaugh|sol|I've got enough for the tail.
+bblHere|kipp|Hello! Down here, on the boat.
+bblWait|kipp|Could I borrow you for a minute?
+bblCase|kipp|I'm waiting for a barrel of flour. One of those three on the rack.
+bblOrder|kipp|Look on the end. I paid for a number two.
+bblOne|kipp|No, you keep the big one up there. I'd have to pay for that.
+bblThree|kipp|A three? I'd be short twenty-eight pounds.
+bblMiddle|kipp|It's the middle size. Two. From Pennsylvania.
+bblOther|kipp|I want a hundred and sixty-eight pounds today. Can you find it?
+bblSmall|kipp|See the little one, with the three burned into the wood?
+bblMany|kipp|I can't use all that. Give me the small one.
+bblRope|kipp|That's it. Take a rope in each hand.
+bblRope2|kipp|Let them out together. If one end gets ahead, hold it back.
+bblLeft|kipp|Hold the left one.
+bblRight|kipp|Hold the right one.
+bblEasy|kipp|Slow it down!
+bblSlack|kipp|Give it some slack.
+bblHardLeft|kipp|The left end's stuck. Let it go. Hold the other one.
+bblHardRight|kipp|It's caught on the right. Let that one go.
+bblAtFoot|kipp|Easy now. Both hands.
+bblRim|kipp|Oh! Look at that hoop.
+bblCloud|kipp|Well, you've given the fish a good dinner.
+bblSet|kipp|There. I didn't even feel it.
+bblSet2|kipp|Lovely. Thank you.
+bblPassage|king|How much would you want to take a man down to Amboy?
+bblTurn|kipp|I'm going up to the Landing.
+bblSomeday|king|I mean, if you were going that way.
+bblPlease|kipp|I was glad of your help. Let's leave it there.
+bblReturn|king|I shouldn't have asked you that.
+bblCover|kipp|You didn't ask me anything.
+bblCover2|kipp|We talked about flour.
+bblGood|kipp|You can tell that young man with the barrow I've got what I came for.
+bblDry|kipp|That sail there? I put it over the flour if I think it's going to rain.
+bblRain|kipp|My good sail. I've got it over the flour.
+bblMore|kipp|I've got it. You can let go now.
+bblSeen|kipp|He's coming down the hill, is he? I'll believe it when I see him.
+bblQuit|kipp|Leave the ropes. I'll wait for Sol.

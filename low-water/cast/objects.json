@@ -1,0 +1,79 @@
+{
+  "apple": {
+    "authors": [
+      "Oliver Harries"
+    ],
+    "name": "food_apple_01",
+    "url": "https://polyhaven.com/a/food_apple_01"
+  },
+  "axe": {
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "name": "wooden_axe_03",
+    "url": "https://polyhaven.com/a/wooden_axe_03"
+  },
+  "basket": {
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "name": "wicker_basket_02",
+    "url": "https://polyhaven.com/a/wicker_basket_02"
+  },
+  "bowl": {
+    "authors": [
+      "Oliver Harries"
+    ],
+    "name": "wooden_bowl_01",
+    "url": "https://polyhaven.com/a/wooden_bowl_01"
+  },
+  "bucket": {
+    "authors": [
+      "James Ray Cock"
+    ],
+    "name": "wooden_bucket_02",
+    "url": "https://polyhaven.com/a/wooden_bucket_02"
+  },
+  "mallet": {
+    "authors": [
+      "James Ray Cock"
+    ],
+    "name": "wooden_hammer_01",
+    "url": "https://polyhaven.com/a/wooden_hammer_01"
+  },
+  "pot": {
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "name": "brass_pot_01",
+    "url": "https://polyhaven.com/a/brass_pot_01"
+  },
+  "reed": {
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "name": "wicker_basket_01",
+    "url": "https://polyhaven.com/a/wicker_basket_01"
+  },
+  "spoon": {
+    "authors": [
+      "Ronnie Barter"
+    ],
+    "name": "wooden_spoon",
+    "url": "https://polyhaven.com/a/wooden_spoon"
+  },
+  "stool": {
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "name": "wooden_stool_01",
+    "url": "https://polyhaven.com/a/wooden_stool_01"
+  },
+  "wheel": {
+    "authors": [
+      "Sofia Pahaoja"
+    ],
+    "name": "spinning_wheel_01",
+    "url": "https://polyhaven.com/a/spinning_wheel_01"
+  }
+}

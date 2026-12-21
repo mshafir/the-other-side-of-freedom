@@ -1,0 +1,30 @@
+dySleeve|herb|Look at my sleeve. I swear I washed it twice this morning.
+dyFinger|king|I know that stain. We used to throw walnuts at each other.
+dyHorn|herb|I need the husks and two kinds of yellow flowers. Think you can tell one from another?
+dyShow|herb|Marigolds in the beds behind my house. You're looking for a tight little fist. The color of the yolk of an egg.
+dyRod|herb|Then goldenrod. The garden behind the bookbinder has some. Looks like a yellow feather.
+dyNut|herb|Just past the end of the old stone wall, by the fields. Green husks. Not the ones with spines on.
+dyKid|king|You could put somebody's eye out with this.
+dyGood|king|Feels like a little fist. Marigold.
+dyLight|king|Yellow feathers. That's the one.
+dyReds|king|These are red. She wants yellow.
+dyDaisy|king|Yellow in the middle, white round the edge. Like the buttons on his coat.
+dyStick|king|Something sticking out of every side. I'll leave these where they are.
+dyShow2|king|I'll take these back to the shop with the bottles in the window.
+dySoak|herb|Those are for tomorrow. It's this batch giving me trouble. Eight pints of walnut dye to split between two people.
+dyHalf|herb|One's my brother. The other's my husband. And they haven't spoken in seven years.
+dyEven|king|Four pints apiece, then. Exactly four.
+dyJars|herb|That one holds eight. Those two are five and three. You pour until one's full or the other's empty.
+dyBit|herb|There's the little one full. That leaves two in the middle, doesn't it?
+dySee|herb|I make it seven. There's still one in the small one.
+dySame|herb|All right, which of them do I give the big jug to?
+dyHim|king|Want to toss a coin?
+dyWhy|king|What happened? Between the men, I mean.
+dyFight|herb|One voted to send a man to Congress. The other one threw him out of the house for it.
+dyYoung|king|That's a long time for two men to be angry.
+dyLast|herb|My brother's boy is in New York. My husband's boy went off to Virginia with the army. So they come in here, day after day, and ask me if I've heard from the other one.
+dyAgain|herb|No letters today. I'll leave the side door open a little longer.
+dyGo|herb|The jugs. I've been trying for an hour.
+dyNo|herb|What am I to do with that? Take me back to the same four and four.
+dySun|herb|That's a marigold if ever I saw one. And the next?
+dyPress|herb|Equal down to the very last drop.

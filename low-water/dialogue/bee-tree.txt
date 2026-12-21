@@ -1,0 +1,59 @@
+# Loose thread in Seventy trees. Inventions inspired by Crèvecoeur's second letter.
+beeSit|orchardwife|Come and sit here, if you like. Look at my landing boards.
+beeRain|orchardwife|A thousand feet coming in all at once. Sounds like rain under here.
+beeLeave|king|That one's going out, with a belly full of your honey.
+beeHome|orchardwife|She's been stealing from me all morning. Do you see the bit of red on her back?
+beeTie|king|You put that there?
+beeFace|orchardwife|Caught her at the stone. I marked her. Now you can tell her from the others.
+beeTool|orchardwife|There's my little compass. Take it out to the stone where I've put the honey.
+beeCourse|orchardwife|When she leaves, watch her against the sky. Line up the little sight with her, and hold it there.
+beeAsk|king|How do you know she'll come back?
+beeReply|orchardwife|Same way I know you'll be back. I put out something nice.
+beeFly|orchardwife|There she goes. She'll turn once, then fly straight.
+beeNear|orchardwife|Hold it steady. Don't follow her up. It's the direction that I want.
+beeLost|king|I've lost her.
+beeFind|orchardwife|Look over the stone again. She's coming back.
+beeUnder|king|I can hear them on that side.
+beeHover|orchardwife|Leave your hands still till the one with the red on her back lifts off.
+beeWrong|orchardwife|That one lives right here. Wait for the little red one to fly.
+beeTime|orchardwife|Look at that. I haven't even had time to wind my watch.
+beeMap|king|If she keeps going that way, she'll go straight over the fence.
+beeAxe|orchardwife|My husband wanted to go in there with an axe. He's been after that honey all summer.
+beeTwo|king|Where did he get to?
+beeTwo2|orchardwife|As far as the fence. I made him turn around.
+beeStump|orchardwife|There's more honey out on the stump by the end of the fence. Take another sight from there.
+beeSouth|king|Up toward the last of the apple trees?
+beeEnd|orchardwife|That's right. See the white rag? Left as you look up the hill.
+beeBack|orchardwife|Try again. Stand by the stone and watch her fly.
+beeStep|king|A bit of honey on a stone. There's her mark.
+beeRise|king|She went that way before. Wait, no.
+beeSound|king|I could hear her better than I could see her.
+beeCross|king|Let's draw that on here. The two lines should meet at the tree.
+beeGap|king|There's a step over the fence.
+beeClimb|king|Whoever put that there must have had longer legs than mine.
+beeShy|king|I hear them. They're in one of these trunks.
+beeGo|king|Nothing in this one.
+beeHigher|king|I think it's higher up the hill.
+beePark|king|Here she comes again.
+beeBark|king|All that traffic through a hole no bigger than my thumb.
+beeHollow|king|Elias told me his boy used to get right inside that tree.
+beeOut|king|There's enough wax in there to light a whole house.
+beeBook|king|I could put a bit of cloth on the branch. She'd see it from the fence.
+beeStay|king|Then so would her husband.
+beeSign|king|Better make it small.
+beeSecret|king|I'll leave it be.
+beeWould|orchardwife|Did you find them?
+beeQuiet|king|I heard some in the orchard. I couldn't say where.
+beeKnew|orchardwife|I see. Well, mind you don't lean on that third tree. It's hollow.
+beeHow|king|How long have you known?
+beeFool|orchardwife|Since June. Keep it between us, will you?
+beeOpen|king|Look for a bit of cloth on the branch. Would your husband really cut it down?
+beeYes|orchardwife|He would. I'd better get up there and take it down.
+beeChange|king|I can take it down.
+beeMind|orchardwife|Go on then. Hurry.
+beeBackOff|king|It's down. No one will find it now.
+beeClever|orchardwife|Well, somebody might. You're the third person to find that tree this week.
+beeGlad|orchardwife|They've got a good place there. I hope they stay.
+beeKind|farmer|You found my bees then.
+beeBoy|king|Well, that should keep your son out.
+beeBoy2|farmer|My son's twenty three. He had me climb up there last week.

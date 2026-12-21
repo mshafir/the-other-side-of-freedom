@@ -1,0 +1,41 @@
+# A local sail trial aboard a boat under escort. Crew, trade and mishap dramatized.
+sAsk|sail|Do I know you? Wait. You were one of the men they took off that little pilot boat.
+sOther|king|Who else came in with us?
+sNo|sail|I don’t remember faces. I remember sails. Somebody put a spare piece of a flour sack across the bottom of yours.
+sPatch|king|I did that.
+sAboard|sail|Then you can help me. They think my work won’t stand up in a blow. I have to prove them wrong.
+sRoom|sail|Come up into the loft. I want to see how much strain we can put on these seams.
+sTest|sail|These three lines pull against one another. Turn the little wheels either way. Try to keep all three beads over the marks.
+sMean|sail|That one pulls on its neighbor too. Try unwinding the one on the right a turn or so.
+sWarn|sail|There’s a gust. Stop it tearing the cloth.
+sTrue|sail|You’re getting it. One more and we’ll take her out.
+sTrial|sail|I’ve got leave for you to handle her with me aboard. Just between the two anchored sloops.
+sBoat|sail|The little one with the brown sail. Off the wide pier, up towards the Landing.
+sBoard|sail|Keep your hand on the tiller. We’re going out to the red flag. I’ll tell you when to turn.
+sTrim|sail|Let the sail out when the wind’s behind you. When you turn up into it, haul it in.
+sTack|sail|We’ll have to go across the wind and back. Turn until you hear the sail fill up.
+sEase|sail|Ease off the line. You’re holding her too tight.
+sIn|sail|Now bring the sail in closer.
+sClose|sail|There’s a shoal here. Turn back towards the middle!
+sFill|sail|That’s it. Hear that?
+sFar|sail|Here we go. Hard round. There’s a blue flag up by the sloop at the other end.
+sSailor|king|Where’s that one come from?
+sAnswer|sail|You know, before the war, my mother could tell you where every boat on this river had been.
+sAnswer2|sail|She could stand on the wharf in the morning and say what there’d be in the market that night.
+sKing|king|I thought it through once. Taking a boat from here.
+sKing2|king|Every mile down this river, someone would be waiting for me.
+sWind|sail|There! It’s dying on us now. Keep her moving. Turn while you’ve still got some way on.
+sSlow|sail|Don’t try to go straight at that flag. Come across from the side.
+sBack|sail|Round the blue and back to the wide pier. Watch yourself, the wind’s shifted.
+sSplash|sail|That’s water coming in under the boards. Let go of the line and help me bail.
+sHelp|sail|Take the bucket. I’ll hold her steady.
+sReef|sail|That’s better. Let’s get her up to the pier before that starts again.
+sStop|sail|Bring her right up to the end of the pier. Let go of the line to slow down.
+sToo|sail|Easy, easy. You’ll put us into the pilings!
+sLeak|sail|We’re going to have to pull her up. Can you give me a hand?
+sRocks|sail|We’re on the mud. I’ll push her off. Keep the tiller over.
+sEnd|king|Your sail held.
+sLast|sail|Good thing it was only my name on the sail. My husband built the boat.
+sPay|sail|Here, your share. I’ll show you a trick with that rope. If you want it to come away quick, pull up on the end.
+sFinish|sail|If you’re telling the story, you can leave out the bucket.
+sAgain|sail|I’ve sent him down with a mallet and a great deal of patience.

@@ -1,0 +1,112 @@
+# Two imagined teamsters. They drive local loads and occasionally give a
+# lift. Samuel is NOT William Warren Letson and does not give King's date.
+liftAsk|king|Hey, stop a minute!
+liftHold|king|Can I ride with you?
+liftHi|samuel|Going my way?
+liftWave|samuel|Climb up if you're coming. There's room on the end.
+liftYell|samuel|Easy there! You're right under her feet!
+liftFirst|samuel|Watch the step. It swings a bit.
+liftReady|samuel|If you want down, just knock on the side there.
+liftAgain|samuel|Back to give my horse a little extra work?
+liftRide|samuel|All right, girl. Go on.
+liftStop|samuel|Whoa, whoa. Stand.
+liftDown|samuel|Mind the wheel when you get down.
+liftOff|king|Thank you for the ride.
+liftGlass|king|What are you doing with a spoon nailed to your cart?
+liftGlass2|samuel|That's the last thing my mother gave me. Pair of spoons. I should've nailed the other one down too.
+liftGlass3|king|Somebody took it?
+liftGlass4|samuel|When the British were here. They took the cart. The leather. Even took the glass out of the windows.
+liftGlass5|king|You got the cart back?
+liftGlass6|samuel|No. I built this one.
+liftGlass7|king|You did good work.
+liftPane|king|How'd they get the glass home?
+liftPane2|samuel|I keep trying to picture that. Some poor fellow taking six panes of glass into battle.
+liftPane3|samuel|They swept up after themselves. Can you believe that?
+liftHome|samuel|You spend much time with the British?
+liftHome2|king|I lived in New York. My wife's still there.
+liftHome3|samuel|Could you earn a living there?
+liftHome4|king|One man had me working for him for four months. Never paid me anything.
+liftHome5|samuel|I expect you're glad to be rid of him.
+liftHome6|king|I got rid of him myself. I walked out.
+liftHome7|king|I can't do that here.
+liftNail|samuel|You think you could get a new floor in without taking the sides off?
+liftNail2|king|See those pins down by your foot? Start there.
+liftNail3|samuel|Knew you were a carpenter. You keep looking at the way things are put together.
+liftCask|samuel|Fellow who owns these barrels said he'd meet me at the ferry.
+liftCask2|king|Which ferry?
+liftCask3|samuel|See, that's the question I should've asked.
+liftPass|samuel|I can see the turn coming. Hold on to the side a minute.
+liftFire|samuel|I owe you for saving that blue cloth. You know who has to go all the way back for another piece?
+liftMarks|samuel|I was told to keep off this road. Somebody had a fire right on the corner.
+liftWater|samuel|Look at those clouds of flies. Somebody spilled molasses all along here.
+haulHi|lem|Hey, friend! You want a ride?
+haulWave|lem|Come around by the wheel. Give me your hand.
+haulYell|lem|Look out! Let her come through!
+haulFirst|lem|You can sit up here. Put a foot on that board.
+haulReady|lem|Tap the rail when you want me to stop.
+haulSlow|lem|All right now. That's enough.
+haulAgain|lem|Come on up. Your seat's still warm.
+haulRide|lem|I know, I know. Long day. Come on.
+haulStop|lem|Easy, easy. Good girl.
+haulDown|lem|There you go. Give me a wave if you see me coming back.
+haulTally|king|What are all those cuts in the wood?
+haulTally2|lem|That's my money. Each one is a load of flour I took down to the river.
+haulTally3|king|You let them get that far behind?
+haulTally4|lem|Those are the ones I've been paid for. Behind you, there on the floor. That's what they owe me.
+haulTally5|king|Oh, Lem.
+haulTally6|lem|Yeah.
+haulMum|lem|My mother used to do it on the kitchen door.
+haulMum2|king|The marks?
+haulMum3|lem|Mm-hm. Both sides. She'd take that door right off the hinges if she ever had to go to court.
+haulMum4|king|Did she ever have to?
+haulMum5|lem|I don't know. I was away when they took the house down.
+haulMum6|lem|I did find the door, though.
+haulMud|lem|You ever try to take a cart through that mud when the tide's out?
+haulMud2|king|It's hard enough to walk.
+haulMud3|lem|I sank up to the hubs once. I could hear the men betting on whether we'd get out.
+haulMud4|king|What'd you do?
+haulMud5|lem|Sold the horse to the fellow who'd put the most money on it.
+haulMud6|king|You didn't.
+haulMud7|lem|No, but it crossed my mind.
+haulHot|lem|That's a very fine smell. Keep an eye on my bread, will you?
+haulHot2|king|How much of it?
+haulHot3|lem|All of it, you thief.
+haulGood|lem|Look at you riding. I saw you out there carrying buckets the other day.
+haulWork|lem|Last time I took this way I could hardly see the road for smoke.
+haulBun|lem|You're the one who helped Hester with the bread. She told me.
+haulDay|lem|I've been saving you a seat.
+haulGate|lem|Hear them counting up at the jail? Sometimes I catch myself keeping up.
+haulYard|lem|Up by the meetinghouse I saw a man take his hat off to a horse.
+haulYard2|king|What'd she do?
+haulYard3|lem|Kept hers on.
+haulWait|lem|I'll wait for you, but the mare has other ideas.
+haulGlass|lem|That driver with the spoon? He let me go a whole morning before he told me my hat was on backwards.
+
+haulName|lem|Name's Lem. That's my mare, Jenny.
+haulName2|king|Boston.
+haulName3|lem|Look at those ears. Jenny knows when she's being talked about.
+liftName|samuel|My name's Samuel. Call out if you need me to stop.
+liftName2|king|I'm Boston.
+liftName3|samuel|If you'd sit a little farther forward, I could see both sides of that turn.
+haulSpot|lem|Can you catch that sack? She's working loose again.
+liftSpot|samuel|Behind you, quick! Get that barrel before she goes!
+haulMove|king|Wait. Hold it there. I've got it.
+liftMove|king|I've got the rope. Take it easy a minute.
+haulSlowDown|lem|I'm going to lose the whole load taking these turns.
+liftSlip|samuel|There. Now look at that. I'll have to go back for it.
+haulSlip|lem|Ooh. Split right along the seam.
+liftFine|samuel|Good hands, Boston. You'd have made a sailor.
+liftFine2|king|I was one.
+liftFine3|samuel|Oh. Well, there you are.
+haulFine|lem|All right, pull that end back through.
+haulFine2|king|There you go.
+haulFine3|lem|Saved me half a day's pay.
+haulLost|king|What will it cost you?
+haulLost2|lem|They'll take it out of my money again. I should have brought less.
+liftLoose|samuel|Loose rope. The one over the barrels. I'll take it slow until you get it.
+haulLoose|lem|Turn around. Pull that end there across the bags!
+liftSide|samuel|I pull in here sometimes if you want to get down.
+haulSide|lem|You can get down here, or keep riding.
+liftMark|samuel|That little board on your side, where the spoon is. You can rest your arm there.
+haulNameDone|lem|It's all the flour we could get in the cart. I'll come for the rest tomorrow.
+

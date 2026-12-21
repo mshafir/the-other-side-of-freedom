@@ -1,0 +1,54 @@
+# The remembered disagreement, the kneeling, the hours and the welcome are in the memoir.
+# The traffic, voices in the brush and individual exchanges in the room are dramatizations.
+gateWater|king|They've gone in, both of them. There's still a light out on the water.
+boatApproach|watch|Let her swing. Don't run us onto that bar again.
+boatMud|watch|Lift your oar. There's mud on the end of it.
+boatBack|watch|Bring her back, I can't see a thing upstream.
+farDoubt|king|He's going to call the others.
+farWait|older|I thought, if he tells them I got by, he'll have to tell them where he was.
+farThanks|older|When I was safe I got down on my knees. I couldn't go another step without thanking God.
+dayWind|king|That driver's stopping. If he looks under here he'll see me.
+dayLash|teamster|Whoa. Easy, girl. Where's that bit of red?
+dayCheck|scout|What, that? In the brambles?
+dayRed|teamster|Mind how you pull on it. I promised I'd bring it back.
+dayKnows|scout|Hold on. Let me try with this stick.
+dayShift|king|He's coming round. I'll have to move.
+daySafe|scout|There. What's so special about a ribbon?
+dayLift|teamster|She figures if I bring back the ribbon, I'll have to bring back the horse.
+dayDog|teamster|Leave it. Get back here. Come on!
+dayAway|king|I know that whistle.
+daySun|older|All day I lay there. Each time the wheels stopped, I wondered if somebody had seen me.
+daySit|king|If I'm going to get there tonight, I'll have to move now.
+homeFeet|violet|Can you feel your feet? Boston. Sit down. You're shaking.
+homeSay|friend|Well, will you look at that. All that talk about a funeral and here he is, dripping on my floor.
+homeNoise|friend|Make room. Get him a chair, will you?
+homeBread|violet|Have some bread. There's a cup by the plate.
+homePiece|king|Hold on. There's someone I've got to tell you about.
+homeWonder|friend|You saw somebody we know?
+homeWhere|king|One of the fellows I knew here. I saw him in the stocks at Brunswick.
+homeFor|friend|What for?
+homeRan|king|Same thing I did. He ran.
+homeTell|king|He made it twelve miles before they caught him.
+homeTwelve|friend|Did he send a message?
+homeRepeat|king|That was it. How far he got.
+homeNews|king|And three other names in the paper. Prince Forsberg, Jack Williams, Enos Patterson. They said they were sailors.
+homeHow|friend|Say those again. I'll ask around in the morning.
+homeThank|violet|All right. Now will you sit with me? Just for a minute?
+homePass|king|I kept thinking if I got here you'd want to know how I did it.
+homePass2|violet|I do. I want to hear it all. Tomorrow.
+homeKeep|older|They thanked God with me. I was home with my wife and my friends. And for a time I forgot the promise I had made.
+homeWater|king|Water. Just water, please.
+homeFirst|violet|I put your cup away yesterday. First time since you left.
+homeSeat|king|I thought of you every night.
+homeLast|violet|Then you'll know where I was. Right here, listening for you to come up the stairs.
+# A civilian draught horse requisitioned in Middlesex County is plausible. This exchange is invented.
+dayWhom|scout|Promised who?
+dayGirl|teamster|The girl we took the horse from.
+dayPromise|scout|Will you?
+dayAgain|teamster|You tell me. How many more trips have you got for us?
+dayBroke|scout|Hang on. I've got it caught.
+dayNear|king|If that branch snaps, he'll be looking right at me.
+dayWhistle|king|The boy at the jail. He heard that whistle too.
+dayStill|king|Stay still. Let him pass.
+dayBreath|king|It's all right. He's going back.
+dayPot|teamster|Come on, we've got to be in camp before dark.

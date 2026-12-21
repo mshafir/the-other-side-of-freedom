@@ -1,0 +1,23 @@
+# Judith at the net board. Family recollections are fictional.
+reachSide|king|You could run a net like this right across the river.
+reachMa|netter|Keep your voice down. My mother might hear you.
+reachWhy|king|What, she doesn't like fish?
+reachFar|netter|She grew up on the South River. They'd get the pan hot and walk down and get supper.
+reachTight|netter|Then the men down below set their nets so close, hardly a fish got up. Even the little ones.
+reachRule|netter|They went and got a law passed about it.
+reachMan|king|And what did your father make of all that?
+reachDad|netter|A living. He made the nets.
+reachPalm|netter|Keep hold of that one. I'll get the other end.
+reachDrag|netter|Pull it over to the bare peg. Go on.
+reachHold|netter|Don't let go on my fingers.
+reachPut|netter|Here. Right where you left it.
+reachDuck|netter|Give it a shake. Sometimes you can get two out at once.
+reachQuick|netter|You did that faster than he does.
+reachEye|king|You must do this in your sleep.
+reachRest|netter|I do. I wake up with my fingers going.
+reachNed|netter|He's always got a bit of string in his pocket.
+reachTie|king|So have I.
+reachKnot|netter|Yes, but is yours tied to your other pocket?
+reachWide|netter|Look down the length of it. There's one cord laid right over a cork.
+reachThimble|netter|One more good pull, I think.
+

@@ -1,0 +1,76 @@
+# Toby, Sarah, their exchange and the man he kept waiting are imagined.
+# Both reward notices are real. New-Jersey Gazette 16 September 1778 p. 3.
+# Object. A bad steel catch and a load of damp paper.
+lpPardon|toby|Have you got a good thumbnail?
+lpBit|toby|The catch has stuck again. See if you can work it loose.
+lpIn|toby|That piece of steel on the front. Push it sideways.
+lpOops|toby|Oh, damn it!
+lpStep|toby|Quick! Put your foot on it!
+lpRoad|sarah|Over here! In the road!
+lpGrip|toby|Oh, good catch.
+lpToe|toby|That's it! Stay right there.
+lpFast|sarah|I thought you were going to let it go right by.
+lpBlue|sarah|That blue one's his bill. He'll want that.
+lpInk|toby|Oh, my accounts!
+lpOver|toby|Don't let that old newspaper go, either.
+lpThree|king|How many were there?
+lpThree2|toby|Three. The bill, a letter and that old piece of newspaper.
+lpWhere|toby|Did you see where that paper went?
+lpBills|toby|I can write another bill. I can't get her to write me another letter.
+lpLost|sarah|Look along the fence. Everything ends up there.
+lpThis|sarah|Here. Have you got this one?
+lpBoth|sarah|You took the long way round, didn't you?
+lpHorse|sarah|Easy, easy! Let me get my basket out of your way.
+lpSole|sarah|The other one's under your foot.
+lpGreat|toby|Thanks. You can put them in here.
+lpBag|toby|The piece of newspaper. Could I show you something?
+lpAsk|king|What does a man want with an old piece of newspaper?
+lpHave|toby|My father cut that out and put it in here.
+lpHave2|toby|He made the book, too. Something to carry money in.
+lpHold|toby|The little hook goes to the left.
+lpUnder|toby|There. Take a look at the piece sticking out.
+lpAgain|toby|Go ahead, have a look.
+# Looking at the two notices, first with the middle folded out of sight.
+lpEight|king|Eight dollars.
+lpTall|toby|For a man about five foot six. Maybe an inch taller. You see where it says that?
+lpBook|king|A man who took a pocketbook?
+lpMistake|toby|That's what I thought. Right there at the fold. Pull the bottom down.
+lpFinger|toby|Keep your finger on it. It'll open all the way down.
+lpCount|king|There's another eight dollars.
+lpCotton|toby|That one's for a man they thought broke into a fulling mill. Took some cloth.
+lpCotton2|toby|And the one at the top's just somebody who lost his pocketbook.
+lpQuick|toby|You saw it a good deal quicker than I did.
+lpQuick2|king|Same amount. Same day.
+lpBridge|king|What happened?
+lpYears|toby|I was working in Trenton then. A man came into the shop with a pocketbook to mend.
+lpSize|toby|About my height. He fit the description.
+lpChair|toby|I took his book and I asked him to sit down while I went to get my father.
+lpFold|toby|My father put his finger under that little fold. Just like you did.
+lpFold2|king|What did you say to the man?
+lpSaid|toby|I'm sorry, sir. I've made a mistake.
+lpBack|toby|Gave him his book. Went home to dinner.
+lpAwake|toby|It was nearly dark when my mother went around the back to lock up.
+lpWait|king|He was still there?
+lpEnd|toby|Same spot. He'd been sitting there all afternoon.
+lpLeave|king|Did you tell him he could go?
+lpNo|toby|No.
+lpOffer|toby|Here. Let me have that back.
+lpGive|toby|That's it. Got it.
+lpMud|toby|Is that a footprint? It's all right. Look, you can make out every word.
+lpBrown|toby|I've been carrying it around for years. It's been wet before.
+lpCold|toby|You know, the funny thing is, I never did get round to fixing his pocketbook.
+lpSon|toby|My brother Perry, down in the market. If you see him, tell him he's welcome to take a turn in the shop.
+lpShop|king|You're Perry's brother.
+lpShop2|toby|He told you about the shoes, did he?
+lpBad|king|You might want to see to that clasp.
+lpBad2|toby|I know. You should see what that man charges his own sons for repairs.
+lpHands|toby|You were out there passing buckets, weren't you? How are your hands?
+lpRing|toby|Would you look at that. All that running, and the letter's just an invitation to dinner.
+lpNext|sarah|If he asks you to hold anything for him tomorrow, tell him to wait till the wind drops.
+lpLock|sarah|Oh, he can manage. I saw him do it with his teeth last week.
+lpFather|sarah|I bought a pair of shoes from their father years ago. You can still see the holes where he let them out for me.
+lpMarket|perry|You met Toby? About this tall?
+lpMarket2|king|He says you're welcome to take a turn in the shop.
+lpMarket3|perry|Ask him how many shoes I can make out of a bucket.
+lpWind|perry|That was you chasing papers all over the road? Word gets round.
+lpWind2|perry|Listen, you could save yourself a lot of running. Tell him to fix the clasp.

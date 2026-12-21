@@ -1,0 +1,20 @@
+# Three vessels called Congress appear in 1781 bonds. A September shipping report
+# names Captain Geddis. It cannot identify any of the men detained at Brunswick.
+# The exchange and the cooper’s use of this clipping are invented.
+rollPin|coop|Would you mind getting that off the pin for me?
+rollSlip|coop|Get your thumb under the curl. Hold it there. I'll put the iron on it.
+rollRead|king|What's the name of that ship?
+rollName|coop|Congress. Captain Geddis.
+rollTown|king|The one out of Philadelphia?
+rollTwo|coop|That's the one. David Ropes had a ship up in Salem with the very same name.
+rollRisk|king|So this could be the wrong one.
+rollWhich|king|The Congress on that scrap of paper. Could it be her?
+rollUnclear|coop|Maybe. Would you swear to it?
+rollCount|coop|Says here the Congress had twenty-five killed and wounded.
+rollWho|king|Which men?
+rollNone|coop|Doesn't say.
+rollBelow|king|What's that, right underneath?
+rollLetters|coop|Letters they found in some baggage. That's the next story.
+rollCarry|king|There's a Captain Geddis in Philadelphia. They might have sailed with him.
+rollAsk|teamster|I'll ask who their captain was. See if I get that name back.
+rollLeave|laundry|Best to leave him off the bill, then. I'll ask around.

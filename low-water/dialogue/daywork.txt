@@ -1,0 +1,53 @@
+# Imagined foot traffic around the market and the well. These bits of talk
+# share no information about a prisoner or a private bargain.
+dwellName|perry|There's a boy down at the wharf. They paid him a day's wages to sit on their coats.
+dwellName2|king|Sounds like good work.
+dwellName3|perry|It was my job till this morning.
+dwellTrade|perry|My father wants me making shoes. He knows how to charge a man for both feet, I'll give him that.
+dwellRiver|perry|Were you on that boat they sent out for the barrels?
+dwellRiver2|king|I was.
+dwellRiver3|perry|Next time a cargo goes in, let the men who tied it down go after it.
+dwellEye|price|Can you see where the door sticks on that house? The wood swells on the near side.
+dwellEye2|king|I can fix a door.
+dwellEye3|price|Sure you can. Now see if you can get them to pay you for it.
+dwellSash|price|The joiner spoke very highly of you.
+dwellSash2|king|How much was he asking?
+dwellSash3|price|I didn't mean any harm.
+dwellSash4|king|How much?
+dwellSash5|price|I didn't stay to find out.
+dwellA|abby|I'd thank you for a pin if you had one. I've bent the last of mine.
+dwellA2|king|You need Grace. She's a little way downriver.
+dwellA3|abby|She's got a way of talking you out of a full day's work. I think I'll make do.
+dwellA4|abby|Hold that still. No. Sorry. I thought that was my pin in your sleeve.
+dwellSkin|abby|They say the men up at the press will put your business in the paper for a few shillings.
+dwellSkin2|king|Do they have to pay you if they put it in without asking?
+dwellSkin3|abby|I hope so. My brother's been in twice.
+dwellH|hannah|They want me to wash a dozen tablecloths. I've told them I will, the day I see three clean buckets.
+dwellH2|king|They've got a well right here.
+dwellH3|hannah|You ever taste the water once everybody's had a turn?
+dwellH4|hannah|Stand your ground. Some of these women can talk you right to the back of it.
+dwellH5|hannah|A man came to the laundry looking for a particular shirt. It's the first time one of them's ever brought us a drawing.
+dwellGo|giles|I like a market where I can see who's coming. I owe a great many people very little money.
+dwellGo2|giles|You can tell it's my work. I always cut the ends a shade too long.
+dwellGo3|giles|My mother was in the church. She had her hand on that bolt and it slid right out!
+dwellP|hal|If you go to buy a fish, have him turn it over. Make sure you get to see both sides.
+dwellP2|king|I tend to catch my own.
+dwellP3|hal|In that case I wouldn't mind making your acquaintance.
+dwellP4|hal|I don't weigh them. The small ones are mine to take home.
+dwellEgg|beth|She said, count your eggs. I said, I have. She said, well, count them again, there's been a little accident.
+dwellEgg2|king|Where?
+dwellEgg3|beth|You're standing in it.
+dwellEgg4|beth|I don't know why we give them straw. I've watched a hen lay in a man's hat.
+dwellEgg5|beth|I went up to Dinah and she just handed me three apples. Was it you who put her up to that?
+dwellEgg6|king|Why, are you missing any?
+dwellEgg7|beth|I'd like to take this all the way back to her house and put it on her step. A whole year's worth of short weight.
+dwellOx|fenn|I haven't had a proper night's sleep since the last lot of cattle came through.
+dwellOx2|king|That bad?
+dwellOx3|fenn|There was one in the kitchen.
+dwellOx4|fenn|Never buy a piece of meat a man has to hold up for you to see. Lay it flat.
+dwellOx5|fenn|You got Eliza's sheep in? She told me she could do it on her own.
+dwellOx6|king|I think she was right.
+dwellCare|beth|Easy! These are the good ones!
+dwellHalt|price|Watch yourself.
+dwellLook|perry|You lose something?
+dwellHorse|hannah|Lovely horse. It's my feet I'm worried about.

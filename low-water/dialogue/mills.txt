@@ -1,0 +1,38 @@
+# The local law is historical. Doyle's domestic arrangement is imagined.
+millPlay|inn|You look like you could keep a secret. Know how to play nine men's morris?
+millB|king|If I tell you no, will you let me win?
+millD|inn|I might. Come inside. My wife left a game on the table when she went out. Take her place.
+millSmall|inn|You're the pale ones. Put the last one down in a straight line with two others. Three in a line, that's a mill.
+millTake|inn|Now you take one of mine. Just leave my mills alone.
+millTake2|inn|If they're all in mills you can take any one.
+millSlide|inn|Try another. They're all down now. Pick one up. Slide it along a line to make a new mill.
+millBlock|inn|That's where I was going. Look for another way in.
+millJump|inn|When you've got three left, we let you jump gaps. My wife insists on that.
+millGame|inn|Fresh start. My wife's men to you, my men to me. First one down to two has lost.
+millHere|inn|Don't let me have that third place. You see it?
+millFirst|inn|She won the first time I played her. I didn't see it coming either.
+millGive|inn|Which will it be?
+millGood|inn|There it is.
+millCaret|inn|My turn.
+millQuiet|king|What's this secret I'm supposed to keep?
+millWait|inn|I know where my son's been these last two years. That's the whole of it.
+millWhy|king|Where?
+millBrook|inn|Brooklyn. Building boats for the British.
+millWhy2|king|What does your wife say?
+millRum|inn|She says the British pay him and the Americans didn't. She'd like to write him a letter.
+millKing|king|I worked four months in New York without seeing a penny.
+millKing2|king|I'd still like to go back.
+millAdvice|inn|Well, you know what a ferryman can do if you don't have a pass. He can take you straight to a justice.
+millFear|king|I know.
+millWin|inn|Well played. Did she teach you that?
+millLose|inn|You stopped watching the middle. My wife never takes her eyes off it.
+millDraw|inn|We've been here before. Let's call it even.
+millFinal|inn|Can you put those back just as they were? She'll know we've been at them.
+millHome|king|All I did was put one down. She could have done that.
+millHold|inn|She could have done it last night. I think she just wants the game to last a little longer.
+millLater|inn|He's still in Brooklyn. At least he was on Tuesday.
+millAgain|inn|We can play again. My wife'll be a while yet.
+millNo|inn|That one's safe. Take one that's outside a mill.
+millLink|inn|Slide to the next hole. You've got to stay on a line.
+millClack|king|Go on, then. Your move.
+millSeat|inn|There's a corner by the fire. The board's on the table.

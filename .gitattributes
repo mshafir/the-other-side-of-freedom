@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.bank binary
+*.tailor binary
+*.seam binary
+*.pelt binary
+*.glb binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.woff2 binary
+*.ttf binary
+*.mp3 binary

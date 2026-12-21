@@ -1,0 +1,52 @@
+# The spare wheel. A staged incident about the wartime pass law.
+rimAsk|forge|Take a look at this iron. Half an inch too small to go round the wheel.
+rimWhat|king|You can stretch it hot. What's wrong with the wheel?
+rimSplit|forge|Split in three places. Jacob needs a hand with the wood. Can you work a saw?
+rimGrin|king|I've seen one.
+rimJacob|forge|His place is west of here, just up the road. Bring it back and we'll set the iron.
+rimDeal|cart|Isaac sent you? He make that joke about the saw again? Good. Come in.
+rimLay|cart|Cut in from the left. I chalked it on the wood. There's a curve to it.
+rimFollow|cart|Let the saw do the work. Keep your hand on the line. You can let go and start again where you left off.
+rimShift|cart|Mind the corner. Go clear around the notch.
+rimLost|cart|Jumped the mark. Start back where the cut ends.
+rimGood|cart|Nice. Here's the other side.
+rimLast|cart|That's the hard one. Cut around the pin.
+rimDone|cart|Well, I owe Isaac a drink. The lot of us would still be here tomorrow. Take her in to him.
+hotFeed|forge|I've got it started. Keep the bellows moving. Don't let the iron get past orange.
+hotStrike|forge|Tap each section while it's bright. Start opposite the last tap. Keeps the hoop from lifting.
+hotCold|forge|Too cold. Give it some air.
+hotMove|forge|Across from that one. You'll see where it's up.
+hotBurn|forge|You'll cook the wood! Use the water.
+hotDunk|forge|Now the bucket. Quick!
+hotRight|forge|Hear it? It bites down as it cools.
+hotPay|forge|You've earned a ride with Daniel. He's waiting over at the change of horses.
+hotLater|forge|Need that edge seen to? Hand it over.
+postAsk|groom|So you're the man who saved me a walk. I've got to take her round to the Cross Keys. You want to drive?
+postKing|king|You sure you want me up there?
+postTurn|groom|You're with me. Stay inside the town. The riders have hung red cloth at the turns. Take the reins when you're ready.
+postOff|groom|Easy. Follow the red cloth down to the road. Give the wheels room to turn.
+postSlow|groom|Easy on that bend. Ease off a little!
+postHit|groom|Look where you're going! You'll take a hub off.
+postHold|groom|Mind the people.
+postBrake|groom|Pull back, there. Leave her outside the Cross Keys.
+postLate|groom|Go find out what's keeping them. All I've got down for the last passenger is a name.
+postDoor|inn|Did Daniel send you? Tell him there's been a slight delay.
+postProblem|rider|They've got my money. I've been here since last night. Now they say I can't travel?
+postPass|inn|The man needs a pass to go that close to the lines. It's twenty pounds if the driver gets caught taking him.
+postHome|rider|I had one. It's in the lining of my coat. And I sent the coat out to have a button put on.
+postWait|king|Give me the name of the tailor.
+postTwo|rider|Grace. Just down the hill. You bring it back, I can go. If I'm too late, tell Daniel to keep the fare.
+postBell|inn|If you're leaving him, pull that cord beside the door. The driver knows the signal.
+postAnswer|needle|The blue one? There are three coats here with no buttons. Come look in the back.
+postFind|needle|He paid to have a button put on and here he's got the price of a new coat sewn into the lining.
+postLint|needle|The tear's on the inside, under the right arm. Easy with the seam.
+postLost|rider|I thought sure I'd hear that bell. Thank you. Honestly, thank you.
+postPrice|inn|I'd be glad to give him passage. I won't let anybody close my house.
+postTruth|king|Does the paper make that much of a difference?
+postLaw|inn|Who he is, who sent him, where he's going. And who'll answer if he doesn't get there.
+postAware|groom|He had to wait some time before they'd sell him a ticket. Well, that's his business now.
+postLeaving|rider|Tomorrow, then. Keep the money. I'll find my own way.
+postReturn|groom|Come up on the box. We'll take the upper road this time.
+postSafe|groom|That's as far as I can take you, King. If they ask at the Crown, say you've been working for me.
+postShut|groom|There's a fare riding in that seat tomorrow. I'll see he keeps it.
+postNext|groom|She runs true now. Turned out it was worth the wait.

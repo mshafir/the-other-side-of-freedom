@@ -1,0 +1,35 @@
+# The people in the yard are dramatized. These calls belong to the town, not the two men in the boat.
+yardTuck|king|Just a stone. Give him something to listen to over there.
+yardSlat|watch|There it is again. Against the fence.
+yardGrass|watch|Who's in the grass?
+yardBoard|watch|Something hit the boards.
+yardWet|watch|Down by the water!
+yardGravel|watch|Wait a minute. Did you hear that?
+yardSplinter|watch|That's the back of the shed. I'll have a look.
+yardWood|watch|Behind those boxes. Come on out.
+yardHear|watch|I heard you.
+yardTrick|watch|Twice in the same place. Who's throwing those?
+yardOther|watch|Watch the other side. He wants us looking over here.
+yardOver|king|I thought I could get it over the top.
+yardClose|king|Too close.
+yardAway|king|Somewhere else, this time.
+yardSteps|watch|There's somebody out here. Keep your light down.
+yardWalk|watch|Go on. I'll take another look.
+yardGuess|watch|Well, I'm not going in there again.
+yardWorm|watch|Damn rats.
+yardNet|king|The closer it lands to him, the better.
+yardStone|king|Right against the wood. He'll have heard that.
+yardKnee|king|Now, while he's still looking.
+yardDark|watch|Who's there? Come out where I can see you!
+yardGate|watch|Don't stand there in the light. Check the gate.
+yardLimb|watch|Nothing. Just the wind in the branches.
+yardBrush|watch|Keep still a minute.
+yardBlank|king|Nothing to hide behind out there.
+yardNorth|king|A man can hear a footstep a long way off, a night like this.
+yardFerry|king|If I throw it into the water, he'll turn right around.
+yardWall|watch|Did that come from inside?
+yardWake|watch|Somebody wake the other fellow.
+yardLoud|watch|I can hear your boots. Slow down!
+yardRisk|king|He's watching the road. Come on. Turn your back.
+yardMine|king|If he comes in here, I've got nowhere to go.
+yardWind|watch|What do you think it was, then?

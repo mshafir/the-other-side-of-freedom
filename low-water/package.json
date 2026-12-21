@@ -1,0 +1,29 @@
+{
+  "name": "low-water",
+  "version": "1.0.0",
+  "description": "Low Water, a first-person historical adventure based on the memoir of Boston King",
+  "main": "main.js",
+  "scripts": {
+    "test": "node test.cjs",
+    "build": "node build.cjs",
+    "build:web": "node build.cjs --web"
+  },
+  "keywords": [],
+  "author": "Michael Shafir",
+  "license": "MIT",
+  "dependencies": {
+    "cannon-es": "^0.20.0",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  },
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mshafir/the-other-side-of-freedom.git",
+    "directory": "low-water"
+  }
+}

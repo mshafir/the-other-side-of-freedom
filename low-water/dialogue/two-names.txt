@@ -1,0 +1,64 @@
+# In Cilla's house. The table, the cup, and two names for the same dance.
+pegMine|king|I've never seen one of these up close.
+pegGut|king|That thin one's new.
+pegCare|cilla|That's Jasper's. He'd sooner lose a hand.
+pegCall|jasper|There she is. Will you bring her over?
+pegBack|jasper|Wait, I'll get it.
+pegTurn|jasper|If you feel like a little music, she's right there on the table.
+pegSoon|jasper|I can give you one tune. Then I've got to get over to the yard.
+pegShort|jasper|That hinge'll buy me half an hour. What'll it be?
+pegOwe|cilla|Jasper. You owe me a dance.
+pegKnow|jasper|I know. There's time now.
+pegLoss|cilla|Don't suppose you could play a little something before you go?
+pegTin|king|That'll do nicely.
+pegString|jasper|Hear that?
+pegListen|king|That's the one that cost you so much?
+pegListen2|jasper|I'm still paying for it.
+pegListen3|jasper|It's paid for now.
+pegTap|jasper|Can you keep time?
+pegTap2|king|On what?
+pegTap3|jasper|On the table, go ahead. Give it a knock.
+pegCup|cilla|Try that cup. Turn it over.
+pegCup2|king|That's got a nice ring to it.
+pegBeat|jasper|One good knock, every time I put my foot down.
+pegCount|cilla|One, two, three. One, two, three.
+pegFirst|jasper|All right then. The Congress Minuet.
+pegListen4|jasper|You can just listen if you want.
+pegHold|cilla|Hang on a minute.
+pegHold2|cilla|Didn't you say you'd play King George's?
+pegHold3|jasper|King George the Third's Minuet. Yes, ma'am.
+pegLaugh|king|Wait a minute.
+pegLaugh2|king|You just played that.
+pegLaugh3|jasper|I did.
+pegLaugh4|cilla|Go on, I like it.
+pegSwap|king|I thought that was the Congress one.
+pegSwap2|cilla|Depends who's paying him.
+pegSwap3|jasper|You'd be surprised how often I get asked for both.
+pegSlow|jasper|Easy, Boston. There are three to a step.
+pegLook|cilla|Watch that heel of his.
+pegGood|cilla|There, that's it!
+pegStrong|jasper|I can hear you now!
+pegSoft|jasper|A little softer on the cup!
+pegTea|cilla|Leave me enough of that cup to drink out of.
+pegFeel|jasper|Now the two of you have it. Keep going.
+pegFlying|cilla|Ah, my shoes!
+pegFoot|cilla|I've still got a little life in these feet.
+pegJoin|jasper|You should hear the two of us from out in the street.
+pegMiss|cilla|Something wrong with your hands?
+pegMiss2|king|I forgot what we were doing. I was listening.
+pegLast|jasper|Thanks, Boston. I've got to go.
+pegLast2|cilla|Ever play when there's nobody here?
+pegLast3|jasper|That's when I get to learn the ones you ask for.
+pegToo|cilla|I know. You're due at the yard.
+pegToo2|jasper|Well, I won't be long. I'll come back when I'm through.
+pegStop|jasper|All right, we'll finish it another time.
+pegStop2|cilla|Leave that cup there, Boston.
+pegAgain|cilla|You're back! Shall we give it another go?
+pegAgain2|jasper|There's time for a little more.
+pegReady|jasper|Give me that first knock when you're ready.
+pegHead|king|I can see why you wanted to get those hinges.
+pegHead2|jasper|I haven't had an evening to myself in weeks.
+pegHeat|cilla|Mind the pot, boys. I'm going to need a little room.
+pegPurse|king|Am I supposed to pay you now?
+pegPurse2|jasper|You paid me when you went up those stairs.
+pegEnd|cilla|Would you put some water on, Jasper? My throat's dry.

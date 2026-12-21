@@ -1,0 +1,34 @@
+# The house bell, a pair of skids and an evening's work. All invented.
+caskShut|keeper|Come in, King. You look like you could use a seat.
+caskYard|keeper|I thought you were the man about the cider.
+caskPlanks|king|Those planks will take it. They should be a little further apart.
+caskEyes|keeper|I'll see you get some help. Leave it till the watch comes on.
+caskInside|keeper|Come inside. I don't want the whole street hearing about it.
+caskBlue|keeper|I can see your new coat from here, King.
+caskSame|keeper|Twice, after dark. Remember? Save my ears till then.
+caskBell|keeper|You can't have the bell, King. I like it where it is.
+caskOne|keeper|Once more.
+caskLight|keeper|Abel! Otis! Get that cider in!
+caskWick|keeper|Over here, boys! Give them a light, will you?
+caskLast|watch|You promised us a taste of it last week.
+caskTaste|keeper|I said if it leaked.
+caskWho|abel|Which one of you has a hammer?
+caskLook|otis|Watch your feet there, friend!
+caskStuck|abel|What's he doing? Get him out of the way.
+caskPush|otis|Go on. A little more.
+caskSit|abel|Right. Let her sit.
+caskEnough|keeper|Thank you, gentlemen. I'll have the door shut now.
+caskPass|watch|What's he doing out here?
+caskName|keeper|He's with me. He's doing a job for me.
+caskLate|keeper|You missed your chance. Press your luck somewhere else.
+caskQuiet|king|I'll wait. She said after dark.
+caskRush|watch|Are you trying to wake the dead?
+caskStand|king|That leaves the lane open.
+caskTap|king|Full. That's a two-man job.
+caskBlock|abel|Go on, kick that block out for us!
+caskKick|otis|There. That'll do it!
+caskNails|keeper|Those two ended up in the mud the last time. Funniest thing I ever saw.
+
+bellMemory|king|She told me to ring twice. There's the bell, by the light on the corner.
+bellBreath|king|Wait till he turns his back.
+fordMemory|king|There's the first bar of sand. If I lose the next one, I've got the drawing.

@@ -1,0 +1,29 @@
+# Fictional sexton. The peppercorn and the closure are in the Christ Church administrative history.
+bRent|bell|I used to keep a peppercorn here, in this little pocket. Can you guess what for?
+bRent2|king|Your supper?
+bRent3|bell|The rent. One peppercorn a year, if the man ever came to collect it. For the ground under this church.
+bPitch|bell|You a musical man? A buyer wants the small handbells. I need to hear them from the other end of the room.
+bInfo|bell|Come inside. Strike them in the order you hear. If you want me to play it again, touch the little book.
+bSoft|bell|Once more, only softer. Listen.
+bPitch2|bell|You hear the difference? Two of them are very close.
+bMiss|bell|No, wait. That first part was right. Pick it up from there.
+bLong|bell|One last change. Let me stand back by the door.
+bFinish|bell|Good. Have you ever seen the town from up there? Use the ladder. Take my glass.
+bPrayer|king|You keep a lot of empty seats in here.
+bThreat|bell|When they declared independence, the parson was going to say the prayer for King George. Somebody threatened him.
+bChoice|king|What did he do?
+bShut|bell|Closed the place for months. Prayed at home. Then the king's men came to town, and they did us forty pounds in damage.
+bNo|king|There's a prayer I wouldn't dare say out loud either.
+bTurn|bell|A boat down there ought to have my son's coat aboard. Look at the masts, will you? Tell me what colors you see.
+bGlass|bell|Look for the forked pennant. He's a great one for cutting the ends off things.
+bFaint|king|It's hard to tell. I need a steadier look.
+bWhite|king|Pale stripes. No fork.
+bRed|king|Red. A square end on it.
+bWind|king|That one's blue. Wait. The end's split in two.
+bHome|king|It's downriver, off the market. A blue pennant. Two tails.
+bGo|bell|He sent that up for his mother to see from the window. She'll be asking if we can open the tower every day now.
+bLoss|bell|It was his coat I asked about. I never said he'd be wearing it.
+bTruth|king|I didn't see a man on the boat. Only his colors.
+bThank|bell|Well. Keep the glass for the afternoon. I'll have it back before dark.
+bBack|bell|My wife had the shutters open already when I got home.
+bRepeat|bell|Go right up. You'll get a steadier view if you brace yourself against the rail.

@@ -1,0 +1,44 @@
+# The wartime baggage cart. A composite incident inspired by Steuben on the march.
+# Banks, his bad foot, the teamster and the cut-down kitchen door are fictional.
+marchPass|drum|Mind your toes!
+marchTalk|drum|You'll have to walk with me. I stop, they all stop.
+marchWhere|drum|The jail? Straight up this road. Where that horse is tied up.
+marchWay|driver|Make way, please. There's a man coming up behind me.
+marchStop|banks|Hold on! Will you hold on a minute?
+marchHold|driver|Whoa. Easy, girl. What's the matter, Banks?
+marchFoot|banks|There's blood coming right through my stocking.
+marchRoom|king|There's room for him up there.
+marchBag|driver|I can take his pack. That's what they told me.
+marchPack|banks|Well, how's my pack holding up?
+marchPack2|driver|Oh, he's having a lovely ride.
+marchBoard|driver|Tell you what. I'm going to look the other way a minute.
+marchBoard2|banks|You think you could let that back board down for me? Those two red loops. Pull the pins out.
+marchKnee|banks|If I bend this knee again I won't get it straight.
+marchBoard3|driver|Must be quite a view behind me. Shame I can't see it.
+marchOne|banks|Oh, the other one's caught.
+marchLift|banks|Get your hand in that hole. Lift a little and I'll pull.
+marchRed|banks|Either pin. Start with the one nearest you.
+marchHigh|banks|Give it another inch. Just a little higher.
+marchClear|banks|There. Mind your shins.
+marchStand|banks|Back up a bit. It'll come down on your foot.
+marchUp|banks|Oh, God. That's better.
+marchSeat|driver|Everything all right back there?
+marchSeat2|banks|Yes. Thank you.
+marchSeat3|driver|Banks, I was talking to your pack.
+marchLeft|driver|All right. Come on, girl.
+marchPast|banks|You go ahead. I'll get there.
+marchNext|banks|I owe you one. What's your name?
+marchName|king|Boston.
+marchName2|banks|Thank you, Boston.
+marchPin|king|Wait. Is that a piece of somebody's door?
+marchCat|driver|Bit off the bottom. They gave it to me like that. Look where the cat went in.
+marchQuiet|king|I know who that door belongs to.
+marchSeen|king|Your kitchen door. Did it have a bit of blue paint left on it?
+marchBlue|cart|On the inside. Why?
+marchSaw|king|I saw it go by. Somebody's made the back of a cart out of it.
+marchProud|cart|All this time I thought they burnt it.
+marchHelp|king|There's a soldier sitting on it. Bad foot. I helped him up.
+marchHelp2|cart|Well. I suppose the cat can come in through the window.
+marchTold|cart|Did you see the hole? Cut it for the cat when my wife got too stiff to get up and let him in.
+marchBoot|rebecca|The one that came by here limping? My boy sent me all the way home for a pair of stockings for him.
+marchBoot2|king|I think he could use them.

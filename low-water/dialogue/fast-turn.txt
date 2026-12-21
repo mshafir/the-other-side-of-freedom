@@ -1,0 +1,43 @@
+# The player can lead a faster dance, signal a turn on the bright little cup or make the fiddler chase a beat.
+ranKnow|cilla|Something faster. Do you know the Duchess of Brunswick?
+ranKnow2|jasper|How fast do you want it?
+ranKnow3|cilla|Boston, you decide.
+ranLead|jasper|Knock four times, nice and steady. I'll come in with you.
+ranLeap|jasper|All right. Watch me now.
+ranRun|jasper|Where on earth did you learn to play that fast?
+ranRun2|king|I'm trying to keep up with her!
+ranSlow|cilla|Thanks. I was hoping you'd let me catch my breath.
+ranGive|cilla|You want to see me turn?
+ranGive2|cilla|Ring the cup twice. Listen.
+ranGive3|cilla|Like that. Twice, close together.
+ranTwice|cilla|I said twice, Boston!
+ranTry|cilla|Here I go!
+ranTry2|jasper|Oh, you nearly had the chair over.
+ranTry3|cilla|Again!
+ranTry4|king|Watch your skirt!
+ranTry5|cilla|That'll do! Give me a minute!
+ranNext|cilla|One more! Miss Moore's Rant.
+ranNext2|jasper|Thought you needed a rest?
+ranNext3|cilla|Yes, well. You've got the evening off.
+ranDance|jasper|On the table, Boston. I'll follow you.
+ranFoot|jasper|Come on, I'll give you the step.
+ranPlay|king|That one again, Jasper.
+ranPlay2|jasper|You liked that one, did you?
+ranPie|king|I know a man in New York who could dance to that.
+ranPie2|cilla|One of your shipmates?
+ranPie3|king|An old fellow on the wharf. Sold us fish.
+ranPie4|king|Every time he danced his dog would dance with him.
+ranBest|jasper|I like that thing you do with the cup.
+ranBest2|king|That was her idea.
+ranBest3|cilla|You two can come with me to the next dance.
+ranRest|jasper|Tell you what, let me just sit a minute.
+ranRest2|cilla|I'll have the rest of that bread if neither of you wants it.
+ranAfter|jasper|Mind you don't tell anybody we were playing in here.
+ranAfter2|king|Afraid they'll hear?
+ranAfter3|jasper|Afraid they'll find out I'm free this evening.
+ranAfter4|jasper|There's always some little job it's urgent I do.
+ranAfter5|cilla|You can put a new handle on my door if you're looking for work.
+ranAfter6|jasper|I've lost my tools.
+ranTwo|cilla|Take turns. Wood on the left, cup on the right.
+ranTime|jasper|Any of you know what time it is?
+ranTime2|cilla|It's about time you came back for supper.

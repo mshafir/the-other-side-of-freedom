@@ -1,0 +1,97 @@
+# A second sheet. Like the stone house this family is a composite.
+# No historical link between King and the man in Blair's inventory is known.
+# Hector, his dog, the name on the watch and every meeting here are invented.
+leafHome|philip|She's put some tea on the table. Go on in if you've got a minute.
+leafRoom|philip|First door on your left. Look for the red teapot.
+leafLater|philip|She left me the dregs. Tea leaves right up to here.
+leafLate|philip|My sister's been asking for you.
+leafAlone|philip|Oh, no, you go ahead. I'm going to sit out here a while.
+leafHello|phoebe|In here! Mind the chair.
+leafTin|phoebe|He tried to put it down as half a watch.
+leafHour|king|How do you lose half a watch?
+leafLaugh|phoebe|I'm joking. Sit down.
+leafWhere|phoebe|Come sit with me a minute.
+leafSpoil|phoebe|I've been spoiling my dinner. Have some before I finish it.
+leafLight|phoebe|You've just got time for a cup.
+leafMorning|phoebe|I was hoping you'd come back.
+leafGlass|phoebe|I took that spoon away from him. There it is, next to your cup.
+leafServe|phoebe|Will you pour? I've had one already.
+leafMine|phoebe|Oh, I could have a little more. Thank you.
+leafOwe|phoebe|There's hardly enough in there for two. Have yours first.
+leafEach|phoebe|Even shares. Very good.
+leafStrong|king|How long has this been sitting?
+leafWake|phoebe|Since breakfast. Are you wide awake now?
+leafFew|king|Good Lord.
+leafNew|phoebe|I should have made a fresh pot.
+leafPour|king|I'll have a little.
+leafLow|phoebe|It's cold by now. I'll put the kettle on again.
+leafCare|phoebe|Watch the lid. It'll come off.
+leafCloth|phoebe|It's all right. It comes out.
+leafMess|king|I'm sorry. I missed it.
+leafFull|phoebe|That's plenty! Leave a little room.
+leafHigh|phoebe|You can put the pot down there.
+leafReady|phoebe|Come in. There's a place here for you.
+leafWind|phoebe|There it goes again. Put the saucer on it for me.
+leafInk|king|You don't want this getting wet.
+leafPages|king|I thought Philip had your papers out there.
+leafUpstairs|phoebe|He does. That's the other sheet.
+leafAside|phoebe|Go ahead, you can look at it.
+leafOther|king|What's he got on this one?
+leafRead|phoebe|An iron pot. A brass kettle.
+leafPigs|phoebe|Two pigs we were going to kill. The milk cow.
+leafHorse|phoebe|A horse. Sixty shillings.
+leafWait|king|Wait a minute.
+leafFinger|king|Read me the other half of that line.
+leafWho|phoebe|One man. A hundred pounds.
+leafWord|king|Just a man?
+leafWord2|phoebe|It says one Negro man.
+leafCalled|king|What was his name?
+leafName|phoebe|Hector.
+leafHand|king|Did you see them take him?
+leafGo|phoebe|I saw him going down the street with the British when they pulled out.
+leafPlace|king|Where were you?
+leafSide|phoebe|Upstairs. At the window. I could see perfectly well.
+leafLeave|king|Was anybody holding on to him?
+leafLook|phoebe|No.
+leafNext|phoebe|I was watching to see if he'd turn around.
+leafWhy|king|Did he?
+leafLast|phoebe|No. But he came back.
+leafAgain|king|Here?
+leafDark|phoebe|Right outside that gate, just as it was getting dark.
+leafWhistle|phoebe|He gave a little whistle. I went and let the dog out.
+leafBack|king|He came back for his dog?
+leafDog|phoebe|Hector had him from the day he opened his eyes.
+leafSign|king|Did you tell your brother that?
+leafAsked|phoebe|He asked me twice if Hector came back.
+leafDid|phoebe|I told him no. Both times.
+leafOne|king|Have you signed this one?
+leafDay|phoebe|I signed it the day he wrote it.
+leafPrice|king|What if they find him?
+leafBrother|phoebe|Then my brother gets him back.
+leafLess|phoebe|I don't even know your name.
+leafKnow|king|I know.
+leafEat|phoebe|Take the bread. It's fresh this morning.
+leafRest|phoebe|Leave the rest for Philip.
+leafTrip|king|I'll save some for later.
+leafThirst|phoebe|Did you get any tea?
+leafThere|phoebe|I had another look at that paper.
+leafLatch|phoebe|Sometimes I hear the latch and I think it's him. The dog, I mean.
+leafTogether|phoebe|You could've seen them go right past this window.
+leafBen|philip|Did she give you the story about half a watch?
+leafNone|king|She told me it was a joke.
+leafPerhaps|philip|Well, it is now.
+leafHill|phoebe|Across the hall upstairs. There's a stool at the back window if you want to look.
+leafThanks|king|Thank you for the tea.
+leafHere|phoebe|The light's better over here.
+leafBefore|phoebe|If you're looking for the glass, I left it in the hall. Just by the front door.
+leafRain|phoebe|Get in out of that rain. You'll soak the papers.
+leafRoad|philip|Tried my hand at that step. Is it still rocking?
+leafMark|king|See that pencil mark? Stop when it gets to the edge.
+leafFix|king|You want a thin bit of oak under that corner. Here.
+leafAh|philip|Will that hold?
+leafFeet|king|Put your weight on it.
+leafGood|philip|Oh, that's good. Even I can't move it now.
+leafSecond|philip|That went right through the sole of my shoe.
+leafWalk|philip|How do you get a nail like that out again?
+leafPin|king|Walk the claw around to the side of it. You'll get a better grip that way.
+

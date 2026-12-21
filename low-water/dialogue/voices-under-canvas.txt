@@ -1,0 +1,52 @@
+# The low voices behind the public calls. No clues, orders or private news.
+# Two people within earshot turn to one another. No invented price list.
+hubDark|perry|Have you got a dark one left?
+hubDark2|breadstall|I put two by for you.
+hubSoft|breadstall|Mind the bottom. It's still hot.
+hubSoft2|hannah|Here, I've got a cloth.
+hubLoaf|breadstall|Half a loaf or a whole one?
+hubLoaf2|hal|A whole one today.
+hubCrust|giles|Just the end for me.
+hubCrust2|breadstall|Wait till I cut it. There.
+hubKnife|beth|I can smell it from the corner.
+hubKnife2|breadstall|It's the little ones, with the seeds.
+hubOnion|fenn|Are those all from your garden?
+hubOnion2|roots|The onions came from across the river.
+hubRoots|price|My boys won't touch those.
+hubRoots2|roots|Put them in a pie. They'll eat them.
+hubGreen|hannah|Could you leave the green on those?
+hubGreen2|roots|You want the tops too? Here.
+hubHair|roots|Look, that one grew round a stone.
+hubHair2|abby|Oh, it looks like a foot!
+hubAsh|roots|How many are you feeding today?
+hubAsh2|giles|Well, my mother says six.
+hubSmoke|chandler|They'll last you till midnight.
+hubSmoke2|perry|She only needs them till nine.
+hubTallow|beth|You can smell the tallow.
+hubTallow2|chandler|Oh, you get used to it.
+hubRush|chandler|I can make them in pairs.
+hubRush2|giles|That's the way she likes them.
+hubHush|hannah|Do you still take the old ends?
+hubHush2|chandler|As long as there's something left!
+hubDamp|chandler|Is it still smoking?
+hubDamp2|abby|A little. I had the window open.
+hubPear|fruit|How was that last lot?
+hubPear2|beth|We let them sit a week.
+hubPip|hal|Is that soft or is that dirt?
+hubPip2|fruit|That's dirt. It'll come off.
+hubPie|abby|Are those for baking?
+hubPie2|fruit|I put them in with the pork.
+hubRind|perry|Where'd you get ones that big?
+hubRind2|fruit|From a man with very small hands.
+hubTart|fruit|My sister keeps the bruised ones.
+hubTart2|price|Mine keeps the good ones.
+hubHook|marketfish|That big and he did it with a pin.
+hubHook2|fenn|Well, so he says.
+hubGill|marketfish|He's been down there all morning.
+hubGill2|hal|Anything in the net?
+hubTin|hannah|She wants to know if you'll clean those.
+hubTin2|marketfish|I'll do it now, if you've got time.
+hubBass|price|What did you catch that with?
+hubBass2|marketfish|A worm. Nothing more.
+hubShine|marketfish|Look at the eye on that one.
+hubShine2|beth|I'd much rather not.

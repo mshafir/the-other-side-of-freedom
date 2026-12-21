@@ -1,0 +1,70 @@
+# Invented street company and small incident. The older fire was reported
+# in April 1768 in the newspapers reprinted by Nelson, pp. 139–40 and 149.
+# These are our characters' memories, not quotations.
+coalSee|abby|Does that smell like somebody's burning hair?
+coalWake|price|There's smoke coming out of that barrow.
+coalCall|abby|Fire! At the well! Someone get those buckets down!
+coalClear|giles|Clear the way there! Give us room!
+coalA|price|Full ones down this side!
+coalB|hannah|Empties to me! Over here!
+coalOffer|perry|Here, I've got one! Take it by the handle.
+coalLift|perry|You get in front. I'll keep these coming.
+coalHandle|king|All right, I've got it.
+coalShort|price|A little closer. You lost half of that on the ground!
+coalWide|abby|Look at the smoke. You're off to one side!
+coalGot|price|Good. Get another one!
+coalBehind|hal|There's more! Back by the wheel!
+coalLeft|abby|My side! It's caught on this side!
+coalBed|giles|Under the cloth. See that glow?
+coalKnee|king|I can see it from down here.
+coalGive|hannah|Give me the empty!
+coalBack|hannah|Here! I'll pass that one back.
+coalWay|hal|Mind the water!
+coalHigh|perry|Aim a little higher, friend!
+coalFire|abby|Oh, the cloth. My mother's going to kill me.
+coalSoot|price|Mind your eyes!
+coalHelp|perry|I can use a hand down here!
+coalOver|price|Hold up! Hold up! I think that's it.
+coalCheck|perry|Stand back. Give it a minute.
+coalOut|abby|Nothing. It's out.
+coalClose|king|How's your hand?
+coalHand|abby|Fine. It's leather dye. It always looks like that.
+coalSaved|abby|The blue cloth! It's dry in the middle. Oh, thank goodness. That one's already sold.
+coalLate|abby|Oh, it's gone clear through. We'll have to do the whole piece over.
+coalGood|hannah|You were quick. Here, let me see the back of your sleeve.
+coalGood2|king|What's wrong with it?
+coalGood3|hannah|Just water. I thought that was a hole.
+coalNews|price|Everyone in town turns up for a fire. Look how fast they get away when there's buckets to hang up.
+coalStory|price|Last bad one I saw started at the widow's. I was still young enough to run the whole way.
+coalStory2|king|What happened?
+coalStory3|price|Lost the bakehouse right away. It went straight across the street to the cooper's shop. I could feel it on my face.
+coalStory4|price|Then they took axes to a perfectly good house.
+coalStory5|king|To keep it from spreading?
+coalStory6|price|Worked, too. I was in there a week before, measuring for a table.
+coalName|perry|Ever seen so many names in one place?
+coalName2|king|On the buckets?
+coalName3|perry|My father's made a good half of those. You won't find his on any of them.
+coalName4|king|Did he teach you?
+coalName5|perry|Every stitch. I went to work on the river so I'd never have to do it.
+coalDamp|hal|I saw the smoke. I could've sworn somebody was cooking a goose.
+coalDamp2|king|Where'd you last see a goose that color?
+coalDrink|giles|We've got a whole well to ourselves and I'm dying for a drink.
+coalLost|giles|First thing we lost was a bucket. I felt it go. Straight to the bottom.
+coalDry|beth|The water ran down my neck and came out in my shoes.
+coalAsk|fenn|Who saw it start? I've had three different answers.
+coalReturn|abby|I laid it out for my mother. She says we can cut that corner off. I told her who to thank.
+coalReturnBad|abby|She's hardly said a word to me. I offered to stay up with her till it's finished. We'll see.
+coalKnow|perry|I knew you by the back of your coat. You've still got that black mark.
+coalDay|hannah|There was a man yesterday who didn't lift a finger till the fire was out. Then he ran up with a bucket and soaked me.
+coalMention|chandler|That was you out there with the buckets? I had visions of the whole stall going up.
+coalRemember|marketfish|You ever see a crowd like that? I was three feet off the ground, trying to see.
+coalWick|roots|All that smoke, and the next man to come along wants to know if I can light his pipe.
+coalPass|watch|Hang on. Weren't you the fellow at the well?
+coalPass2|king|I can still smell it on my clothes.
+coalPass3|watch|I believe it. Get on home before somebody else stops you.
+coalEmpty|hannah|Pass me the one with the sun on it. That's ours.
+coalThanks|perry|That's it. Straight back to her.
+coalAway|giles|That's the last one! Come back here with that bucket!
+coalNod|abby|Go on. We're all right here.
+coalReach|fenn|Here they come. Pass them along!
+coalHands|beth|Don't pull it out of my hand!

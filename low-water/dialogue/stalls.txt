@@ -1,0 +1,54 @@
+# The reduced Sunday assembly and work seen here are dramatizations.
+# The two weekly markets and the early two-hour restriction on resellers
+# come from Wall & Pickersgill I, p. 283. No prices reconstructed.
+restBread|breadstall|Careful. I've got the last ones wrapped for somebody.
+restTin|chandler|We're not selling today. I was just here getting my things together.
+restRoot|roots|I'll trade you a carrot for a hand loading that cart. It's Sunday. We can do that, can't we?
+restRootNo|king|I'd get more for the carrot.
+restMarket|marketfish|Give it a day. These are for my house.
+restWest|windfalls|I'm taking these up to the old people. There, you can have a look.
+restLanding|landingfish|First quiet afternoon I've had all week.
+restWinter|reddish|You're welcome to a bent one. I'm just cleaning out the bottom.
+restTallow|rushlight|I left the whole box down here yesterday. I'm surprised I still have any.
+restFruit|fruit|Just what we couldn't get rid of yesterday. Take a look.
+cover|roots|Lift it by the edge. There.
+warmLoaf|breadstall|Here. Put it up to your face.
+warmPress|breadstall|Easy with the thumb. It's going to somebody I know.
+warmHole|breadstall|Well. I guess that's my supper, then.
+warmFresh|breadstall|Good as the day I made it.
+warmToday|king|Wasn't that today?
+warmMatter|breadstall|What's that got to do with it?
+warmLoafGone|breadstall|Didn't like that one? You're as bad as my aunt.
+liftUp|marketfish|Try the gill. Just behind his eye.
+liftRed|marketfish|There you go. That's as red as you'll see.
+liftBlue|king|And that one at the back?
+liftStay|marketfish|You mind your business.
+liftGone|landingfish|That's the one that got me. See the cut?
+liftBright|landingfish|Look at that silver. You could shave in it.
+liftOther|landingfish|Wet your fingers. You don't want that smell all day.
+appleMark|fruit|Don't mind the spot. Try rubbing it off.
+appleRed|fruit|You'll do me out of a job. Look at that.
+appleMiss|fruit|I don't know why I've got to shine them. You can't taste it.
+appleArm|windfalls|Don't do all of them. Shiny ones give me away.
+appleArm2|king|How's that?
+appleArm3|windfalls|The boys see them from the road.
+appleSame|windfalls|Leave me one to eat on the way home.
+hitchRoots|roots|Give it a little shake. There's a lump of my garden on there.
+hitchBare|king|I can see why you're selling these by the bunch.
+hitchRoot|roots|You should see how much it weighs with the dirt on.
+hitchRed|reddish|All that fuss. You're going to have to wash it anyway.
+hitchSkin|king|I don't suppose you like them raw?
+hitchRaw|reddish|If you think I'm paying for wood to cook it, you're mistaken.
+hitchMany|roots|If you take it home like that, you'll have enough dirt to plant it again.
+candleRoll|rushlight|Try bending that one. You feel it give?
+candleBend|rushlight|See where it went pale? Right there.
+candleSnap|rushlight|Wait till the nights get cold. You'll have two short ones.
+candleBack|rushlight|You can keep one straight if you hang it by the wick.
+chandSample|chandler|The long ones bend right over in the sun.
+chandTry|chandler|Let it go. It might stay like that.
+chandWick|chandler|I could use those fingers over here with the cotton.
+appleReturn|fruit|Leave that right up front for me. Thank you.
+waitBuyer|roots|Have you ever seen that man come through here early? He buys us out, then sits down and sells us our own vegetables.
+waitBuyer2|king|You let him do that?
+waitBuyer3|roots|My grandfather said they used to make him wait two hours. I wish they'd bring that back.
+

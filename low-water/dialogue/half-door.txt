@@ -1,0 +1,122 @@
+# Four split doors. Lydia's family is in stockings.txt. The three other
+# households, score, old plate, damaged cup and playthings are fiction.
+toyCome|matt|Just a moment. You caught me at something.
+toyWork|king|I can come back.
+toyNo|matt|Oh, I'm supposed to be making three dozen pegs. Come and see what I've done instead.
+toyHandle|king|That's a good handle. Did you turn it?
+toyTrousers|matt|All the best bits of cherry end up in my pocket.
+toyHot|matt|Hold it out. Give the ball a little swing.
+toyMove|matt|Let it come back under your hand. That's when you pull up.
+toySlide|matt|Keep the cup under it on the way down.
+toyBack|matt|I had a feeling you'd be back.
+toyBounce|king|I got it in!
+toyOut|matt|Has to stay in.
+toyWall|matt|You can take it out of my wages if you take out a window.
+toyLow|matt|A bit more of a pull. You've got time.
+toyOff|matt|You're a little early. Let it swing back.
+toyNear|king|Did that catch the edge?
+toyEdge|matt|You took a little paint off it.
+toyAim|matt|Slide your hand along with it.
+toyRight|matt|Other way. Give it a bit more room on the right.
+toyLeft|matt|Go a little to your left.
+toyTry|matt|Again?
+toyGo|matt|Now we're getting somewhere.
+toyMiss|king|I'm beginning to think you gave me the wrong one.
+toyTime|matt|If you'd rather make the pegs, I can always take that back.
+toyOne|king|There!
+toyTwo|matt|I didn't think you'd get the second one.
+toyThree|matt|Three in a row! That's my best.
+toyFour|king|You said three?
+toyFour2|matt|It might have been four.
+toyFive|matt|It was definitely four.
+toyLose|matt|Oh, now you've got to start all over.
+toyWin|matt|If that face disappears any further into that cup, I'll have to pull you out.
+toyTomorrow|matt|What am I supposed to tell my girl? I told her nobody's beaten me yet.
+toyTell|king|You can tell her I came a long way to do it.
+toyDay|matt|She beat you this morning. I'm not allowed to tell you by how much.
+toyOneDay|matt|My daughter had that in her hand the whole afternoon. It made her forget about the thunder.
+toyLeave|king|I'd better let you get back to work.
+toyLater|matt|Haven't cut a single peg since you left.
+toyWood|matt|People see that cup and they ask for one for their children.
+toyChild|matt|I don't suppose one in ten of them gets as far as a child.
+toyHear|matt|Hear them up there? My wife says somebody ought to put pegs in my ears.
+toyCrowd|matt|You can hear the whole market from this door when the wind's right.
+toyChips|matt|Those pieces you cut for Jacob. Did he tell you whose wood that was? I sold it to him in the spring.
+cupCall|clem|You're just in time. Tell me if you can hear it.
+cupWhy|king|Hear what?
+cupRim|clem|One of these cups has a crack in it. Give each one a little tap.
+cupHear|clem|That one rattles. Hear it?
+cupRing|clem|There's a nice clear ring to that one.
+cupTap|clem|Don't fret. If you break it I'll say it was the carter.
+cupFill|clem|Which one would you pour the milk in?
+cupMark|king|This one. Right here.
+cupSure|clem|Well, let's see. Hold it still.
+cupLast|clem|Good. That's the one I want for the kitchen.
+cupRight|king|What are you going to do with the other one?
+cupSick|clem|Fill it to the brim and let my husband carry it to bed.
+cupLeak|king|That's cold!
+cupToe|clem|Are your feet wet?
+cupRegret|king|It's gone right through my shoe.
+cupNone|clem|Now you know which one. Try me again.
+cupChange|king|Is that the same cup?
+cupYes|clem|You'll have to listen. I keep moving them around.
+cupMed|clem|I gave him half a dozen brass buttons. He said three cups were worth more than that.
+cupNote|king|What did you say?
+cupBarter|clem|I told him to keep the buttons on his shirt with both hands and see how far he got.
+cupPlace|clem|You ever see what they can do with a little bit of wire?
+cupHead|clem|Ask the woman near the hog yard. House with green shutters, facing the river. Ask about the dish.
+cupKnow|king|I've seen her dish. I'd hate to be the one who had to pay for the work.
+cupGrain|clem|I broke a bowl last winter. I paid for a new one with five good onions.
+cupPlate|clem|Did she tell you how it broke?
+cupFew|king|She said she was making the bed.
+cupFew2|clem|Is that what she told you?
+cupFew3|king|Isn't it true?
+cupFew4|clem|Oh, she was making the bed. You should have seen who came flying out from under it.
+cupOld|king|Is she going to make me come all the way back to find out?
+cupOld2|clem|She might.
+cupAlready|clem|There you are. Come round and try it again.
+cupPit|clem|You know Maggie, over by the potter's? She showed me what a nail can do to a jar.
+cupEgg|clem|I put my husband's buttons in the cracked one. You can hear him looking for them all over the house.
+cupRain|clem|We're saving the rain. You want to take a little home with you?
+cupFamily|clem|When I was little they kept the good cups up over the fire. We weren't even allowed to point.
+cupTake|clem|You can have another go. Go easy on the lip this time.
+plateComing|della|I'm coming, I'm coming.
+plateWhy|della|There's a pig in my onions, isn't there?
+plateShut|king|Not if they keep that gate shut.
+plateEarly|king|Whose pig?
+plateLaugh|della|Ah. You'll meet her.
+plateTea|della|Here, look. There's a mark on it I've been trying to get off for twenty years.
+plateSent|king|I was told you'd show me a dish.
+plateOther|della|Let me guess. A little red house? Three cups on the ledge?
+plateRed|king|How'd you know?
+plateHearing|della|I can hear that woman tapping in my sleep.
+plateGold|king|Will it come apart if I touch it?
+plateHandle|della|I've had it longer than I've had the house. Pick it up.
+plateUnder|della|Feel how the edge goes in? Turn it over.
+plateRivet|king|Somebody drilled holes in it.
+plateSide|della|Two holes for every stitch. Just like a button.
+plateTight|king|He's twisted the wire underneath.
+plateTouch|della|Feel the third one down with your thumb.
+plateCount|king|That one turns.
+plateSaw|della|When I got it back I could pick it up by that wire.
+plateBreak|king|How did you manage to break it?
+plateBed|della|Making the bed.
+plateRepeat|king|Making the bed?
+plateDare|della|Were you there?
+plateWhere|della|If that woman sent you here, tell her what I said.
+plateTurn|della|You've got it the wrong side up.
+plateClose|della|Look a little closer.
+plateBits|della|I used to keep it in a sack over the stove, every little bit in there.
+plateCook|della|One day my girl put three of the pieces in with the beans.
+platePot|king|What for?
+plateBoil|della|So I'd hear them bouncing off the lid when it came to a boil.
+plateCat|king|I met someone who says there was something under that bed.
+plateName|della|Has she told you what it was?
+plateNo|king|No.
+plateDeny|della|Well, she wouldn't. It was her rooster.
+plateHow|king|How did it get in your bedroom?
+plateBroom|della|Soldiers took the rails right out of our backyard. We kept him inside till we had a fence again.
+plateWing|della|You get a bird that size in among the blankets, something's got to give.
+plateGate|della|And would you keep an eye on that gate as you go?
+plateCold|della|That rain will put a stop to the dust. Might get those windows clean, too.
+

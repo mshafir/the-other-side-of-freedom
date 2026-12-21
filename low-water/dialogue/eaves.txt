@@ -1,0 +1,36 @@
+# Fiction. Joel, his mother, the cracked bolt and the leak.
+rveSnap|joel|Oh, for the love of... there goes another one.
+rveMeet|king|Shingles?
+rveMeet2|joel|Well, the first one was. The rest I can burn.
+rveEye|king|You see that eye in the wood? Your blade's going right through it.
+rveEye2|joel|Here. Let me see you do one.
+rveHelp|joel|The froe's on the block, if you're still willing.
+rveWork|king|I'll start at this end. About a thumb's width from the edge.
+rveTip|king|Keep this end still and swing the tip clear of the knot.
+rveAway|king|That's too far in. I'd be going through the knot again.
+rveClose|king|Too close. It's going to break right off.
+rveWidth|joel|That thick? I've only got one hole to cover.
+rveKnock|king|Now hit the back of the blade.
+rveTwist|king|See it open up? I'll pull the handle toward me.
+rveAsk|joel|Could I put that straight up?
+rveAsk2|king|Shave it down a bit at the top. Where's it going?
+rveAsk3|joel|Over my mother's bed. Every time it rains I pull the bed across the room.
+rveAsk4|joel|And every morning, there she is again. Right under the window.
+rveAsk5|king|What does she like to look at?
+rveAsk6|joel|You, at the minute. Give her a wave.
+rveWave|hatty|Oh, that's a fine shingle!
+rveWave2|king|She sounds surprised.
+rveWave3|joel|She said you'd be lucky to get half a shingle out of it.
+rveWave4|hatty|I said that about YOU, Joel!
+rveWave5|king|She hears pretty well, too.
+rveLater|joel|She wants me to put it up now. Thanks for that.
+rveNext|joel|Your shingle's up. Walk around the corner. It's the pale one on the end.
+rveNext2|hatty|He wanted to go up there in the dark. I hid the ladder.
+rveEnd|hatty|Come around the front. Lean back a little and you can see it.
+rveEarly|hatty|Would you have a look at what my son's doing, please?
+rveAgain|joel|If I break the thing, you're coming back.
+rveNote|hatty|Joel, are you going to introduce me?
+rveNote2|joel|Mother, this is...
+rveNote3|king|Boston.
+rveNote4|hatty|Boston. Well, that ought to be easy to remember.
+rveDry|hatty|I'll let you know how it holds up if we ever get any rain.

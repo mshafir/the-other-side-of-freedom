@@ -1,0 +1,19 @@
+# The supper, carpenter and window are drama. King describes the sight of the stocks,
+# his treatment, his evening walks, and his distressed thoughts about freedom.
+dinnerMonday|foreman|You'll come down to the wharf with me tomorrow, Boston? They're ready for us at six.
+dinnerWhere|king|Would you write me a pass?
+dinnerName|foreman|A pass? Where to?
+dinnerLook|king|To get through the lines. My wife's in New York.
+dinnerMilk|foreman|Here. Have the rest of the milk.
+dinnerLeave|king|Will you let me go?
+dinnerNo|foreman|No, Boston.
+dinnerAsk|king|You let me walk down to the river every night.
+dinnerBack|foreman|Well, you come back.
+dinnerGoodnight|foreman|Six o'clock. Don't make me come looking for you.
+dinnerWait|older|Some nights I thought I could stand it. I thought, maybe God wants me to stay here.
+dinnerEnd|older|Then I'd think of being free. I'd want it all over again.
+dinnerHush|king|I know what happens if I get caught.
+dinnerFold|king|The board nearest the hearth. I'll have to keep my weight off it.
+dinnerDoor|king|There's a second bolt at the bottom.
+dinnerSnap|foreman|Boston? You still down there?
+dinnerStep|foreman|Shut the door, will you? There's a draft.

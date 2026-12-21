@@ -1,0 +1,14 @@
+# Generated packages, study builds and recorded runs
+/*.html
+!/shell.html
+*.html.*.tmp
+*.zip
+*.mov
+*.mp4
+*.webm
+*.wav
+*.onnx
+*.safetensors
+*.bin
+*~
+/.web-build-*/

@@ -1,0 +1,56 @@
+# New performances in place of numbered development takes.
+bc37|foreman|King, before you go. That window by the water bucket. Can you get it open?
+bc40|prisoner|Boston? Is that you? Do you have any water?
+bc41|prisoner|I was twelve miles out when they caught me. Twelve miles, Boston.
+bc42|prisoner|They fasten my hands at night. Could you leave the cup where I can reach it?
+bc60|prisoner|Thank you. Go on, now. Don't let them see you talking to me.
+bc43|keeper|Don't let the door bang. He's been losing all afternoon.
+bc44|inn|Roll the die. You can keep your points by tapping that cup, or take another chance. Roll a one, you lose the lot. First to fifteen.
+bc45|inn|Oh, get out of here. That die's got sixes on both sides!
+bc46|inn|If you’re out late, tell the watch you're bringing my coat. They'll know me.
+bc47|keeper|I’ve got one more barrel to roll in tonight. Ring the bell outside twice and I’ll get the men to come and help.
+bc48|foreman|That boy you know. Twelve miles he got before they brought him back to Brunswick.
+bc50|king|I know him. I went to see him at the jail.
+bc51|king|There's the river. Now I just have to get to it.
+bc52|watch|King? What's your business out here this late?
+bc53|watch|Alright, go on. And tell him I want my money.
+bc54|foreman|I heard that. Who's downstairs?
+bc55|king|Easy, girl. You smell those oats, don't you? Let me get down here.
+bc56|king|Ten pounds to lift it. Let's see what we've got.
+bc62|keeper|There's bread left if you're hungry. And draw some water before you go, would you?
+bc63|older|They gave me a passport. I kept touching my pocket the whole way back.
+bc65|officer|Your name?
+bc66|king|Boston King. I live in New York.
+bc68|violet|Just a minute.
+bc69|king|Violet?
+bc70|violet|Boston?
+bc71|king|It’s me.
+bc72|violet|Oh, Boston. Come in, come in.
+bc74|king|All those lamps. Aim between the last two.
+bc75|king|I get a good meal here. They let me take a walk every evening. I still can't go home.
+bc76|foreman|Just the thin strip on your left. Pull the three nails and it'll come right off.
+bc77|inn|One. Bad luck. My turn.
+bc78|inn|You keeping those? All right, my turn.
+bc79|king|I've got his coat. I was taking it back to the Crown.
+bc80|king|The mare’s out. Check the yard!
+bc81|king|There’s a cup by the water bucket.
+bc82|king|That sash ought to lift now. The window by the table.
+bc83|king|If I lift both bolts, I can go out by the kitchen.
+bc10|king|Daylight soon. I’ll lie low here.
+bc12|king|Too deep. I can feel it pulling me.
+bc15|ferry|Come on. Last boat till morning.
+bc23|keeper|Another round? Come in, then. You're letting the cold in.
+bc24|watch|I'll take the road. You watch the landing.
+bc25|king|I could get through there if I moved that box.
+bc26|king|There's a gap underneath.
+bc27|king|There. The water breaks over the sand.
+bc28|foreman|Did you leave that shutter open?
+bc30|foreman|Take the empty barrels round the back, will you?
+bc31|rider|Just a minute. I'll come with you.
+bc38|king|Still light out. I can get to the jail before supper.
+bc39|foreman|Past the English church, remember. The one with the graveyard. Across from the well.
+bc61|inn|Best keep your money, friend.
+
+# Opposite bank. King's remembered exchange in the March 1798 memoir, p. 110.
+bc07|watch|I’m sure. I saw a man cross the river.
+bc08|sentinel|There is no such thing.

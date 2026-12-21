@@ -1,0 +1,149 @@
+# Asking for the way. Fictional encounters, relative to where both people are standing.
+wayJail|king|Can you tell me how to get to the jail?
+wayWater|king|Where do you get water around here?
+wayFerry|king|Which way's the ferry?
+wayWharf|king|I'm looking for the long wharf. Am I near it?
+wayFork|king|There's a tree down by the water, split right in two. You know where I mean?
+wayTavern|king|I was told to ask at the Crooked Crown.
+wayGuard|king|If a man needed the watch, where would he go?
+wayLivery|king|Can you show me the way to the stable?
+wayBench|king|Which way to the joiner's from here?
+wayGround|king|I'm trying to get around to this side. Could you show me?
+wayTurn|king|I think I missed a turning. Where am I on here?
+wayBlind|king|I need to be over there. What's the best way through?
+wayBread|king|Where do you go to get a loaf of bread?
+wayFish|king|Do you know a fisherman by the name of Pieter?
+wayNews|king|Could you tell me where the bookbinder is?
+wayForge|king|Does the smith work anywhere near here?
+wayAisle|king|Where's the Dutch church from here?
+wayBell|king|How do I get to Christ Church?
+wayApple|king|I'm looking for an orchard. Fellow there by the name of Elias.
+wayHerb|king|Can you show me the way to the apothecary?
+wayScales|king|Where do I go if I want to buy something at market?
+wayClay|king|Is there a potter in town?
+wayStitch|king|I'm looking for a woman who's good with a needle. Someone said Grace?
+waySheep|king|Do you know where Eliza keeps her sheep?
+wayGrist|king|Which way's the mill?
+wayBrother|king|Where do they mend the nets?
+wayCargo|king|Where do they load the flour?
+wayWash|king|Mrs. Hyde. Do you know where I can find her?
+waySail|king|Is there a place around here where they make sails?
+wayBoard|king|Someone said I could get a game over at the Cross Keys. Which way is that?
+wayGable|king|Have you seen a barn, just the frame standing?
+waySkittles|king|Where do they play at ninepins?
+wayPitch|king|Do you know Martin? He'll be sitting out on his step.
+wayThanks|king|I see it. Thank you.
+wayKind|king|Well, I'm glad I asked you.
+wayThank|king|I can find it from here. Thank you.
+wayRight|king|Right. I'll try it.
+waySure|king|All right. Lead the way.
+roadbuyerRiver|buyer|Toward the water. I'd keep to the shade if I were you.
+roadbuyerFields|buyer|Head away from the river a bit. Look at me, I'm facing that way now.
+roadbuyerWest|buyer|Up the river, dear. Same way you'd go to the Landing.
+roadbuyerEast|buyer|It's downriver from us. Here, let me get out of your way.
+roadbuyerNear|buyer|You're practically standing on it. Take a look just there.
+roadbuyerCome|buyer|Walk along with me a minute. I can show you.
+roadbuyerStay|buyer|Are you coming? I can't stop here long.
+roadriderRiver|rider|See where the ground falls away? Down to the river, there.
+roadriderFields|rider|Up from the water. Never seemed so far on a horse.
+roadriderWest|rider|Upriver. Toward the Landing.
+roadriderEast|rider|Keep going downriver. Yes, quite a ways.
+roadriderNear|rider|See there? That's all you've got to go.
+roadriderCome|rider|I'll take you a little way. Come on.
+roadriderStay|rider|Have I lost you already?
+roadneedleRiver|needle|Down toward the water. Follow your nose.
+roadneedleFields|needle|You're going up away from the river.
+roadneedleWest|needle|Upstream, same way you'd go to the Landing.
+roadneedleEast|needle|Downriver. Keep an eye out for wagons behind you.
+roadneedleNear|needle|Just there. Much closer than it looks on that paper.
+roadneedleCome|needle|If you've got a minute I'll show you the way around.
+roadneedleStay|needle|Oh, I thought you were right behind me.
+roadyeomanRiver|yeoman|Toward the ferry side. Down to the water.
+roadyeomanFields|yeoman|Up toward the fields. You'll be going away from the water.
+roadyeomanWest|yeoman|Go that way, up the river. Leave me room to come back.
+roadyeomanEast|yeoman|Oh, you're going down the river a piece.
+roadyeomanNear|yeoman|Look right there. You can almost reach it.
+roadyeomanCome|yeoman|Tell you what. Walk a little way with me.
+roadyeomanStay|yeoman|I can wait. I thought you were in a hurry.
+roadgroomRiver|groom|Make for the river. You'll see what I mean.
+roadgroomFields|groom|Away from the river. The other side of the houses.
+roadgroomWest|groom|Upriver. As if you were going to the Landing.
+roadgroomEast|groom|Downriver. About the way I'm looking.
+roadgroomNear|groom|There. Don't blink or you'll miss it.
+roadgroomCome|groom|Come on. I'll get you started.
+roadgroomStay|groom|Wait, do you want me to go a bit slower?
+roadteamsterRiver|teamster|Water's that way. Head on down to it.
+roadteamsterFields|teamster|Away from the water. Up the grade.
+roadteamsterWest|teamster|If you were to follow the river upstream, that'd be your direction.
+roadteamsterEast|teamster|Downriver. Keep your ears open for the carts.
+roadteamsterNear|teamster|See it there? Leave me a little room here.
+roadteamsterCome|teamster|I'll show you the turn. Mind where you're putting your feet.
+roadteamsterStay|teamster|Keep up, friend.
+roaddealerRiver|dealer|Down toward the river. I can smell it from here.
+roaddealerFields|dealer|Up from the water. It's a little easier coming back.
+roaddealerWest|dealer|That'll be upriver. In the direction of the Landing.
+roaddealerEast|dealer|Downriver from here. I'd ask again on the way.
+roaddealerNear|dealer|Why, it's right here. Look where I'm looking.
+roaddealerCome|dealer|I'm going part of the way. Come with me.
+roaddealerStay|dealer|Did I lose you?
+roadclerkRiver|clerk|Go toward the river and put that paper away.
+roadclerkFields|clerk|Go up away from the river. Have another look when you get closer.
+roadclerkWest|clerk|Up the river. About where I'm looking.
+roadclerkEast|clerk|You'll be going downriver from here.
+roadclerkNear|clerk|Very near. Right there, in fact.
+roadclerkCome|clerk|Walk with me. I'll show you where to go.
+roadclerkStay|clerk|Is this as far as you're coming?
+roadapprenticeRiver|apprentice|Down toward the water. I hope you're wearing good shoes.
+roadapprenticeFields|apprentice|Up from the water a little way.
+roadapprenticeWest|apprentice|Upstream. That's the way to the Landing, too.
+roadapprenticeEast|apprentice|That way, down the river.
+roadapprenticeNear|apprentice|Well, there. Do you see it?
+roadapprenticeCome|apprentice|It's easier to show you. Come on.
+roadapprenticeStay|apprentice|Where did you go?
+roadcartRiver|cart|Toward the river. Easiest way down's on foot.
+roadcartFields|cart|You want to work your way up from the water.
+roadcartWest|cart|Up the river that way. That's how you get to the Landing.
+roadcartEast|cart|Keep going that way, downstream.
+roadcartNear|cart|Right there. You see it now?
+roadcartCome|cart|Come a little way with me. I know a way through.
+roadcartStay|cart|You're welcome to catch up.
+roadfennRiver|fenn|Down toward the river from here.
+roadfennFields|fenn|You're going up away from the water.
+roadfennWest|fenn|Up the river, towards the Landing.
+roadfennEast|fenn|Go downriver. Head that way.
+roadfennNear|fenn|Just there. Close enough to throw a stone.
+roadhalRiver|hal|Walk down to the river. You're on your way.
+roadhalFields|hal|Up from the river. Get up on the higher ground.
+roadhalWest|hal|Work your way upriver.
+roadhalEast|hal|Down the river, this way.
+roadhalNear|hal|There. Can you see past this thing?
+roadgilesRiver|giles|Head for the water.
+roadgilesFields|giles|Go on up from the water. Like I'm facing.
+roadgilesWest|giles|Up the river. You know the way to the Landing?
+roadgilesEast|giles|Downstream from here. Off that way.
+roadgilesNear|giles|You're close. There, see?
+roadperryRiver|perry|Down by the water. Take a look that way.
+roadperryFields|perry|Put your back to the river. Go on from there.
+roadperryWest|perry|You want to go up the river. Mind the wheels.
+roadperryEast|perry|Downstream. Give me a step, will you?
+roadperryNear|perry|You're there. Look.
+roadhannahRiver|hannah|I'd turn toward the water.
+roadhannahFields|hannah|Take a walk up away from the water.
+roadhannahWest|hannah|Upstream. Over toward the Landing.
+roadhannahEast|hannah|Oh, that's downriver. Try that way.
+roadhannahNear|hannah|There it is. You've come far enough.
+roadbethRiver|beth|That way, toward the water.
+roadbethFields|beth|Away from the river, up a little bit.
+roadbethWest|beth|Upstream, on the Landing side.
+roadbethEast|beth|That way. Downriver from us.
+roadbethNear|beth|Look right there. A little closer.
+roadpriceRiver|price|If I were going, I'd head for the river.
+roadpriceFields|price|Uphill from the water. That's the way.
+roadpriceWest|price|Follow the river upstream. That way.
+roadpriceEast|price|Farther down the river from here.
+roadpriceNear|price|It caught me out the first time, too. Right there.
+roadabbyRiver|abby|Go on down toward the river.
+roadabbyFields|abby|Look up away from the water. There.
+roadabbyWest|abby|Upstream, like you're headed to the Landing.
+roadabbyEast|abby|Downstream from us. Look that way.
+roadabbyNear|abby|Oh, it's right here. Look.

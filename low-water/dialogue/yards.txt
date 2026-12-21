@@ -1,0 +1,57 @@
+# The joiner's yard, gate, orchard, and conversations are dramatized.
+shedMove|king|Somebody's left a case right in front of the gate.
+shedPast|king|A rope on every weight. That red tally must be for the gate.
+shedKnow|king|He said ten at the gaol. Let me see if he was right.
+shedOver|king|Too much. I'll have to let one go.
+shedDead|king|Not enough. The pointer's still short.
+shedTwist|king|That's level. If I pull that handle here, I can ease it up.
+shedPeg|king|Let go when the hook reaches the tar on that post.
+shedDrop|king|I let go too soon.
+shedBlow|king|They must have heard that in New York.
+shedWait|king|Wait. Someone's coming.
+shedStuck|king|Let it run any farther, it'll bring the whole place down on me.
+shedFirst|king|It's caught. I can just get under if I keep low.
+shedFull|king|There. I won't have to touch it in the dark.
+shedLast|king|That's made a wider opening than I need. Keep moving.
+shedAlarm|watch|Who let that down? Have a look inside.
+shedSorry|king|Why couldn't I have done that this afternoon?
+shedThanks|king|I'd like to go back and tell him he was right.
+shedCome|foreman|Leave that shutter up for the morning, King.
+shedVisit|foreman|Hear that from out here? Somebody's going to lose a finger in that gate.
+shedNod|king|I got my hands out in time.
+shedLube|king|That bit of tallow. I could use some on the catch.
+shedRub|king|It'll slide easily now.
+patchCall|gardener|You with the shirt. Mind you don't catch yourself on those nails.
+patchAsk|king|Are you going to do something about them?
+patchHelp|gardener|You're the carpenter. Here's a hammer. Would you drive them in?
+patchBox|gardener|There. I put it on the box. Don't leave it in the grass.
+patchWhy|king|Somebody's been getting in?
+patchCost|gardener|What do you think? I lost half a day's pay over a basket of apples.
+patchBread|king|They made you pay for them?
+patchHeads|gardener|They counted what I'd picked in the morning. I don't suppose it made a difference who ate them.
+patchSteps|king|I can hear him walking along the fence. I'll have to wait till he goes by.
+patchWalk|gardener|I'd better count them again.
+patchLook|gardener|Is that one bent? Let me have a look.
+patchStop|gardener|Hold on. Are you pulling them out?
+patchPretend|king|The wood's split. One more blow, the whole thing comes off.
+patchNear|gardener|Hold the board still. There, try it again.
+patchListen|king|He wouldn't have to turn around if I stopped pulling when he stopped walking.
+patchHush|gardener|Try it now. Go on, I won't watch.
+patchAgain|gardener|It's a small thing, King. Put the hammer back when you're through.
+patchLeave|king|Quietly. One more like that.
+patchHold|king|I'll leave the board where it was. I can lift it from this side.
+patchNight|king|Easy. The board lifts out.
+patchCold|king|I should have pulled those nails before dark.
+patchTree|gardener|You were over at the press, weren't you? Did she tell you how many trees they lost?
+patchSay|king|All seventy. How did you hear about that?
+patchSame|gardener|He counted them out to me once. Spring of the year. Told me which ones would take.
+patchHome|gardener|I'll be round the other side. Whatever it is you're doing, do it now.
+patchThere|gardener|There's your hammer. Mind the handle. It was my father's.
+patchGive|gardener|You brought it back.
+patchLoan|king|I wouldn't lose it for the world.
+patchFather|king|My father's was about that size.
+patchUse|gardener|Was he a carpenter too?
+patchTimber|king|He was a mill cutter. You could whisper a curse clear across the yard, he'd hear you.
+patchDown|king|The top's still nailed on. I'll have to get down to crawl under.
+patchHear|gardener|You're doing that a little at a time, I see.
+patchGo|king|If I lift it now he'll see the gap. Best wait for dark.

@@ -1,0 +1,75 @@
+# A composite arrival between the meal and the after-work walks, 1798, p.109.
+# No clerk, list, course, test of status, exact landing or witness is recorded.
+# Use the steering sweep to bring the open boat in. An observer can save a
+# shouted instruction by learning to watch the angle of the casks.
+upBite|cox|King. Feel any better?
+upBite2|king|I could do with about ten more of those.
+upBite3|cox|That's a good sign. Here, take this oar for a minute. My hand's gone to sleep.
+upBite4|king|Where are we going in?
+upSweep|cox|See the sloop ahead? Take us around to the right of her. That water on the left's very thin.
+upStroke|bow|Give way together!
+upIdle|cox|You need us to pull, say the word.
+upBack|bow|Back water!
+upSparse|mate|Boston. That stone there. I can see the top of it.
+upScrape|bow|We're on the bar! All together, boys. Push.
+upRound|cox|You're coming in too close. Look out for her anchor line.
+upSide|bow|Mind that boat!
+upOops|cox|No harm done. Go a little wider when you come round her.
+upNice|bow|Look at that. Didn't touch a thing.
+upRun|cox|Give her some room. You'll run us up on the bank.
+upFar|mate|I suppose you know the town's on the other side?
+upSpin|cox|Steady. Bring her head back upriver.
+upOuter|cox|It's a long way round, but you've got water enough here.
+upReed|bow|There's a bit of a pull here, off the point.
+upTest|mate|They let you steer?
+upAsked|king|He asked me to.
+upKeep|mate|Well, keep going. I like it out here.
+upBoat|bow|Scow coming out on the left!
+upCross|cox|She's heavy. Let her go. We can come in behind her.
+upCatch|bow|Hold water! Hold!
+upClear|cox|She's clear. Bring her in now.
+upRed|cox|Look for that red cloth ahead. That's our wharf, on the left.
+upSlow|cox|Easy now. Tell them to back water if we're coming in too fast.
+upTurn|bow|Bring her head in. A little to the left.
+upCloth|register|Here! Here, at the end!
+upHold|cox|That's close enough. Catch that post with your hook.
+upCatch2|bow|We'll have another go at it. Keep her closer to the wharf this time.
+upBump|bow|All right, keep your fingers out of there.
+upStep|cox|I'll take the oar. Go on up. Stretch your legs.
+upWait|register|Two men? I only see one.
+upBoth|cox|The other one's right beside you. In the red scarf.
+upLeg|register|You. Come over here a minute, would you?
+upName|register|How shall I put your name down?
+upName2|king|Boston King. New York.
+upName3|register|Who do you belong to in New York?
+upName4|king|I don't belong to anybody.
+upName5|register|You're a free man?
+upName6|king|I am.
+upName7|register|Have you got someone here can say that for you?
+upAsk|king|He knows me.
+upAsk2|register|Oh, let's hear him say it.
+upMate|king|You went to sea with me. Tell the man how I came to be on that boat.
+upMate2|mate|He went out for wages. Same as any of us.
+upMate3|register|I never asked what he earned.
+upMate4|mate|He could have stayed in New York if he'd wanted to. Who was going to stop him?
+upCox|king|Tell him what you asked me, not ten minutes ago.
+upCox2|cox|What, about the oar?
+upCox3|king|Would you have given me the boat if I wasn't free?
+upCox4|cox|King. I was right there with you.
+upInk|register|You got anybody in town?
+upAlone|king|I don't know a soul in Brunswick.
+upInk2|register|All right. Mind your hand, that's wet.
+upInk3|king|Read it back to me.
+upInk4|register|Boston King. Taken at sea.
+upInk5|king|And the part where I told you I was free?
+upInk6|register|I heard you.
+upInk7|king|Write it down.
+upCup|cox|Have another drink. It's good water.
+upFirst|king|Hold on to that cup for me.
+upWalk|register|Come back here. I haven't finished with you.
+upPaper|older|He'd taken such care to get my name right.
+upCupLater|king|The fellow that took us gave me water out of a cup about this size.
+upInkLater|king|If it's not set down, it's as if you never said it. I know a bit about that.
+upRigLater|king|Do you remember a man in a red scarf coming ashore with us?
+upRigLater2|sail|I remember the scarf. He had that round his hand when they took the sail down.
+upRigLater3|king|He spoke up for me. I never got to thank him.

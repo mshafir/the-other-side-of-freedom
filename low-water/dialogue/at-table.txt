@@ -1,0 +1,24 @@
+# The plan is a visual aid from the game. These are dramatized memories at home.
+tableFold|violet|What’s that sticking out of your shirt?
+tableWet|king|I thought I’d kept it dry.
+tableLay|friend|Lay it out here. There’s still some light.
+tableShow|violet|Is that Brunswick? Show me what you remember.
+tableWood|king|See that barn? Bess had me climb up in the loft to look down at the road.
+tableWhose|violet|What were you looking for?
+tableJoseph|king|She was showing me where she last saw Joseph. Her father held him in slavery.
+tableOrchard|king|A woman out here asked me to tell you what the army did.
+tableWife|king|I asked who I should tell in New York. She said, “Then tell your wife.”
+tableFarm|king|A whole farm in ashes. Even the young apple trees. Seventy of them.
+tableNet|king|I helped a woman here look for her brother. We found an ad for a sale.
+tableFound|friend|Was he in it?
+tableOther|king|They didn’t give any names. He came home to her, though. I was there.
+tableWharf|friend|There’s a lot of writing over by that wharf.
+tableThree|king|Prince Forsberg, Jack Williams, Enos Patterson. They said they sailed on the Congress.
+tableJail|king|The jailer in Trenton put it in the paper. If no one came for them, he’d sell them.
+tableRest|violet|Leave it out. I can look in the morning.
+tableFinger|friend|You made a mark here. What happened?
+tableKeep|violet|There’s more. Take your time.
+tableTear|king|You mind if I take a little of that bread?
+tableMine|violet|I cut it for you.
+tableAgain|king|Nine days we were out there. I’d have taken the crumbs.
+tableShare|violet|I’ve got more. Eat.

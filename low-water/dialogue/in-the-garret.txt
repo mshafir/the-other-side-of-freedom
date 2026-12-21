@@ -1,0 +1,49 @@
+# A crank and a loose tread. Hunter, Journal, pp. 26 and 27.
+# We gave the memory of two words he reports to a fictional woman.
+# The bed quilt and the stolen clock in this house are our additions.
+garretFit|king|This one's for a clock.
+garretWound|phoebe|Our hall clock. Eight days on a winding, before the soldiers took it.
+garretFell|phoebe|Three of them came for it. One looked up the stairs at me and said, nice little lob.
+garretPardon|king|What did he say?
+garretCalled|phoebe|A lob. Something you can walk off with, if nobody tries to stop you.
+garretBoth|king|What if somebody does?
+garretGrab|phoebe|Then it's a grab.
+garretLinen|phoebe|They got my bed quilt to wrap it up in.
+garretHeld|phoebe|The quilt was a grab. I held on to my end halfway down the stairs.
+garretTurn|phoebe|Still turns, doesn't it?
+garretEar|king|Would you hear the clock up here?
+garretSteps|phoebe|From the street, even. You could tell whether the door was open.
+garretFree|phoebe|I used to get a chair to stand on. My father would let me wind it on Sundays.
+garretHeavy|king|I imagine they had a time getting it out.
+garretKeep|phoebe|Leave that there, would you? Somebody might want it.
+garretFour|phoebe|Put your hand right there. Feel that little hollow?
+garretSee|phoebe|Do you see where it was, now?
+# A chip of brick with soot and a piece of broken mortar, beside the step.
+garretPiece|king|This bit of brick. Mind if I use it?
+garretWaste|philip|Oh, help yourself. It's all we've got left of their fireplace.
+garretWhich|king|Whose fireplace?
+garretAttic|philip|Two of the officers built a room in the attic. For a little privacy.
+garretSmoke|philip|You should have seen them come down that ladder when they lit the fire.
+garretDraw|king|Didn't draw?
+garretFilth|philip|It drew all right. Somebody got something into the mortar. Smelled like the inside of a privy.
+garretCertain|king|Somebody?
+garretGuess|philip|They asked me that, too.
+garretBlock|philip|Here, put this under the hammer.
+garretNice|king|That's it. Came up clean.
+garretSet|king|If I drive it any farther I'll split the wood.
+garretTap|philip|I always wondered why the other end came up.
+garretMove|king|Have you got a hammer?
+garretYou|philip|It's right there. You're practically standing on it.
+garretPry|philip|I can get the claw under it. I just can't get it out.
+garretRight|king|There, the head's bent over.
+garretEnd|king|Could I try the other end?
+garretOak|philip|What about one of those?
+garretGrain|king|That one's pine. See how it gives?
+garretWide|king|That's too thick. It'll rock the other way.
+garretSide|philip|How far does it go in?
+garretLast|philip|I ought to know by now to leave a job like that alone.
+garretTrade|king|I had four years to learn it.
+garretWork|philip|Four years. Who taught you?
+garretHands|king|A man down in Carolina. We built a house for Mr. Waters.
+garretHouse|philip|I knew I had the right man.
+

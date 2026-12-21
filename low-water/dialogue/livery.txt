@@ -1,0 +1,28 @@
+# An optional ride in the town, a fictional extension of the after-work walks.
+mountOne|groom|Well now. She likes you. Will you walk her out for me? She's been shut up in here all day.
+mountTwo|groom|I'll have her out by the road. Put your foot in the iron. Keep her in town, mind. She's due back before dark.
+mountCall|groom|A whistle, like that. She'll hear you halfway down the road.
+mountNow|king|Come on, then. Let's see what you can do.
+mountWhoa|king|Whoa there. Steady.
+mountThere|king|That's it. Easy, easy.
+mountHere|king|There you are.
+mountHoof|groom|Get those feet out of the mud or you'll be cleaning her down yourself!
+mountMarket|fruit|Walk her past my stall, will you? She had two apples off me yesterday.
+mountGood|fruit|Thank you, Boston. Here. Have an apple for her.
+mountGate|gaoler|Keep that horse away from the men, King.
+mountBread|bread|Oh, look at you! Wait till I tell Daniel.
+mountDown|hand|Leave her up on the road. I won't have her coming down here on the boards.
+mountPoultry|bread|Mind the hens! They're coming round behind you!
+mountFast|teamster|Hey! Where's the fire?
+mountSheep|wool|Don't let her in with the sheep. Took me till dark to find them last time.
+mountSlow|buyer|He's got her walking like a lady.
+mountStone|groom|You take the turn on loose stones, she'll put her foot wrong.
+mountHang|king|Wait for me. I'll be right back.
+mountNo|king|I'm not taking her down there.
+mountEast|inn|Ah, that's Daniel's mare. He'll be along soon, then?
+mountWest|miller|Been a while since she came up here. Tell Daniel he owes me for the last load.
+mountIntro|groom|Hold up a minute. Don't come straight at her. There's oats in the bowl there, on your left.
+mountLow|groom|She'll take them if you come down a bit. Let her smell your hand.
+mountFed|fruit|Don't come round here expecting one every time.
+mountCrunch|king|There's a good girl. Take it easy on my fingers.
+

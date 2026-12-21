@@ -1,0 +1,58 @@
+# The situation, sequence and motives follow pp.109–10. The sail repair and
+# the individual sailors, dialogue and movements of the boats are invented.
+pBiscuit|mate|King. Tell me there’s a piece left.
+pReply|king|You asked me that an hour ago.
+pCup|mate|Look under the cloth, will you? In the bread box. Maybe there’s something in the corners.
+pDust|king|You want the box? I can get you the box.
+pLook|mate|Nothing?
+pDust2|king|I found a mouse dropping. How do you think he’s managing?
+pRip|mate|Oh, no. There goes the sail. Boston! Hand me the rope by the mast.
+pGive|king|Bring it down. I’ve got some cloth.
+pFlour|mate|That’s the sack we kept the flour in.
+pFlour2|king|We won’t be needing it.
+pCloth|king|If you can keep her facing the wind, I can tie this on.
+pPull|mate|When you hear it flap, pull hard. Let go when it fills up, or it’ll have your hands off.
+pMiss|mate|Wait for her to shake. Wait. Now pull.
+pNone|mate|Let go of it!
+pStrain|king|Hold her there. Just two more.
+pFast|mate|One more. Work your way back to me.
+pKeep|mate|There she goes. You kept us out here for another night.
+pWages|mate|A man who can work with his hands, what’s he doing in a boat like this?
+pWages2|king|In New York I’ve got a trade and no tools. The last man I worked for still owes me four months’ pay.
+pWages3|mate|And what have they promised you for this?
+pWages4|king|One good week. Enough to take some money back to Violet.
+pWages5|mate|You’ll have to tell her we kept you an extra day.
+pWages6|king|I’ll tell her you ate her share.
+pWatch|mate|Take the glass up by the bow, will you? Wake me if you see a sail.
+pGlass|king|Just after eight. I’ll give you an hour.
+pFive|older|When we put out from New York, we’d taken food for five days. That was our eighth.
+pWake|mate|Boston. I heard oars.
+pFine|king|I can see a sail off to the left. Can’t quite make it out.
+pWrong|king|It’s going away from us. She can’t see us.
+pDrift|king|A spar. All by itself.
+pEye|mate|Listen for the blades hitting the water. Try the glass again, off to our right.
+pMen|king|A boat. Men at the oars. I can count them.
+pStop|mate|Don’t wave to them.
+pFlag|king|They’ve seen us already.
+pTaken|mate|That’s an American whaleboat.
+pHail|cox|You on the pilot boat! Take down that sail. Keep your hands up where I can see them.
+pEasy|mate|Slowly. Take hold of the line by the mast.
+pHold|cox|We’re coming alongside. Throw us a line.
+pHelp|mate|The coil on your left. Get it over to him when he’s close enough.
+pAgain|cox|Too short. Try again.
+pNear|cox|Over here!
+pTrust|cox|I’ve got it. Come over, one man at a time.
+pWait|king|I’ll go first.
+pFoot|mate|What’s wrong with you? You look happy.
+pOver|cox|Give me your hand. Watch your foot there.
+pHungry|king|Can you spare us a piece of bread? And some water?
+pKind|cox|When did you eat last?
+pDays|king|What day is it?
+pEat|cox|Sit down, then. Here, help yourself. Just a little at first.
+pShare|king|Give the other man some too. Please.
+pName|cox|All right. I will. What’s your name?
+pAnswer|king|Boston. Boston King. Where are you taking us?
+pBruns|cox|Brunswick.
+pRelief|older|It was the ninth day when the Americans took us. I was so hungry I was glad to see them.
+pViolet|older|I kept thinking, nobody in New York knows where I am. How will my wife ever find me?
+pPromise|older|I’d begged God to save me before. This time I promised him all the days of my life.

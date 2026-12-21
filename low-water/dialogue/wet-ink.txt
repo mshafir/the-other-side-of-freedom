@@ -1,0 +1,13 @@
+# King does not describe the register scene. The notice is from November 1781.
+# Boston's reply depends on what the player did when the clerk read back his entry.
+inkThree|clerk|Prince Forsberg. Jack Williams. Enos Patterson.
+inkPoint|king|At the wharf, I put my finger on the page. Right there, beside my name.
+inkRoom|clerk|What for?
+inkOne|king|There was plenty of room for the word “free.”
+inkSpoke|king|I made the man at the wharf look me in the eye when I told him I was free.
+inkPut|clerk|Did he put it in his book?
+inkSea|king|He put “taken at sea.”
+inkLeave|king|That man at the wharf left out the part where I told him I was free.
+inkTry|clerk|Did you ask him to put it in?
+inkLet|king|I was halfway down the wharf before I could open my mouth.
+inkAsk|king|Who's likely to know that ship?

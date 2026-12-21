@@ -1,0 +1,21 @@
+# On the clothes grass and by the apothecary. Ordinary, invented interruptions.
+sagHook|herb|Can you lift the whole stick? There are two hooks up under the porch.
+sagRight|herb|Round the post. That's it.
+sagOut|herb|Mind the one on your right. Comes out a lot easier than it goes in.
+sagDone|herb|Thank you. Now he'll have to shut his window.
+sagWho|king|Who will?
+sagSon|herb|My brother. Loves a good garden. Sneezes like a cannon.
+sagLie|herb|Leave them there for now. They'll have to come in at the first drop.
+sagTake|herb|A few more minutes and we'll get some sun again.
+lawnFar|laundry|Bring me that far corner, will you?
+lawnMud|laundry|Oh, no. Fold it over the other way. Keep the clean side clean.
+lawnGo|laundry|Grab the other end. We'll make it.
+lawnGive|laundry|Here, fold your half over mine.
+lawnFirst|king|Got this one.
+lawnLast|laundry|You did that like you knew it was going to rain.
+lawnNews|king|I was hoping you'd tell me.
+lawnLeaveOut|laundry|No. Those on the line need rinsing anyway.
+lawnNone|king|You want those on the line, too?
+lawnOnly|laundry|Just these. Get them up off the grass.
+lawnUs|king|Think we got them all?
+lawnCatch|laundry|We did. Listen to that.

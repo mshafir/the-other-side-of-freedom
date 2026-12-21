@@ -1,0 +1,14 @@
+# The square of linen.
+sweepTwo|peggy|Your two corners there. Take one in each hand.
+sweepKeep|peggy|Draw them in, or that's all going in my lap.
+sweepLift|peggy|Now lift your end. Slowly.
+sweepWait|king|You've got it?
+sweepReady|peggy|Yes, I've got it. Go on.
+sweepSet|peggy|That's all of it. Thank you.
+sweepLittle|king|All that work, and it fits in your hand.
+sweepMuch|peggy|We should do this every day. You can come tomorrow.
+sweepFew|peggy|If it was up to you, I'd have to get by on air.
+sweepMore|peggy|You'll get better at it. That'll be the last I see of you.
+sweepSame|peggy|I know I'm getting some of his straw too. I'll pick it out at home.
+sweepDrop|peggy|A little higher. Let the last of it run down.
+sweepAfter|peggy|I kept it all for you to see. Here, take the corners.

@@ -1,0 +1,20 @@
+# The split rail
+eweCall|wool|My brother went off with the militia. He took his good boots and left his dog. One of them's smarter than the other.
+eweWho|king|Which one?
+eweBack|wool|Depends on the day. Go around the back. You'll see two pens. Match the ribbons on their necks to the cloth on the gates.
+eweDog|wool|Come up slowly behind them. If you whistle at one, he'll go round and drive her toward you.
+eweTry|wool|Put yourself between the sheep and the gate, then call the dog. Step aside when she comes.
+ewePen|wool|That's one. Take your time with the rest.
+eweClose|wool|They're in. Slip both bars down before they change their minds.
+eweMiss|wool|Wait a minute. One, two, three. One, two. Where's the little one?
+eweOld|wool|My uncle's place! Just up the road to the west. She keeps going back to the old farm.
+eweHear|king|There. Somewhere behind that house.
+eweCall2|king|Easy. Let's have a look at that foot.
+eweLoose|king|Caught in the brush. There you go.
+eweOut|wool|Look at her. All by herself, she'd walk miles for company.
+eweGift|wool|Here, rub his ears. If you ever meet a dog like him on the road, slow right down. Give him the back of your hand.
+eweLater|wool|I heard from my brother. He wants to know how his dog's getting on.
+eweDog2|king|I know that whistle.
+eweWrong|wool|She won't take to the wrong pen. See the cloth over that other gate?
+eweDone|wool|I can hear her from here. It's a good thing for her she's loud.
+eweStuck|king|She's caught fast. I'll need to get the branches away from her.

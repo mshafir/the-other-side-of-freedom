@@ -1,0 +1,36 @@
+wdOld|giles|How far can you reach?
+wdMore|king|From where?
+wdMore2|giles|From here to the bottom of that well.
+wdLook|giles|See that little hook on the stones? I used that to get a hat out once.
+wdTurn|king|Give it another turn. It's coming.
+wdEasy|king|There. Hold it there.
+wdStart|king|I can see a handle. Caught on something, just under the water.
+wdMiss|king|Slipped right past it.
+wdMiss2|king|Can't see a thing with the water moving like that.
+wdHold|king|Got it. Easy, now.
+wdSun|king|Somebody painted a sun on it.
+wdFound|giles|Oh, thank God. Has Hannah seen it?
+wdSeen|king|She lost one too?
+wdTruth|giles|No. I lost one of hers.
+wdBack|giles|She's in green. You can usually hear her.
+wdPoint|hannah|Oh! Where'd you find that?
+wdPlace|king|About a foot down your well.
+wdMine|hannah|Let me see the sun.
+wdSame|king|How do you tell them apart?
+wdPaint|hannah|Count the points. That one's got fifteen.
+wdThumb|king|I make it sixteen.
+wdLittle|hannah|Turn it round.
+wdFifteen|king|Oh. Fifteen.
+wdLast|hannah|I told my boy to make them both the same. He said I could paint the last one myself.
+wdDid|king|You never did.
+wdNo|hannah|I like being able to tell which side he got tired on.
+wdLastG|giles|Did she want to know how it got down there?
+wdLastK|king|She didn't ask.
+wdLastG2|giles|Do me a favor. Keep it to yourself.
+wdGrin|hannah|You can tell Giles I know.
+wdCarry|perry|That one's Hannah's. She could use it.
+wdHelp|hannah|If you see a bucket with a sun on it, bring it here, will you? I'm short one.
+wdReady|king|A little more rope. Have to get under the handle.
+wdOver|king|Little too far. Pull it back.
+wdEarly|king|Still water. That's better.
+wdDry|king|That's sand in the bottom. Leave that be.

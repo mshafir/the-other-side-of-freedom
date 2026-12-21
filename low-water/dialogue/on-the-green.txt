@@ -1,0 +1,33 @@
+# Reconstructions on the grass and at the benches in front. None of these
+# exchanges are attested in the memoir or identify historical residents.
+lawnBoot|laundry|Oh, look at that. You've left me a lovely picture of your shoe.
+lawnSorry|king|I didn't see it. I'm sorry.
+lawnHoof|laundry|Will you get that horse off my clean linen!
+lawnToo|king|Now she's done the other one.
+lawnMore|laundry|You might as well walk straight through the house.
+lawnDamp|laundry|Here. Wet end first. Work it in a circle.
+lawnHeel|laundry|Still a bit of heel there.
+lawnBetter|laundry|That's better. Give it here. I'll put it through again.
+lawnMore2|king|I didn't think I'd made so many.
+lawnLeave|laundry|Go on. I'll finish it.
+lawnSky|laundry|One dark cloud and I've got to bring it all back in.
+lawnPeg|king|Yellow on one end. What have you tied on the other?
+lawnLoop|laundry|Nothing. If both ends are marked you've got it folded wrong.
+lawnShow|laundry|See that loop? Pull the one below, and the cloth comes down.
+lawnPeek|king|Can you see through it?
+lawnNo|laundry|I can't see you. Can you see me?
+lawnShirt|king|I can see the light through the linen. That's all.
+leafLine|herb|It's the heads I want. They left me half the field here.
+leafBlue|herb|I wash the bowls. The wind blows dust right back in.
+leafSmell|king|I could smell it all the way down the street.
+leafPick|herb|Rub it between your fingers. You'll smell it all the way home.
+sleeveOne|needle|You know that patch is worth more than the shirt?
+sleeveWhy|king|The little bit there?
+sleeveLinen|needle|It's the only part that hasn't been worn right through.
+sleeveSnip|needle|Please tell me you haven't cut the paper with those.
+sleeveConfess|king|I was about to.
+sleeveSaved|needle|You've had a very narrow escape.
+ropeTuck|sail|Lift the old canvas. Watch out for my needle.
+ropePalm|king|Somebody's worn a hole right through the leather.
+ropeTrade|sail|That's my thimble. Put your thumb through there.
+ropeDisk|king|I could push a nail through a board with that.

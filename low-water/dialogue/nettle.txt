@@ -1,0 +1,80 @@
+# A damaged fence. A brother and sister with very different balance sheets.
+slGreen|patience|Silas, get your pig out of my garden.
+slKnows|silas|She knows how to lift the latch.
+slHow|patience|Then teach her how to shut it.
+slNettle|silas|Nettle! Come on, girl.
+slWorse|patience|He calls her Nettle. Every time she hears her name she runs the other way.
+slWould|silas|Would you give me a hand here?
+slPen|silas|That's her pen. Where the straw is. Can you get that gate open?
+slIn|patience|The gate in the middle. Otherwise she'll go straight through my front yard.
+slSow|king|You might try holding it open for her.
+slHold|silas|I tried that. She won't come through while I'm standing there.
+slDrive|silas|Give her some room. Come up from behind, she'll go the other way.
+slTop|patience|If you're going in there, shut the gate behind you. She'll be halfway to the river.
+slBoth|patience|Two gates open. Take a wild guess which way she'll go.
+slEnd|king|What do you feed her?
+slScraps|silas|Kitchen scraps. There's a pail on the fence by the trough.
+slRattle|silas|She can hear that pail a mile off.
+slSnack|patience|If you're going to pour her a dinner, get the gate open first.
+slNear|silas|Step away a little. Let her smell it.
+slListen|patience|Well, she's heard that.
+slAgain|silas|Try the pail again. Give it a good shake.
+slLift|silas|You're right in her road.
+slBark|patience|Stop shouting at her!
+slSorry|silas|I'm not shouting at her!
+slBack|silas|That's it. Easy.
+slGo|patience|Come on, Nettle. Just a little further.
+slRiot|silas|There goes my pig!
+slRoad|patience|Now where's she gone?
+slLoose|silas|Wait a minute. She'll turn when she gets to the house. She always does.
+slMind|patience|I told you to shut that gate.
+slPass|silas|She's coming back. Stand clear.
+slMiss|silas|Too soon. You nearly had her.
+slMine|patience|My cabbages!
+slTeeth|silas|Get her out while there's something left.
+slRoot|patience|A whole row. She'll have a whole row in a minute.
+slGate|silas|Quick! Shut that gate before she comes back through.
+slTrick|patience|See her nose? That's how she does it.
+slSoon|silas|I told you. She can lift it.
+slDrop|silas|There. Now I'll tie it down.
+slOut|patience|Would you look at that. Two minutes ago we couldn't get her in.
+slChew|silas|Listen to her. You'd think she hadn't had anything to eat in a week.
+slFed|patience|She has, Silas. I can show you where.
+slSmall|patience|I was going to give you a cabbage. Have you had a look at them?
+slBig|patience|You saved me a pot of soup there. Thank you.
+slLucky|silas|Got her home with a pail. I wish I'd thought of that.
+slFeet|silas|You did that on foot? It took three of us to get her here.
+slBelow|silas|No, leave that one. I'll go through the other gate.
+slCount|king|Are you going to make him pay for what she ate?
+slSon|patience|I'm thinking about it. He's my brother. I know what he owes.
+slMe|silas|How about we take it off what you owe me for those rails?
+slRent|patience|They were my rails.
+slNew|silas|These? I had to split every one of these.
+slLost|patience|The army took the old ones. Pulled them out right in front of us.
+slWhich|king|Which army?
+slAsh|patience|Our own men. I could see the ends of my rails sticking out of their fire.
+slGuard|patience|I went up to ask for the rest of my fence back. My cousin was standing guard.
+slRed|silas|She was ready to run right into that camp.
+slFire|patience|I was bringing him supper.
+slLetter|silas|She gave him his supper. He gave her his word he'd pay for the wood.
+slBill|patience|So far I've had his word.
+slDay|patience|No more trouble from Nettle. It's been very quiet.
+slPails|silas|I put the pail down yesterday, and she came right up. I owe you for that.
+slLash|silas|Had a piece of line off a boat. She's got nothing to get her nose under now.
+slAsk|king|Are you going to eat her?
+slKeep|silas|I was going to sell her.
+slShirts|silas|I've got three sons and not a winter coat between them.
+slTrade|patience|He'll keep her, and I'll be taking up the hem on his old coat again.
+slLate|patience|You should be getting back. Watch out for that man on the ferry road.
+slRain|patience|You ought to see her rolling in the mud when it rains.
+slRide|silas|Hold up there! That horse makes her nervous.
+slJump|patience|Easy. She's scared of the horse.
+slHorse|king|I'd better get down.
+slThanks|patience|Oh, good. It's you. Would you pull the gate to?
+slGood|silas|Thank you. I keep forgetting about that gate.
+slBreak|patience|You can stop feeding her now.
+slSee|king|I think she likes it in there.
+slName|silas|Hear her? That's what she does just before she lifts it.
+slRun|patience|If you run at her like that, she runs too.
+slNose|silas|Try coming up real slow. You can get close enough to see her nose working.
+slLow|king|What have you got there, girl?

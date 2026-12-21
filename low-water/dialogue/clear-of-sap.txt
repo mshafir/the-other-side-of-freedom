@@ -1,0 +1,134 @@
+# Two people at the staves. Bubbles through oak are a real demonstration.
+# Adrian, Davy, the button and all encounters with Boston are invented.
+oaGust|davy|There's one over your head!
+oaTurn|adrian|Davy. You're going to have that man in the road.
+oaGood|king|That a pipe you've got there?
+oaHold|davy|Here. Go on. Have a look.
+oaSolid|king|Well, that's solid wood.
+oaTold|davy|That's what I said.
+oaCut|adrian|Pick up any one you like. I cut a little off the end of each of those.
+oaAir|davy|See if you can get air through it.
+oaCask|king|Are you making a barrel or a whistle?
+oaWho|adrian|You tell me. Pick one up and see if you can get a tune out of it.
+oaMore|davy|The one I had would do it every time.
+oaPlay|davy|Here, come and try it.
+oaStill|adrian|Have you found a stick that holds yet?
+oaLift|davy|Try one of the little pieces. Those, by the bowl.
+oaDab|adrian|Dip that end in the suds.
+oaDab2|davy|Just the tip. That's enough.
+oaKeep|king|I hope you washed your hands.
+oaHard|davy|It's soap!
+oaSlow|adrian|Now blow. Nice and easy.
+oaCap|davy|You've got to let go before it breaks.
+oaBurst|davy|Oh, it's all over your face!
+oaBurst2|king|I think I've got a little in my ear.
+oaBurst3|adrian|You can keep that. No charge.
+oaEarly|adrian|Give it a little more air than that.
+oaLoose|davy|There it goes!
+oaRound|king|Look. You can see the sky in it.
+oaWool|adrian|That's a nice one.
+oaSpit|davy|It came right out the end of it.
+oaLimp|king|I can't get anything through this one.
+oaLimp2|davy|You ought to turn it around.
+oaLimp3|adrian|You're welcome to try the wet end if you like, Davy.
+oaSound|adrian|Did you feel any air come through?
+oaSound2|king|No. I nearly put my eyes out.
+oaJudge|adrian|Keep track of which one that was.
+oaPass|davy|There's still one you haven't tried.
+oaFresh|davy|Dip it again.
+oaTry|adrian|Put it back by the piece it came off. You can try another.
+oaBreath|adrian|Keep your breath. Nothing's getting through that.
+oaJump|davy|You made two!
+oaGig|davy|Ha! Oh, my shirt!
+oaCatch|davy|I got it! I got it.
+oaTouch|davy|You broke it!
+oaReach|davy|Let one fly over here.
+oaBits|adrian|If I could have your attention for a moment.
+oaJob|adrian|I've got an order for a vinegar keg.
+oaJob2|king|And those are the staves.
+oaJob3|adrian|Yes. Which one would you trust?
+oaJob4|davy|Lift it right out of the rack.
+oaClose|adrian|Right there, under the little bit you tried.
+oaBroke|davy|You'll have vinegar running down your leg.
+oaBad|adrian|Look at the holes in the end of it. That's red oak.
+oaBad2|king|I thought it would be red.
+oaBad3|adrian|Never could depend on the color.
+oaSap|adrian|White oak, yes. But that bit's from just under the bark.
+oaSap2|king|All that pale wood on the edge?
+oaSap3|adrian|That's the sapwood. I won't have it in a keg.
+oaBetter|adrian|Won't do. Which one was it you couldn't blow through?
+oaChosen|adrian|That's the one.
+oaInside|adrian|White oak, clear of sap. Now, look close at the end.
+oaInside2|king|Those little holes are full of something.
+oaInside3|adrian|That's what keeps the vinegar off your trousers.
+oaMaking|davy|It's the one I don't want.
+oaRight|king|You'll have plenty of the other kind, I suppose.
+oaRight2|adrian|Don't stand so close to that bowl.
+oaNoise|king|Where did you find a partner like him?
+oaNoise2|adrian|He can put a better edge on a tool than I can. That's how he gets away with it.
+oaJar|king|I'd like to show my wife how you do that.
+oaJar2|davy|Take this one. This is the best one.
+oaPay|king|I've got a good brass button in my pocket.
+oaPay2|adrian|You put that right back in there.
+oaPay3|king|One brass button for a bit of oak.
+oaPay4|adrian|If they catch you trading with me without leave, that's twenty shillings.
+oaPay5|king|I don't need anybody's leave. I'm free.
+oaPay6|adrian|I'm talking about me.
+oaPay7|king|Oh.
+oaLoad|adrian|He trusts me to buy a wagon load of those. Anything I need to run this yard.
+oaLoad2|adrian|Did he give me leave to sell you an inch of it for a button?
+oaLoad3|adrian|No. He didn't.
+oaHalf|davy|The fellow that tells gets half.
+oaHalf2|king|Ten shillings?
+oaHalf3|adrian|Enough to make a man look up from his work.
+oaBack|adrian|Here. Just try it again before you go.
+oaQuiet|king|I think I'd better leave it here with you.
+oaQuiet2|davy|I'll put it somewhere safe.
+oaQuiet3|adrian|Till the next man walks by.
+oaPocket|davy|Glad you came back. I kept it for you.
+oaTrade|adrian|Still got that button?
+oaTrade2|king|Right here, on my coat.
+oaWord|adrian|Did you ever see a man make a mark on the end of one of these?
+oaWord2|king|I thought you did that.
+oaWord3|adrian|That mark means he's willing to pay for it. When you haul it all that way, that's a good thing to see.
+oaLetter|adrian|We had word from New York one February. Three thousand pieces of white oak, send them up straight away.
+oaLetter2|davy|Here we go.
+oaLetter3|adrian|Then the next letter. Could we find him twenty thousand? By the end of the month?
+oaLetter4|king|And he had a nice warm place to sit with his pen.
+oaLetter5|adrian|I never did see his chair. I know where I was.
+oaLetter6|adrian|Out on that road, counting the same pile twice.
+oaStory|king|Did you ever get him the twenty thousand?
+oaStory2|adrian|I was hoping one day somebody'd tell me.
+oaStory3|adrian|A lot of those went on down to the islands.
+oaStory4|king|What came back in them?
+oaStory5|adrian|Sugar. Rum.
+oaStory6|king|I know who cut the cane.
+oaStory7|adrian|I expect you do.
+oaPlane|adrian|That shaving's thin enough to see through.
+oaPlane2|king|Day I learned to do that, they had me do it all over again.
+oaDry|adrian|Making a bucket this time.
+oaDry2|king|You can put the vinegar in it if it holds.
+oaDavy|davy|How far do you think you could get one to go?
+oaOld|davy|If you get one all the way to that post I'll give you my new knife.
+oaOld2|adrian|No, you won't.
+oaWait|davy|Go on then. Watch me.
+oaHigh|davy|There! Right past the post!
+oaHigh2|king|I won't hold you to it.
+oaFail|davy|You've got to wait for the wind to come round.
+oaLend|adrian|When you're finished playing with my soap, do you mind?
+oaLaugh|davy|You did it.
+oaAgain|king|I've never seen a man work so hard to get out of doing it.
+oaPeg|king|I've spent half the day keeping seed out of somebody else's basket.
+oaPeg2|davy|I thought it was supposed to go in.
+oaPeg3|king|That depends on who you ask.
+oaRule|king|There's a man up the way who could make you a short one.
+oaRule2|adrian|Ralph? Did he ever get that tray in?
+oaRule3|king|He did. Ask him how.
+oaTuck|adrian|Do me a favor. Keep the button.
+oaLeave|davy|Will you come back?
+oaStay|davy|You don't have to go yet.
+oaSet|davy|Put that piece down. I'll show you something.
+oaLong|king|There's no taste to it at all.
+oaLong2|adrian|You tell me that when I've had vinegar in it a year.
+oaThere|davy|The post with my cap on it. Down the bench.
+oaOver|davy|Two in a row!

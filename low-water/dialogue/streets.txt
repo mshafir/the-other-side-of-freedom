@@ -1,0 +1,47 @@
+# Neighbours and directions
+outFerry|king|Another evening to myself. I'll try the ferryman. Blue cap, at the foot of the road.
+sashDone|foreman|I tried that window of yours. A child could lift it. You do good work, King.
+sashWait|foreman|Remember that window, if you've got time. You'll find everything you need in the shop.
+gate|gaoler|Hold on there. Come back to the gate and ask first.
+nextVisit|ferry|Come down after work tomorrow. I could use a man who knows his way around a boat.
+atFerry|ferry|Across? You'll need the captain's leave.
+askBoat|king|There he is, in the blue cap.
+rings|hand|Go to the end of the wharf. You'll see the boat on your left.
+jonasEarly|hand|I'm waiting for the tide. There's still a little water under the scow.
+ferryNight|ferry|You see the wet mark near the bottom? That's your moment. She'll be climbing back up again before long.
+crown|king|That woman at the Crooked Crown. She knows every man who wears that coat.
+watchMarket|watch|Keep an eye on that coach. Last time through, they had another man in under the straw.
+watchBridge|watch|One last look down here. I'm about ready for that drink.
+buyerHeat|buyer|You feel that wind off the water? Hester's got all her ovens going and I can still feel it in the street.
+cargo|rider|You know about loading a scow? The men on the big wharf could use you.
+hat|needle|The hat's new. Everything else on him's been turned at least twice. He'd die if he knew I told you.
+tower|yeoman|You'll see the church from the river. You can see the river a fair bit better from the church.
+spent|groom|He's got a cart and six passengers to move with one lame horse. You can imagine the language.
+freight|teamster|That mill's been in the same family since my father was a boy. I'm still waiting on last season's flour.
+sunday|dealer|My husband wants to go to the Landing. I say stay here, where you know who's buying.
+cartRuts|clerk|Where's a man supposed to put his feet? Look at my stockings.
+fire|buyer|The people in that house lost every blanket they owned when the army moved out. All the way down to the baby's.
+skirt|needle|I told them I wouldn't sew another coat till they paid for the last one. They gave me buttons. Can you imagine?
+swamp|cart|Do yourself a favor. Whatever he's paying you to take a cart through that meadow, ask him for twice as much.
+pastureWay|yeoman|Hear that dog? Eliza's up there chasing sheep again.
+riverPrice|dealer|One fellow offers paper. The next offers a piece of silver no bigger than your nail. I took the silver.
+waterLane|cart|The river gets high, we can load a big sloop right here. Give it a few hours and you can sit down underneath one.
+woodLane|groom|Our horses used to know this road. Now they'll shy at a man shutting a window.
+keeperRoad|buyer|You ever stay at the Cross Keys? Give them a false name. You'll hear it again at breakfast.
+greatRoad|rider|If I miss the stage, it's another night here. On my own money this time.
+trunk|needle|A trunk came in off a boat yesterday. Lovely things, all of them wet, and a mouse alive in a shoe.
+rushF|buyer|Are you in that much of a hurry?
+rushM|rider|Easy! Mind my feet!
+dogFriend|king|Well, hello there. Where's your master?
+goOn|foreman|Go on. I'll be here.
+flour|bread|I can put an extra loaf by for the jail. I'll need a hand, though.
+short|fruit|A pound, he says. Does this feel like a pound to you?
+iron|forge|Come here a minute, carpenter. I've got the iron to go on your wheel.
+bite|fish|Have you got two good hands? I could do with one.
+listenBell|bell|If the bells sound odd to you, there's a reason for it.
+bleat|wool|Shut the gate! Oh, never mind. There they go.
+hem|needle|I've spent two days with a needle and someone's picked it all apart.
+quietly|laundry|Quietly, now. Pretend you're looking at the washing.
+list|teamster|Any more on this side and she'll turn right over.
+leaf|herb|That's the last of it. I'll have to go out in the fields myself.
+

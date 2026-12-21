@@ -1,0 +1,34 @@
+# A private game of ninepins. The local rules and characters are invented.
+pinCall|turner|Two of you want a game. I make that a pair.
+pinPair|king|Which two?
+pinWho|turner|You and the fellow hiding his face in that hat. You wouldn't take him for a constable, would you?
+pinPorch|guest|He has my leave. Play it out back, though, I don't want to hear a ball rolling down the hill.
+pinMoney|king|What are we playing for?
+pinMoney2|turner|Absolutely nothing. Wouldn't you know it, he's very particular about the law.
+pinRoll|turner|Fetch the dark ball at the back of the house. Stand where you like. The ground falls away to the right.
+pinStance|turner|Aim at the wood. Hold the ball back. Let go when you're ready. Put a little twist on it if you have to.
+pinScore|turner|You'll get two rolls apiece. Three rounds. Everything on its side counts.
+pinRim|guest|Hit it just off the middle. See how they fall across one another?
+pinSoft|turner|A bit more behind it. There's a dip at the halfway mark.
+pinWild|guest|I said you could use the yard. I didn't say you could knock the house down.
+pinFine|turner|That's how it's done.
+pinShame|guest|I was sure that one had gone over.
+pinNow|guest|Right then. Stand aside.
+pinMine|guest|You may have noticed my leg. It used to go straight down from the knee.
+pinKnee|king|Is that why the ball goes sideways?
+pinKnee2|guest|I can't say I thought of that. I'll be using it next time.
+pinDraw|turner|Well. I make you even.
+pinWon|guest|I shall have to retire from public life.
+pinLost|guest|If you tell anybody what happened here, I'll deny the whole thing.
+pinFinal|turner|You played him fair. He had to work for it.
+pinOffer|guest|My old company's at the end of the street. Tell them what I told you about my leg.
+pinWhich|king|Which part?
+pinGout|guest|Tell them I can stand without the stick. They keep coming to see me in twos and threes. It wears a man out, being a hero.
+pinElse|turner|I've got a trick for you. Fresh pins. Knock over the red one at the far end and leave the white one standing. You can use the boards.
+pinMiss|turner|You'll have to go round him somehow. Watch the way it comes off the side.
+pinNear|guest|That was near enough to take the paint off!
+pinDone|turner|Oh, that was handsome. Will you look at that.
+pinTalk|turner|Want another go? The wood's still out there.
+pinOut|turner|Two throws, then it's his turn.
+pinBack|turner|Finish the game first. Nobody likes to beat a man by default.
+pinRest|guest|There are worse ways to spend an afternoon.

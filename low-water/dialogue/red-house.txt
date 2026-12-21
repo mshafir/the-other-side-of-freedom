@@ -1,0 +1,69 @@
+# The red house. Boston tries the tick with and without the old shutter.
+windKnock|king|Anybody here?
+windCoat|king|Somebody stripped the bottom boards off the whole house.
+windSee|king|I can see the road behind the house.
+windFace|king|Right in the face. All night long.
+windOut|king|There goes the light.
+windBed|king|It's coming in under the window. Right where you put your head.
+windBed2|cilla|I tried sleeping the other way around. You should've seen my feet.
+windRain|king|The wool's wet.
+windRain2|cilla|I'd be glad to get one dry night.
+windFix|king|You've blocked up most of it already.
+windFix2|cilla|Kitchen shelves, a sugar box, some old trousers. It took me a whole summer.
+windFix3|king|Who did this?
+windFix4|cilla|Ask him.
+windFix5|jasper|I was just a boy then.
+windFix6|jasper|I saw a British soldier carrying a door with the number still on it.
+windFix7|cilla|After they left, our neighbors took a few things, too.
+windFix8|jasper|And here we are.
+windLate|king|The fire's still going.
+windHearth|cilla|Mind the pot, I'm letting it simmer.
+windRope|king|Could you move the bed over there?
+windRope2|cilla|You want to sleep with your nose in the fire, be my guest.
+windTin|king|A little warmer by the fire.
+# At the bed, while the work is going on
+windTry|cilla|Give me a hand fitting this, would you? Take the other end.
+windTry2|king|We'll turn it on its side.
+windFit|cilla|Careful of that blanket. My mother gave me that.
+windStart|cilla|Here, roll that corner back.
+windCold|king|Hold on, I've got the blanket caught under it.
+windLeft|cilla|Get the left end in first. There, over by the nail.
+windRight|cilla|Tuck that corner down, by the wall.
+windFree|cilla|I've got my end. You can push yours home.
+windCreep|jasper|It keeps slipping. Want me to come over there?
+windSmash|king|Hold it there. I'll drive one in.
+windTap|king|It'll take two.
+windTap2|cilla|Try it now. Put your head down where I sleep.
+windTie|jasper|Don't nail that side. There's still a good hinge on it.
+windBoth|cilla|So I can open it in the summer?
+windSwing|king|Lift that end. See? It swings out.
+windLatch|cilla|Leave it shut for now. I'll let the breeze in when I feel like it.
+windLow|king|That should keep the wind off you.
+windKeep|king|I think you can have your blanket back, now.
+windHush|cilla|Listen.
+windHush2|king|I hear your supper boiling.
+windHush3|cilla|All day long, that hole used to whistle.
+windBlue|cilla|You left the blue on it.
+windBlue2|king|You don't like it?
+windBlue3|cilla|If I could get hold of that color, I'd do the whole house.
+windClear|cilla|Look at that. Flame's standing straight up.
+windClear2|king|Hadn't thought about how quiet it'd be.
+windWaste|jasper|Look, I got one decent length out of it.
+windWaste2|cilla|Throw it on the fire. I'll try my luck on the other side of town.
+windWaste3|king|I'm sorry about that, Cilla.
+windWaste4|cilla|I told you to leave it.
+windAfter|jasper|That blanket's a good fifteen years old.
+windAfter2|cilla|Older. I had it long before the war.
+windVoice|cilla|You aren't from around here, are you?
+windVoice2|king|New York, lately. My wife's there.
+windVoice3|cilla|Oh. Any idea when you can get back?
+windVoice4|king|No.
+windVoice5|cilla|Well. Have something to eat before you go.
+windUnder|jasper|And what if they come looking for you?
+windUnder2|king|I'm allowed out when the work's done. They know where I sleep.
+windUnder3|jasper|Best leave a little time to walk back.
+windBoot|king|Do those men across the road ever trouble you?
+windBoot2|cilla|Depends which man.
+windBoot3|cilla|If it's the older one, he comes for a hot meal. The other one asks questions.
+windBoot4|king|I'll keep that in mind.
+

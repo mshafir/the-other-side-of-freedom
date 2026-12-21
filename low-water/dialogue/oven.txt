@@ -1,0 +1,24 @@
+# Hester’s two orders
+bakeLine|bread|D'you know what time the jailer comes in? Five minutes after I sell the last loaf. Every time.
+bakeHelp|king|How much for an extra one?
+bakeDeal|bread|You help me get these two orders out and we'll find one for him. In here.
+bakeDough|bread|Take some dough from the bowl, fold it on the board twice, then lay it on a hot stone.
+bakeReady|bread|You want that color right there. See the little loaf by the blue cloth? Tap yours when it's ready.
+bakeNear|bread|The stone by the coals goes quick. You can leave the one on the left a little longer.
+bakeWait|bread|Listen to it. Still wet inside. Give it another moment.
+bakeBad|bread|Well, I can grate that for crumbs.
+bakeGood|bread|That one'll do.
+bakeFew|bread|Who showed you how to do this?
+bakeFew2|king|I know how to eat them.
+bakeRush|bread|The last four have to go out warm, together. Load all the stones. Start on the left.
+bakeCold|bread|That first one's already cold. We're going to have to try that batch again.
+bakeWin|bread|Here. Tear it so he'll think it's stale. He won't be asking money for that.
+bakeJail|bread|There's a slit low down by the first window, left of the stocks. Slip it in when he's gone past.
+bakeBack|bread|Did he get it? Ask for him by the middle bay.
+bakeSee|watch|Keep away from that window! You want to talk to somebody, you go around the front.
+bakeGive|prisoner|He pushed it along the floor on a plate. I thought they'd brought you in too.
+bakeReply|king|You got enough?
+bakeHalf|prisoner|I put a piece by for morning. Listen. The loose gate at the loading shed? The weights ought to make ten.
+bakeHush|prisoner|Don't tell anyone that came from me.
+bakeFound|bread|I did put one by for you. All this trouble, and did you get anything to eat?
+bakeReturn|bread|Break it over the bowl, you'll catch the crumbs.

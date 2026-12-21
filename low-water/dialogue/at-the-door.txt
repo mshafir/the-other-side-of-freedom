@@ -1,0 +1,35 @@
+# Optional encounters at the workroom doors. These people and exchanges
+# are invented. There is no claim that King learned to tie a particular knot.
+coilOffer|sail|Hold it for me, would you? Keep the weight on it.
+coilShow|sail|Find the short end. Try lifting it.
+coilLoop|sail|That's the loop. See how you've pulled it tighter?
+coilUp|sail|Up. Straight up, past my hand.
+coilLoose|king|I was looking for a knife.
+coilTease|sail|You'd cut my good rope?
+coilBoat|king|If I had to.
+coilBack|sail|You want to try it again?
+potHeavy|apprentice|You can turn it. I've got both handles.
+potFinger|apprentice|Run your thumb over the blue.
+potSalt|king|Feels like the skin of an orange.
+potKiln|apprentice|Salt. They throw it right in the fire.
+potMark2|apprentice|There's a thumbprint under that handle. That's how I know who made it.
+potAunt|king|Whose is it?
+potWish|apprentice|Oh, I don't know his name. But I've seen his thumb on half the jars in here.
+pickChoice|farmer|Go on. Try one.
+pickRed|king|Oh! I thought the red one would be sweet.
+pickCider|farmer|So did the last man. I'm saving those for the press.
+pickYellow|king|I could eat a dozen of those.
+pickLean|farmer|You'd have to sleep right here. You wouldn't make it home.
+pickTwo|farmer|I could have sworn I gave you one.
+pickTest|king|I thought I'd better try them both.
+grRub|miller|Take a pinch there. Give it a good rub.
+grPalm|king|It's coming off in my hand.
+grHard|miller|That's what I want to see. Give it here.
+grHens|miller|I should put you to work. You've done half a spoonful already.
+combPass|groom|Here, take it. She likes a good brush.
+combBack|groom|Long strokes. Same way the hair goes.
+combItch|king|Is that the spot? Right there?
+combBoast|king|They'll see their faces in you, the way we're going.
+combClean|groom|She'll have a good roll in the dust the minute you turn your back.
+combWet|groom|What did you do, go swimming with her?
+combSpot|king|Missed a bit, didn't I?

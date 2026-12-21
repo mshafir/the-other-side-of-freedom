@@ -1,0 +1,84 @@
+# Judith and Ned are invented. Only the two clippings are historical evidence.
+netWait|netter|Ned? Oh. I'm sorry. Your step on those boards.
+netSister|king|You're waiting for somebody?
+netLate|netter|My brother. If he was home you'd hear the dogs. They follow him down the street for the scraps in his pockets.
+netHelp|netter|I need his end of this net. If I don't get it straightened out today we lose the whole order. Can you come in?
+netHere|netter|I've pinned it down. You take the floats. Where one cord crosses another, lift a float and put it on a spare peg.
+netStraight|netter|See the red in the cords? That's where they're rubbing. Work them apart.
+netMove|netter|You can move any of them. Pick one up. Put it on an empty peg.
+netEdge|netter|Look at the corners first. They only have two cords each.
+netEase|netter|That's one out. Pull the next length up here.
+netTide|netter|He would come in and do that with his eyes shut.
+netLie|king|I'd have to see that.
+netStory|netter|Two weeks he's been gone. Took a job bringing oysters up the bay. Something happened down there, off the Hook.
+netVessel|king|I was taken off a pilot boat.
+netScared|netter|I know. I saw you come in. They put a notice in the paper about a sale right here in Brunswick.
+netName|king|Did it say who?
+netNever|netter|That's what I want to know. The cooper keeps all those notices in his shop. Will you look?
+netCap|netter|His name's Edward. A little taller than me. Red cap. He's got a split in his lip from when I threw a spoon at him.
+netKnock|netter|He'd be down by the boats if he came in. If you're looking for him, knock twice. Like this.
+netFly|netter|Have you seen that paper yet? The cooper, just past the big dock.
+netSeller|coop|Sale? What, back in October? There's a whole stack of paper there. You'll have to show me.
+netDate|coop|It's the one dated in October. Put it in the light and we'll see what it says.
+netHear|coop|That one's a hearing. Court of Admiralty. A cutter and a schooner named the Hare.
+netHear2|king|Did they give the names of the men on those boats?
+netHear3|coop|Nothing here. Look at the other one.
+netOld|coop|October thirtieth. They meant to sell a schooner, the Hare. That's the market house, here in Brunswick. Ten in the morning.
+netOld2|coop|And things taken out of other vessels. Swords. Rigging. Sails.
+netRest|king|And here? After the sails.
+netPause|coop|Black people.
+netAny|king|What's it say about them?
+netNothing|coop|Nothing. It goes right on to dry goods.
+netLater|king|Did the sale go ahead?
+netUnsure|coop|I wouldn't know. I didn't go.
+netWho|king|I'm looking for an oyster man named Edward. Judith's brother.
+netSaw|coop|Ned? Try the stretch of beach up the river from me. Boys were hauling his skiff out this morning.
+netTry|coop|Three skiffs drawn up, past the end of the shop. Look for the red patch in his net.
+netHot|king|Cold. Nobody's been at this one.
+netFirst|king|Something's moving.
+netHark|king|Judith sent me.
+netHark2|ned|Get down. They're checking men off the boats. I just watched them take one away.
+netWet|king|You're Edward?
+netWages|ned|Ned. My boat went over. Two days in a shed waiting for a boat, and when we got to the pier it was all questions.
+netDid|king|They've been looking for men going over to the British.
+netI|ned|I know what they're looking for. I'm a free man. I can't prove that to them out here on the sand.
+netBring|king|Come with me. Judith's still at the net house.
+netSignal|ned|You go ahead. Those casks, look for the white tops. Knock when the watch is looking away. One at a time. I'll get to you.
+netHearMe|ned|Go on. If he gets too close, throw a stone behind him. I'll listen for the knock.
+netCome|ned|I heard you. I'm coming.
+netDown|ned|Not yet. He's looking right at me.
+netLost|ned|Wait there. Let him go by.
+netWay|ned|Keep going. White paint round the top.
+netHush|ned|Hold on. My shoe.
+netPenny|king|He turns round at the end of the walk. I can get around him.
+netReady|ned|Just one more. Go on.
+netFall|ned|Back, back. He saw us.
+netEyes|inspector|You there! Where'd you come ashore?
+netDock|inspector|Nobody off the boat without giving a name.
+netRush|inspector|In a hurry, are we?
+netWhoGoes|inspector|Anything back there?
+netFrom|inspector|From Amboy? Step over here.
+netSmile|ned|Well? Going to let the dogs in?
+netHello|netter|Oh! Ned! Oh, your face. You look terrible.
+netSmell|ned|Wait till you smell me.
+netWhy|king|Is anybody still looking for you?
+netHand|netter|I can call Mr. Bell over. The cooper. He comes this way before supper. He knew us when we were little. He'd put his name to it.
+netWary|ned|He'd tell half the town I was here too.
+netHelp2|netter|He is getting old. There's a good chance he'll tell them twice.
+netCalm|ned|You saw how many men are out there, Boston. Is it worth bringing him in?
+netBell|netter|Ring the little bell on the post, he'll come over. Or draw the shutter and we'll leave it till morning.
+netPrivate|ned|Thank you. Let's have something to eat. I can barely stand up.
+netBroth|netter|Soup. I've heated the same pot three times. Each time I thought it would bring you home.
+netPublic|coop|I'll be right with you!
+netWitness|coop|Edward? You were born up the hill, weren't you? I've known these two since they were about that high.
+netWritten|ned|You'd swear to that in front of a justice?
+netWord|coop|I would. You might want to tell me what trouble you're in, first.
+netDoubt|ned|I came in on a boat this morning. That's all.
+netOnly|netter|You can start by telling him about the men at the wharf.
+netGossip|buyer|Ned was down by the boats the whole time? I could've told his sister.
+netBack|netter|If you see any of those boys asking after him, there's no one here but me.
+netBack2|netter|You were right. Just about everybody's come in to tell me my brother's home.
+netTomorrow|ned|I'm never going out for oysters again. I'll carry nails. Anything you can reach on dry land.
+netName2|king|That notice we read. I know where one man is tonight. What about all the others?
+netFriend|friend|You want to try some of the sailors for names? I'll come with you in the morning.
+netBlue|netter|That notice. Some other woman is still waiting. I hope she can find somebody to help her.

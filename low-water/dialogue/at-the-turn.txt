@@ -1,0 +1,38 @@
+# A changing watch around the wharves during Ned's story.
+netList|inspector|A family of five, it says. I count six.
+netShe|inspector|I can't take a mark on a barrel. Who's the man sending it?
+netMind|inspector|My watch was over an hour ago. Where the devil is he?
+netTicket|inspector|This is dated Tuesday. Did you come up yesterday?
+netTurn|inspector|Walk around the other side. I'll wait here.
+netHim|inspector|Ask him again. See if he gives you the same name.
+netPlanks|inspector|Nobody goes that way. The boards are up.
+netSound|inspector|Was that you knocking?
+netSalt|inspector|Any salt? I have to look under the cloth.
+netQuiet|inspector|I can't hear a thing over that hammering.
+netFeet|inspector|Keep both feet where I can see them, please.
+netCalled|inspector|It's all right. I've got that name already.
+netWindow|inspector|I want the man who signed for those two bales.
+# Kitty changes her instructions with the bow and wind.
+sLuff|sail|Listen to that flap. That's how you know you've come too close to the wind.
+sBowLeft|sail|Take her left. Keep turning till she pulls.
+sBowRight|sail|Take her right. Keep turning till she pulls.
+sMoreLeft|sail|Further left. More than you'd think.
+sMoreRight|sail|Further right. A little more.
+sDoneLeft|sail|There. That's as far left as we want her.
+sDoneRight|sail|There. That's as far right as we want her.
+sGetWay|sail|Feel her start to go again?
+sLose|sail|You're hauling so hard the cloth can't catch any wind.
+sTurnBank|sail|We're running out of river over here. Come about.
+sTooOpen|sail|Pull it in a bit. Look how far the end of that boom's gone out.
+sDrift|sail|D'you see how fast we're drifting? Wind or no wind, we're headed for Amboy.
+sListen|sail|Wait. Listen to the cloth. Good.
+# Ward occasionally keeps his own advice.
+pinBetter|guest|That was a better one. Mind you, I had my eyes shut.
+pinCorner|guest|The little one on the end. See if you can get him.
+pinTop|guest|You can leave those two. I won't mind.
+pinFunny|guest|I think he makes mine heavier.
+pinWait|guest|Look at it wobble. Go on. Fall over.
+pinTrap|guest|I've left myself a fine mess over there.
+pinNarrow|guest|There's a good shot. I wish you'd missed it.
+pinOneLeft|guest|Just you and me, then.
+pinCare|guest|I don't believe it. I put that one back myself.

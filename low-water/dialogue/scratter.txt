@@ -1,0 +1,42 @@
+# Elias, the press and the orchard. Scripted reconstructions.
+apOverHere|farmer|Come round. You can see it better from this side.
+apDont|farmer|Mind those teeth. Lose a finger and we'll never find it in there.
+apWorm|king|What's that little bit of white on there?
+apWorm2|farmer|Worm. He'll have to find himself another apple.
+apRollHere|farmer|All the way round. I'll hold it steady for you.
+apRollTurn|farmer|There's a pair in there wedged together. Give it another turn.
+apBrown|king|Old tree's got the biggest apples I've ever seen.
+apBrown2|farmer|The tree's hollow. My son used to climb inside it.
+apBrown3|king|What kept him out?
+apBrown4|farmer|He got too big. I could hear him calling clear down at the river.
+apSet|farmer|Here. Slide that tray under the press. I've got the other side.
+apSet2|king|Watch your hand there.
+apBleed|farmer|That's it. Let some come through before you lean on her again.
+apDrier|farmer|Now it's easy. See if you can get a last drop out.
+apRag|king|Hold on. That corner's coming loose.
+apRag2|farmer|Let it up. There. Gentle now.
+apStuck|farmer|Try a shorter push. Then let go till you can barely hear it running.
+apMug|farmer|Best jug in the house. Wife doesn't know I've got it.
+apOld|king|You've been getting much out of this one?
+apOld2|farmer|I had to put a new screw in last week. She takes very little to turn now.
+apLeave|farmer|I've saved the rest for you. Go on.
+apStand|farmer|See the bar? I can almost get it all the way round with one hand.
+apNorth|farmer|Did you find her?
+apNorth2|king|I did. You're a jug short.
+apNorth3|farmer|Ah. That'll take some explaining when I get home.
+apBlack|farmer|There's one in there I wouldn't feed a hog. Chuck it out.
+apFour|farmer|Nice catch. That one usually ends up in the lane.
+apClose|king|Nearly had it.
+apBranch|farmer|One good shake should do. Get right under the rope.
+apRotten|farmer|Look at the skin where the light hits it. See that dark patch?
+apClaimStart|orchardwife|Give me a minute. My hands are all sticky.
+apInk|king|Did you draw this?
+apInk2|orchardwife|My sister did. She sat up half the night trying to get that barn right.
+apWall|king|I can make out a house here. Kitchen. There's a shop too.
+apWall2|orchardwife|He used to leave that door wide open. You could see in from the road.
+apSwarm|king|Why so many empty ones?
+apSwarm2|orchardwife|Keep them ready. I once chased a swarm the length of that road.
+apSmall|orchardwife|Every little dot she made up there, that's a tree somebody grafted by hand.
+apKeep|orchardwife|She made two. He took the other one. I wonder if they'll ever pay him.
+apYears|king|It's the young ones I can't get over.
+apYears2|orchardwife|He'd tied them up with bits of my apron. You could see where they were in the dark.

@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,/*ICON*/" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="description" content="Play Low Water, a first-person adventure following Boston King's escape through Revolutionary New Jersey. A browser game based on his memoir." />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Low Water • The Other Side of Freedom</title>
+  <style>
+    body {
+      margin: 0;
+      background: #14232a;
+      color: #fff5df;
+      font: 16px system-ui;
+      overflow: hidden;
+      user-select: none;
+    }
+    canvas {
+      display: block;
+      touch-action: none;
+    }
+    #overlay,
+    #black {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-content: center;
+      text-align: center;
+      background: linear-gradient(#06111872, #06111845, #061118eb);
+      z-index: 4;
+      padding: 20px;
+    }
+    #black {
+      pointer-events: none;
+      background: #04090c;
+      opacity: 0;
+      transition: opacity 1.2s;
+      z-index: 6;
+      font: italic 24px Georgia;
+    }
+    #interrupted {
+      color:#f6e7ce;
+      background:transparent;
+      border:0;
+      text-align:center;
+      font:normal clamp(20px,2.4vw,28px)/1.3 Fell,Georgia,serif;
+      max-width:min(86vw,540px);
+    }
+    #interrupted::backdrop { background:radial-gradient(ellipse at 65% 10%,#273a3d,#101e22 86%) }
+    #interrupted small { color:#d7ba86 }
+    #delayNote { font:16px/1.48 system-ui }
+    h1 {
+      font: normal clamp(54px, 8vw, 112px) Georgia;
+      letter-spacing: -0.04em;
+      margin: 15px 0;
+      text-shadow: 0 4px 25px #0006;
+    }
+    small,
+    button {
+      font: 600 11px system-ui;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    p {
+      max-width: 520px;
+      line-height: 1.6;
+      margin: 8px auto 22px;
+      text-shadow: 0 2px 3px #000;
+    }
+    button {
+      color: inherit;
+      border: 1px solid #fff8;
+      border-radius: 3px;
+      background: #0c191da6;
+      padding: 13px 17px;
+      margin: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #f4e2be;
+      color: #18252b;
+    }
+    #sub,
+    #cue,
+    #label {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      pointer-events: none;
+      text-shadow:
+        0 1px 5px #000,
+        0 1px 9px #000;
+      width: 85%;
+      bottom: 14%;
+      font: clamp(19px, 2.1vw, 28px) Georgia;
+    }
+    #cue {
+      font: 14px system-ui;
+      bottom: 6%;
+      width: auto;
+      background: #081519be;
+      padding: 7px 13px;
+      border-radius: 4px;
+    }
+    #cue:empty {
+      display: none;
+    }
+    #label {
+      top: 8%;
+      font-size: 22px;
+      bottom: auto;
+      transition: opacity 1s;
+    }
+    #tools {
+      position: absolute;
+      right: 8px;
+      top: 8px;
+    }
+    #tools button {
+      font-size: 10px;
+      padding: 9px;
+    }
+    #touch {
+      position: absolute;
+      bottom: 3%;
+      left: 3%;
+      display: none;
+      touch-action: none;
+    }
+    #touch button {
+      width: 44px;
+      padding: 12px 0;
+    }
+    #act {
+      position: absolute;
+      right: 3%;
+      bottom: 3%;
+      display: none;
+    }
+    #shade {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(ellipse, transparent 54%, #08101b52);
+    }
+    @media (pointer: coarse) {
+      #touch,
+      #act {
+        display: block;
+      }
+      #cue {
+        bottom: 26%;
+      }
+      #sub {
+        bottom: 34%;
+      }
+      #tools button {
+        font-size: 9px;
+      }
+    }
+    #warning,
+    #stance {
+      position: absolute;
+      pointer-events: none;
+      bottom: 22%;
+      left: 50%;
+      transform: translateX(-50%);
+      color: #ffdd9d;
+      font: 21px Georgia;
+      text-shadow:
+        0 1px 4px #000,
+        0 2px 10px #000;
+    }
+    #stance {
+      bottom: 3%;
+      font: 14px system-ui;
+    }
+    #throw,
+    #duck {
+      display: none;
+    }
+    @media (pointer: coarse) {
+      #duck,
+      #throw {
+        display: block;
+        position: absolute;
+        right: 2%;
+        bottom: 12%;
+      }
+      #throw {
+        bottom: 21%;
+      }
+      #warning {
+        bottom: 46%;
+      }
+    }
+    #overlay {
+      overflow: auto;
+    }
+    #waterline {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(ellipse at 50% 48%, #061d2e00 14%, #04101566 96%);
+      opacity: 0;
+      transition: opacity 0.23s;
+
+    }
+    #lung {
+      position: absolute;
+      bottom: 10%;
+      width: 160px;
+      height: 5px;
+      left: calc(50% - 80px);
+      background: #010d19a1;
+      display: none;
+    }
+    #air {
+      height: 100%;
+    }
+    #chart {
+      position: absolute;
+      left: 2%;
+      top: 13%;
+      width: clamp(134px, min(18vw,42vh), 216px);
+      transform: rotate(-2deg);
+      filter: drop-shadow(1px 2px 5px #100a0461);
+      pointer-events: none;
+    }
+    #chart canvas {
+      display:block;
+      width:100%;
+    }
+    #chart i {
+      position:absolute;
+      width:11%;
+      height:11.4%;
+      transform:translate(-50%,-50%) rotate(var(--face));
+      transform-origin:50% 50%;
+      filter:drop-shadow(0 1px 1px #3f221e91);
+    }
+    #chart i::before,#chart i::after {
+      content:'';
+      background:#fcf2cc;
+      clip-path:polygon(9% 89%,50% 0,91% 89%,50% 72%);
+      position:absolute;
+      inset:0;
+    }
+    #chart i::after {background:#062f36;inset:14%}
+    #aim {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 7px;
+      height: 7px;
+      border: 1px solid white;
+      border-radius: 50%;
+      box-shadow: 0 0 4px #222;
+      pointer-events: none;
+    }
+    #stance {
+      width: max-content;
+      max-width: 85%;
+      text-align: center;
+    }
+    @media (max-width: 650px) {
+      #tools button {
+        padding: 6px;
+        font-size: 9px;
+        letter-spacing: 0;
+        margin: 2px;
+      }
+      #chart {
+        top: 20%;
+        font-size: 11px;
+        width: 105px;
+      }
+    }
+    #label {
+      top: 78px;
+      font-size: clamp(16px, 2.2vw, 23px);
+    }
+    @media (max-height: 500px) {
+      #label {
+        top: 48px;
+        font-size: 15px;
+      }
+      #sub {
+        font-size: 15px;
+      }
+      #chart {
+        width: min(150px,34vh);
+        top: 17%;
+        font-size: 10px;
+      }
+      #cue {
+        font-size: 11px;
+        bottom: 16%;
+      }
+      #sub {
+        bottom: 32%;
+      }
+    }
+    #contact {
+      position: absolute;
+      transform: translate(-50%, -145%);
+      color: white;
+      background: #171514a6;
+      border: 1px solid #ffeacf96;
+      border-radius: 5px;
+      padding: 3px 7px;
+      font: 13px system-ui;
+      pointer-events: none;
+    }
+    #tools {
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    #tools:hover {
+      opacity: 1;
+    }
+    @media (pointer: coarse) {
+      #tools {
+        opacity: 1;
+      }
+    }
+    #tools.finale :is(#cycle, #map) {
+      display: none;
+    }
+    #sub {max-width: 850px; text-wrap: balance; font-size:clamp(18px,1.8vw,25px);line-height:1.25;bottom:11%;text-shadow:0 1px 2px black,0 2px 8px #000,1px -1px 4px #0009}
+    #sub span {display:block; margin-bottom:.38em; font:600 .61em system-ui; letter-spacing:.085em; color:#ffe0a9}
+    #warning {bottom: 28%}
+    @media(max-height:500px){#sub{font-size:16px;bottom:14%}}
+    #folio[hidden]{display:none}
+    #folio{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:3; background:#0f100bc4;backdrop-filter: blur(5px)}
+    #leaf{display:flex;flex-direction:column;gap:8px;width:min(92vw,141vh,1510px);max-height:95vh;overflow:auto;background:#d8c090;color:#392816;padding:clamp(8px,1.35vw,24px);box-shadow:0 15px 65px #000a,inset 0 0 40px #9b754655;font:italic clamp(14px,1.29vw,21px) Georgia}
+    #leaf header,#leaf footer{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}
+    #leaf b{font:normal clamp(22px,2.1vw,34px) Georgia;letter-spacing:-.035em}
+    #leaf small{font-size:clamp(10px,.9vw,13px);letter-spacing:.09em}
+    #parchment{width:100%;height:auto;min-height:0;flex:none}
+    #leaf footer{border-top:1px solid #6241206b;padding-top:9px}
+    #leafWhere{color:#83301a}
+    #leafName{font-style:normal;font-weight:bold}
+    #bookFoot{white-space:pre-wrap}
+    #folio{background:radial-gradient(ellipse 71% 78%,#1d150d89,#0b0d0edb);backdrop-filter:blur(3px)}
+    #leaf{background:radial-gradient(ellipse at 95% 15%,#aa804526,transparent 42%),linear-gradient(124deg,#efdfb7,#e7d3aa 61%,#ecdbb5 90%);color:#392a19;box-sizing:border-box;width:min(96vw,144vh,1600px);box-shadow:0 2px 1px #6c5c36,1px 4px 1px #342616,0 6px 2px #cdb589,0 20px 87px #000b,inset 0 0 42px #6b41153d}
+    #leaf b{font:normal clamp(22px,2.32vw,38px)/1.03 Fell,Georgia;letter-spacing:.005em}
+    #leaf b i{font:italic .62em Georgia;letter-spacing:-.02em}
+    #leafName{font:normal clamp(19px,1.67vw,29px)/1.17 Fell,Georgia}
+    #leaf #place,#leaf #markHint{font:italic clamp(13px,1.13vw,20px)/1.13 Georgia;letter-spacing:0;text-transform:none}
+    #leaf #place.traced{color:#8e301e}
+    #leaf #bookFoot{font:500 clamp(10px,.86vw,15px)/1.28 system-ui;letter-spacing:.056em}
+    #keeps{font:italic clamp(12px,1.09vw,18px)/1.23 Georgia;color:#614729}
+    #leaf footer,#leaf header{row-gap:3px}
+    #leafBody{margin-top:-.25em}
+    #parchment{cursor:crosshair}
+    #penTip{pointer-events:none;position:fixed;width:17px;height:22px;filter:drop-shadow(1px 1px 1px #39231591);translate:-2px -19px;clip-path:polygon(7% 98%,11% 62%,35% 29%,94% 0,72% 44%,31% 70%);background:linear-gradient(57deg,#2f2b26 35%,#8f7951 43%,#272623 48%,#523627)}
+    #penTip.press{background:#912a16}
+    @media (max-height:660px){#leaf{width:min(93vw,136vh);font-size:13px;padding:8px;gap:5px}#leaf header b{font-size:20px}#leaf header,#leaf footer{column-gap:10px}#leaf #place,#leaf #markHint,#keeps{font-size:12px}#leaf #leafName{font-size:16px}#leaf #bookFoot{font-size:9px}}
+    @media (max-width:720px){#leaf header,#leaf footer{column-gap:8px}#leaf #place{display:none}#leaf #bookFoot{font-size:9px;letter-spacing:0}}
+    #leafBody{line-height:1.38;min-height:1.38em}
+    @media (max-height:519px){#leaf{width: min(91vw,155vh);gap:3px;padding:6px;font-size:12px}#leaf header b{font-size:17px}#leaf header,#leaf footer{gap:4px} #leaf footer{padding-top:4px}}
+    #finger{pointer-events:none;position:absolute;z-index:2;width:5px;height:5px;transform:translate(-50%,-50%);background:#fffbe3;border-radius:50%;box-shadow:0 1px 5px #000,0 0 0 1.5px #19130599}
+    #finger.contact{background:#fff9d7;box-shadow:0 0 0 1px #2c251a90,0 0 0 5px #0002,0 0 0 6px #fff5c9,0 2px 7px 5px #1d170977}
+    #finger.grip{background:#ffc677}
+    #back{position:absolute;bottom:2.25%;right:2.3%;display:none;z-index:1;background:#20180f94;color:#f5ebcf;font-size:10px;padding:8px 11px}
+    .engaged #back{display:block}
+    .crossing #back{display:none}
+    .engaged :is(#cycle,#map,#throw),.atbench :is(#touch,#act,#duck){display:none}
+    .atbench #sub{font-size:clamp(14px,1.36vw,22px);bottom:3.05%;width:68%;padding:4px;background:radial-gradient(ellipse,#100c07ae,transparent)}
+    .atbench #stance{position:absolute;inset:auto auto auto 50%;top:2%;transform:translateX(-50%);max-width:92vw;min-width:max-content;color:#fff1ce;letter-spacing:.025em;text-shadow:0 1px 5px #000;background:#201608ab;padding:6px 12px;font:500 clamp(12px,1.08vw,18px) system-ui}
+    .atbench #stance:empty,.atbench #sub:empty{display:none}
+    .atbench #label{top:9%;font-size:clamp(15px,1.43vw,22px)}
+   #glass{position:absolute;inset:0;pointer-events:none;z-index:1;background:radial-gradient(circle closest-side,#21170800 74%,#30190521 85%,#26180cc2 89%,#110f0cf5 90%,#030507 100%)}
+   #glass:after{position:absolute;top:50%;left:50%;border-radius:50%;border:1px solid #eee6ad9e;content:'';width:6px;height:6px;box-shadow:0 2px 5px #0008}
+   #sub,#stance,#label{z-index:2}
+    /*FRONT*/
+  </style>
+  <div id="glass" hidden></div>
+  <div id="finger" hidden></div>
+  <button id="back" aria-keyshortcuts="Space"><span>Space · </span>Back</button>
+  <div id="folio" hidden><section id="leaf"><header><b><i>A Sketch of</i> Brunswick</b><small id="place"></small><div id="leafWhere"></div></header><canvas id="parchment" width="2208" height="990"></canvas><header><div id="leafName"></div><div id="keeps"></div></header><div id="leafBody"></div><footer><small id="markHint"></small><small id="bookFoot"></small></footer></section><div id="penTip" hidden></div></div>
+  <div id="contact" hidden>E</div>
+  <div id="waterline"></div>
+  <div id="lung"><div id="air"></div></div>
+  <div id="chart" hidden></div>
+  <div id="aim" hidden></div>
+  <div id="warning"></div>
+  <div id="stance"></div>
+  <button id="duck">Duck</button
+  ><button id="throw">Stone</button>
+  <div id="shade"></div>
+  <div id="label"></div>
+  <div id="sub"></div>
+  <div id="cue"></div>
+  <div id="tools">
+    <button id="cycle">N · Supper / rewind</button
+    ><button id="map">M · Sketch</button> <button id="sound">Sound on</button
+    ><button id="help">Hint</button><button id="menu">Ⅱ</button>
+  </div>
+  <div id="touch">
+    <center><button>↑</button></center>
+    <button>←</button><button>↓</button><button>→</button>
+  </div>
+  <button id="act">Use</button>
+  <div id="overlay" class="firstLight" aria-label="Game menu">
+    <div class="opening">
+      <div class="maker"><i></i>The Other Side of Freedom</div>
+      <section class="chapter">
+        <div class="place">Boston King &nbsp; / &nbsp; The American Revolution</div>
+        <h1>Low Water</h1>
+        <div class="stamp"><svg aria-hidden="true" viewBox="0 0 74 22" fill="none" stroke="currentColor" stroke-width="1.45">
+          <path d="M1 13q8 5 15 0t14 0 14 0 14 0 14 0M15 19q7-4 14 0t15 0 15 0M23 8h28l-4 3M35 8V.4M33 1l-8 5h8zM38 2l9 4h-9z"/></svg></div>
+        <div class="caption" id="loadingWords" role="status">Loading the shore…</div>
+        <noscript>Enable JavaScript to play in a WebGL 2 browser.</noscript>
+      </section>
+      <footer><span class="timetable">New Brunswick, New Jersey</span></footer>
+    </div>
+  </div>
+  <div id="black"></div>
+  <dialog id="interrupted" aria-labelledby="lostHeadline">
+    <small>Low Water</small>
+    <p id="lostHeadline">Game paused while the browser restores the picture.</p>
+    <div id="delayNote" hidden>
+      <p id="recoveryAdvice"></p>
+      <button id="tryAgain">Reload game</button>
+    </div>
+  </dialog>
+  <script>
+    window.addEventListener('error',function showProblem(event){
+      if(event.target?.id==='gameScript'){
+        const status=document.getElementById('loadingWords')
+        if(status)status.textContent='Unable to load the game. Check your connection and reload this page.'
+        return
+      }
+      if(event.target!==window)return
+      const box=document.getElementById('loadingWords')
+      if(box)box.textContent='The game couldn’t start. Try the complete file in a desktop browser with WebGL 2 and graphics acceleration enabled.'
+    },true)
+  </script>
+  <script>
+    /*GAME*/
+  </script>
+</html>
