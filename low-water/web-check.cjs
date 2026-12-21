@@ -18,7 +18,7 @@ const auditLocal=()=>{
   const files=new Set(paths)
   assert(code&&files.has('index.html'))
   const js=readFileSync(resolve(out,code),'utf8')
-  assert(!/walkVoyage|keepVoyagePoint|window\.simulate\b|closePoseStudy/.test(js),'Local test hooks in web release')
+  assert(!/walkVoyage|keepVoyagePoint|window\.simulate\b|closePoseStudy|window\.firstWindow\b/.test(js),'Local test hooks in web release')
   assert(readFileSync(resolve(out,'index.html'),'utf8').includes(code))
   for(const file of paths){
      if(file==='index.html'||file==='.nojekyll')continue

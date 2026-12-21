@@ -193,10 +193,15 @@ const behindGreenDoor=(()=>{
  const last=new V(-999,0,0)
  S.add(front);front.visible=false
  let then=-1,q0,host=false,amber=0
- return function(){
-    if(room)return
+ if(SIMULATION)window.firstWindow=inspectGreenDoor(RT,last)
+ // During the fade to Brunswick, draw once from the road to compile
+ // the materials and fill the shadow maps. Leave the cached viewpoint
+ // unset so the first visible frame uses the player's exact position.
+ return function(prime=false){
+    if(prime?rooms.lease:room)return
     const b=places.lease,D=b.v+b.d*.5-.039
-    const age=time-then,dx=C.position.x-b.u,dz=C.position.z-D
+    // From close to the jamb both sides of the room enter the frustum.
+    const age=time-then,dx=prime?0:C.position.x-b.u,dz=prime?2.41:C.position.z-D
     if(!front.visible){
        front.position.set(b.u,b.y+1.329,D)
        front.visible=true
@@ -206,22 +211,22 @@ const behindGreenDoor=(()=>{
     C.updateMatrixWorld()
     if(dz<.022||dz>28||abs(dx)>21||abs(dx)>5.689+dz*2.011)return
     box.min.set(b.u-3.165,b.y,D-.169);box.max.set(b.u+3.165,b.y+2.403,D+.174)
-    if(!seen.setFromProjectionMatrix(matrix.multiplyMatrices(C.projectionMatrix,C.matrixWorldInverse)).intersectsBox(box))return
+    if(!prime&&!seen.setFromProjectionMatrix(matrix.multiplyMatrices(C.projectionMatrix,C.matrixWorldInverse)).intersectsBox(box))return
     const q=journey.comments.silver
-    const awake=!phase&&q?.done
-    const thumb=activity?.kind==='thumb'&&activity.place==='lease'
+    const awake=!prime&&!phase&&q?.done
+    const thumb=!prime&&activity?.kind==='thumb'&&activity.place==='lease'
     const change=last.distanceTo(C.position)
     const still=q0===q&&!!awake===host&&age>0&&abs(amber-night)<.045
     if(!thumb&&front.scale.x===1&&still&&((change<.042+.015*dz&&age<1.319)||(age<(quality===0?.26:.079)&&change<.163+.043*dz)))return
     const s=rooms.lease??=theInnerRoom()
     const light=s.lighting.windows
     const close=thumb&&dz<1.271
-    const desired=close?[824,1078,1548,2024][quality]:dz>9?562:quality===0?641:1036
+    const desired=close?[824,1078,1548,2024][quality]:prime||dz>9?562:quality===0?641:1036
     if(RT.width!==desired)RT.setSize(desired,Math.round(desired*(close?.679:.4065)))
     if(awake&&s.phoebe.a.y>0){
        s.phoebe.reset(q);s.hostess.reset(q)
     }
-    const h=C.position.y-b.y-.211
+    const h=prime?1.4:C.position.y-b.y-.211
     // While the door swings, spend the pixels on the narrowing angle of
     // the opening. Advance the virtual eye the last half pace past the
     // back of the jamb, ending at the first playable position in the hall.
@@ -251,14 +256,17 @@ const behindGreenDoor=(()=>{
        ready.push(view.uniforms.viewReady.value)
        view.uniforms.viewReady.value=0
     }
-    R.shadowMap.needsUpdate=!light.shadow.map
-    R.setRenderTarget(RT)
-    R.render(s.scene,cam)
-    R.setRenderTarget(before)
-    R.shadowMap.needsUpdate=refresh
-    for(let i=0;i<2;i++)outsideViews[i].uniforms.viewReady.value=ready[i]
-    fire.intensity=intensity;s.phoebe.group.visible=visible
-    last.copy(C.position);then=time;q0=q;host=!!awake;amber=night
+    try{
+       R.shadowMap.needsUpdate=!light.shadow.map
+       R.setRenderTarget(RT)
+       R.render(s.scene,cam)
+    }finally{
+       R.setRenderTarget(before)
+       R.shadowMap.needsUpdate=refresh
+       for(let i=0;i<2;i++)outsideViews[i].uniforms.viewReady.value=ready[i]
+       fire.intensity=intensity;s.phoebe.group.visible=visible
+    }
+    if(!prime){last.copy(C.position);then=time;q0=q;host=!!awake;amber=night}
  }
 })()
 

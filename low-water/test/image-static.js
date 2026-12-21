@@ -39,3 +39,43 @@ window.testStaticView=(level,view)=>{
  window.viewAt(view)
  for(let i=0;i<10;i++)render()
 }
+
+// Read the actual portal in two fresh game sessions. A faster first
+// approach is a loss if it shows the loading view for even one frame.
+function inspectGreenDoor(target,last){
+ return async warm=>{
+   await preloadGraphics()
+   const state=()=>JSON.stringify([journey,threads,seed,phase,room,C.position,C.quaternion])
+   const old=state(),before=R.getRenderTarget(),refresh=R.shadowMap.needsUpdate
+   if(rooms.lease)throw Error('Use a new browser context for each window test')
+   if(warm){
+      behindGreenDoor(true)
+      if(!rooms.lease||state()!==old||last.x!==-999)throw Error('Preview changed game state or viewpoint')
+   }
+   const b=places.lease,front=b.v+b.d*.5-.039
+   const result=[]
+   for(const [x,z] of [[3.1,12.61],[-2,10.2],[.41,4.38],[-1.36,2],[.11,.931],[2.14,3.497],[-3.217,7.871],[-5.23,10.11]]){
+      time+=.417
+      C.position.set(b.u+x,b.y+1.623,front+z)
+      C.lookAt(b.u,b.y+1.36,front)
+      C.updateMatrixWorld(true)
+      const count=R.info.programs.length,t=performance.now()
+      behindGreenDoor()
+      const ms=performance.now()-t
+      if(last.distanceTo(C.position)>.00001)throw Error('Wrong viewpoint at window')
+      if(before!==R.getRenderTarget()||refresh!==R.shadowMap.needsUpdate)throw Error('Renderer state changed')
+      const {width:w,height:h}=target
+      const Frame=target.texture.type===T.HalfFloatType?Uint16Array:Uint8Array
+      const pixels=new Frame(w*h*4)
+      R.readRenderTargetPixels(target,0,0,w,h,pixels)
+      let lo=Infinity,hi=0
+      for(let i=0;i<pixels.length;i+=4){
+         lo=Math.min(lo,pixels[i]);hi=Math.max(hi,pixels[i])
+      }
+      if(hi-lo<8)throw Error('Empty room texture')
+      const sum=await crypto.subtle.digest('SHA-256',pixels)
+      result.push({ms,programs:R.info.programs.length-count,w,h,pixels:Array.from(new Uint8Array(sum))})
+   }
+   return result
+ }
+}

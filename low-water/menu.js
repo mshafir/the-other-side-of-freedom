@@ -163,6 +163,8 @@ function playFrom(where){
       else beginPilot()
     }
     saveWalk(true)
+    // Practice and saves in town skip the fade on the way upriver.
+    if(phase<=1&&activity?.kind!=='pilot')behindGreenDoor(true)
  }
  keys={};pressAt=drag=null;holding=false;dirty=true;prev=performance.now()
  if(!handsOnPad.using&&prefs.mouse&&matchMedia("(pointer:fine)").matches&&!SIMULATION){

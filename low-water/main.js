@@ -370,6 +370,9 @@ function fade(txt, fn, brief=false) {
       transition = false;
       if(pauseAfterFade){pauseAfterFade=false;pause()}
     }, brief?93:1400);
+    // The screen is already black and the return timer is running.
+    // Prepare the street view here, while no gestures are on screen.
+    if(!brief&&inPrologue)behindGreenDoor(true)
   }, brief?278:1250);
 }
 function use() {

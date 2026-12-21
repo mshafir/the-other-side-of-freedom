@@ -103,6 +103,7 @@ npm test
 | `node test/die.cjs 2500` | Replay 2,500 seeded throws from each end of the tray. Check that the die stays in place at release and the scorer reads the visible face. |
 | `node test/rig-stations.cjs` | Check the die pickups, press tray, wharf crank, horse lead, hems, foot plants, oars, boat, locker and bucket exchanges. Run after building the strict simulation. |
 | `node test/image-static.cjs` | Check hat placement relative to the skull and look for repeated rows in the final display shader. |
+| `node test/green-door.cjs` | Compare every pixel at eight street viewpoints with and without preparing the room during a fade. Check for new shaders on the first approach. |
 | `HZ=30 VERIFY_POSES=1 MOTION=/tmp/low-water-motion.json node test/voyage.cjs --fast --long` | Check the articulated figures across the chapter and write out the largest changes per joint and scene. |
 | `node controller-check.cjs` | Emulated standard controller in the normal distribution file. |
 | `node motion-check.cjs` | Record and review a four-second play note, save, reload and export it. Use `JPEG_ONLY=1` to exercise the alternative encoder. |

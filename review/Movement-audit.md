@@ -91,6 +91,12 @@ The original legs could share a shoe or take half the coat with them. We now ide
 
 [![Changing the basket so it rests on Sarah’s arm](Movement-views/Basket.jpg)](Movement-views/Basket.jpg)
 
+### Passing the green door
+
+Walk past the two benches opposite the bakehouse. Look back through the glass. The room inside is a second view of the same house you can enter. The first time it came into sight, the whole street could stop for a fraction of a second. Even people a long way from the house would seem to skip a step.
+
+The game draws the room once during an existing fade on the voyage. If you start in town it does this before you take control. The [window test](../low-water/test/green-door.cjs) approaches from both sides in two fresh sessions. It checks that the game has prepared the shaders before you reach the window and that all eight views match the original pixel for pixel.
+
 ### A rope at the ferry, a tray at the mill
 
 Watch the man leading the horse on and off the scow. He takes the slack in front of his left hip. The previous grip, behind him and nearly under his shoulder, sometimes sent his elbow up level with his head. The boarding tests now follow the lead and his left hand together as the deck changes height and the horse turns on shore.

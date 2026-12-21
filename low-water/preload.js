@@ -48,7 +48,12 @@ function prepareTown(){
  if('requestIdleCallback' in window)requestIdleCallback(warm,{timeout:380})
  else setTimeout(warm,43)
 }
-if(SIMULATION)window.preloadGraphics=preloadGraphics
+if(SIMULATION)window.preloadGraphics=async()=>{
+ const info=await preloadGraphics()
+ const at=performance.now()
+ behindGreenDoor(true)
+ return {...info,shopfront:Math.round(performance.now()-at)}
+}
 
 
 // The opening view contains almost no people. When the browser is idle
