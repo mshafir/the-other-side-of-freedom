@@ -223,6 +223,16 @@ Approach the fallen branch from each side of the tree. Start to lift, then back 
 
 Hold the pole, go under and keep holding as long as you can. The water used to give way to air in a single jerk and Boston’s hand could vanish from the pole. Now the hand lets go and draws back. He can come up by choice or when his breath runs out. The [river test](../low-water/test/water-hands.js) also covers going back down mid-breath, a change in camera direction, reduced motion and missed frames.
 
+### Watching the patrol
+
+| Before | After |
+| --- | --- |
+| [![A leaf covers the top of the view](Movement-views/Before-the-cut.jpg)](Movement-views/Before-the-cut.jpg) | [![The same moment from the same crouch](Movement-views/At-the-cut.jpg)](Movement-views/At-the-cut.jpg) |
+
+Crouch where the track breaks through the salt hay. Watch the light move along the beach. Wind used to carry the tips of a shrub straight through Boston’s face. Each little branch now turns at its base as he brushes against it. The wind keeps moving the leaves. The patrol follows the same route and can still spot him.
+
+The [graphics check](../low-water/test/image-static.js) repeats this view at 99 points in the wind cycle. It measures the part of the picture covered by twigs within 43 cm of the eye. At this spot the worst frame went from 24 percent to zero. Foliage farther away can still block the view.
+
 ### Cutting the boat loose
 
 At the marsh, watch Boston’s hands as he turns from the rope to the oars. If you had rowed freight earlier, the handles could flash back to the way you left them at the wharf. The game now fits both hands to the resting oars before you see the boat from the rowing seat. The [launch test](../low-water/sim.js) checks that first frame after both a quiet escape and a close call with the lantern.

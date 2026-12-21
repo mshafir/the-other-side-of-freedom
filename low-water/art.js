@@ -197,7 +197,7 @@ function finishMaterial(g){
  if(g===joinerPegs)return new T.MeshLambertMaterial()
  if(g===windfall)return new T.MeshLambertMaterial()
  if(g===crown)return leaves()
- if(g===shoots)return sprigs()
+ if(g===shoots)return sprigs(true)
  if(g===baleSkin)return baleCover()
  if(g===flourSack)return mealCloth()
  if(g===cargoMark)return freightBoard()

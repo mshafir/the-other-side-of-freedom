@@ -105,16 +105,47 @@ function leafTip(detail){
  g.userData.study='Tipped shoots '+detail
  return g
 }
-function sprigs(){
+// The hedge meshes use world-space instances. Turn each spray around the
+// joint at the foot of its stem, including the normals and wind animation.
+// The player can brush past either side of a hedge or crouch beneath it.
+const hedgeContact=`
+  uniform vec3 passerBy;
+  vec3 turnSpray(vec3 v,vec3 r){
+     return v+2.*cross(r,v+cross(r,v))/(1.+dot(r,r));
+  }
+  mat4 brushPast(mat4 pose){
+     vec3 stem=pose[1].xyz;
+     vec3 centre=pose[3].xyz-passerBy;
+     float span2=dot(stem,stem);
+     // Outside a metre plus half the length there can be no contact.
+     if(dot(centre,centre)>2.+.5*span2)return pose;
+     vec3 root=centre-.499*stem;
+     float t=clamp(-dot(root,stem)/span2,0.,1.);
+     float gap=length(root+t*stem);
+     if(gap>=.92)return pose;
+
+     // Half-angle rotation. Ease the torque over the inner nine centimetres
+     // so that a stem aimed straight at the player has no abrupt axis flip.
+     float lean=.75*(1.-smoothstep(.237,.92,gap));
+     vec3 axis=cross(normalize(stem),root);
+     vec3 r=axis*lean*inversesqrt(dot(axis,axis)+.09*.09);
+     pose[0].xyz=turnSpray(pose[0].xyz,r);
+     pose[1].xyz=turnSpray(stem,r);
+     pose[2].xyz=turnSpray(pose[2].xyz,r);
+     pose[3].xyz+=.499*(pose[1].xyz-stem);
+     return pose;
+  }
+`
+function sprigs(grounded=false){
  const m=new T.MeshLambertMaterial({map:texture("tree_small_02leaves_diff"),side:T.DoubleSide})
- m.customProgramCacheKey=()=>'individual-leaves'
+ m.customProgramCacheKey=()=>grounded?'hedge-leaves':'individual-leaves'
  m.onBeforeCompile=s=>{
    const common="varying vec4 leafStalk;\n"
    s.uniforms.windClock=windClock
    s.uniforms.evening=dayWindow
    s.vertexShader=common+"uniform float windClock;attribute vec3 curl;\n"+s.vertexShader.replace('#include <begin_vertex>',`
      #include <begin_vertex>
-     vec3 w=instanceMatrix[3].xyz;
+     vec3 w=${grounded?'restingCentre':'instanceMatrix[3].xyz'};
      float t=sin(windClock*1.831+w.x*.916+w.z*.888);
      float f=position.y+.501;
      float b=sin(windClock*2.901+w.z*2.43+w.x*.572);
@@ -124,6 +155,17 @@ function sprigs(){
      transformed.y+=.021*(curl.x*curl.x)*gust+.011*curl.y*b;
      leafStalk=vec4(curl.x,curl.y,curl.z,.553+f*.591+.052*t);
    `)
+   if(grounded){
+     // The branches held by hand under the windfall use their own pivot.
+     // Keep wind phase tied to the undisturbed position.
+     s.uniforms.passerBy={value:C.position}
+     s.vertexShader=hedgeContact+s.vertexShader.replace('#include <beginnormal_vertex>',`
+        vec3 restingCentre=instanceMatrix[3].xyz;
+        mat4 tippedSpray=brushPast(instanceMatrix);
+        #define instanceMatrix tippedSpray
+        #include <beginnormal_vertex>
+     `)
+   }
    s.fragmentShader=common+"uniform float evening;\n"+s.fragmentShader.replace('#include <map_fragment>',`
      #include <map_fragment>
      float tip=leafStalk.x;

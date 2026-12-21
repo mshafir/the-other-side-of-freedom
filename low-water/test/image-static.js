@@ -79,3 +79,52 @@ function inspectGreenDoor(target,last){
    return result
  }
 }
+
+// Look toward the patrol across the cut in the salt hay. Render only the
+// twigs that could reach the eye. The near camera stays still for both
+// passes. Moving the walker back gives the same hedge at rest in the wind.
+window.watchThroughBrush=()=>{
+ const u=1108,v=-76.07
+ const w=112,h=66
+ const test=new T.Scene(),lens=new T.PerspectiveCamera(68,w/h,.045,.43)
+ const target=new T.WebGLRenderTarget(w,h),data=new Uint8Array(w*h*4)
+ const eye=C.position.clone(),clock=windClock.value,save=R.getRenderTarget()
+ const background=R.getClearColor(new T.Color()),alpha=R.getClearAlpha()
+ const poses=[],m=new T.Matrix4()
+ for(const tile of sceneryTiles){
+    if(tile.shape!==shoots||abs(tile.u-u)>tile.span+2||abs(tile.v-v)>tile.span+2)continue
+    for(let i=0;i<tile.o.count;i++){
+       tile.o.getMatrixAt(i,m)
+       if(hypot(m.elements[12]-u,m.elements[14]-v)<2)poses.push(m.clone())
+    }
+ }
+ const bush=new T.InstancedMesh(shoots,staticMats.get(shoots),poses.length)
+ poses.forEach((p,i)=>bush.setMatrixAt(i,p))
+ test.add(bush,new T.AmbientLight(0xffffff,2))
+ lens.rotation.set(-.1,PI,0,'YXZ')
+ function cover(outside){
+    C.position.copy(lens.position)
+    if(outside)C.position.x+=8
+    R.render(test,lens)
+    R.readRenderTargetPixels(target,0,0,w,h,data)
+    let n=0
+    for(let j=0;j<data.length;j+=4)if(data[j]+data[j+1]+data[j+2]>8)n++
+    return n/(w*h)
+ }
+ let rest=0,pass=0
+ const gusts=99
+ try{
+    R.setRenderTarget(target);R.setClearColor(0)
+    for(let i=0;i<gusts;i++){
+       lens.position.set(u,1.436+.006*sin(i*.5),v)
+       windClock.value=[4.17,9520.11,9525.06][i]??i*.317
+       rest=Math.max(rest,cover(true))
+       pass=Math.max(pass,cover(false))
+    }
+ }finally{
+    C.position.copy(eye);windClock.value=clock
+    R.setRenderTarget(save);R.setClearColor(background,alpha)
+    target.dispose();bush.dispose()
+ }
+ return {gusts,rest,pass}
+}

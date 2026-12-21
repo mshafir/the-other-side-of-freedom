@@ -30,6 +30,10 @@ async function run(){
    console.log('Hats',hats.people,hats.steps,'poses',hats.max,'mm of drift')
    assert(hats.people>=48&&hats.max<.001,'The brim shifted relative to the hair')
    assert.deepEqual(hats.bottom.filter(([,name,style,mm])=>mm<8||mm>111),[],'Check the depth of hair under the crown')
+   const hedge=await page.evaluate(()=>window.watchThroughBrush())
+   console.log('Near leaves',hedge)
+   assert(hedge.rest>.1,'The marsh test missed the moving leaves')
+   assert(hedge.pass<.01,'A twig came too close to the player at the cut')
    assert.deepEqual(errors,[])
  }finally{await browser.close()}
 }
